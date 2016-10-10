@@ -22,3 +22,19 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Kommunikaatio toimeksiantajalle|Slack||||
 |Työkalut ja koneet|D431, neloskerroksen projektitilat ja omat koneet||||
 |Aikataulussa pysyminen|Github ja trello|||Kaikki|
+
+##Projektidokumentaatio
+|Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
+|:----:|:----:|:----:|:----:|:----:|
+|Salassapitosopimus|Ei tarvita||||
+|Esiprojektisuunnitelma|||||
+|Esivaatimusmäärittely|||||
+|Projektisuunnitelma|||||
+|Esivaatimusmäärittely|||||
+|Vaatimusmäärittely|||||
+|Testaussuunnitelma|||||
+|Julkaisusuunnitelma|||||
+|Lähdekoodi|||||
+|Tekninen dokumentaatio|||||
+|Käyttöohje|||||
+|Oppimispäiväkirja|||||
