@@ -16,11 +16,11 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
-|Työskentelytilat|||||
+|Työskentelytilat|D431, neloskerroksen projektitilat ja koti||||
 |Versionhallinta, lähdekoodi|Github|||Kaikki vastuussa|
 |Tehtävien hallinta|Työnjako||||
 |Kommunikaatio toimeksiantajalle|Slack||||
-|Työkalut ja koneet|D431, neloskerroksen projektitilat ja omat koneet||||
+|Työkalut ja koneet|Henkilökohtaiset koneet ja koulun koneet||||
 |Aikataulussa pysyminen|Github ja trello|||Kaikki|
 
 ##Projektidokumentaatio
