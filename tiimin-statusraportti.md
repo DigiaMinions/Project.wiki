@@ -14,3 +14,11 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
+|Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
+|:----:|:----:|:----:|:----:|:----:|
+|Työskentelytilat|||||
+|Versionhallinta, lähdekoodi|Github|||Kaikki vastuussa|
+|Tehtävien hallinta|Työnjako||||
+|Kommunikaatio toimeksiantajalle|Slack||||
+|Työkalut ja koneet|D431, neloskerroksen projektitilat ja omat koneet||||
+|Aikataulussa pysyminen|Github ja trello|||Kaikki|
