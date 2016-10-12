@@ -3,13 +3,17 @@
 Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
 
 #Tiimin yleistilanne
-- Aihe ja konsepti esitelty asiakkaalle.
+
 - Selvitetään kelpaako JAMK:n dokumenttipohja asiakkaalle
+
 ## Edistymisiä
+
+- Aihe ja konsepti esitelty asiakkaalle.
 
 ## Ongelmia
 
 ## Esteitä
+
 - Ei voida aloittaa dokumentaatioita ennen kuin on selvillä dokumenttipohjien sopivuus.
 
 # Katselmoinnit
