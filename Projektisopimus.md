@@ -25,9 +25,9 @@ projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoit
 Toimeksiantaja antaa Ryhmälle sen tarvitsemat aineistot sekä tarvittaessa sisällöllistä opastusta ja 
 koulutusta projektin tavoitteiden saavuttamiseksi. 
 Toimeksiantajan velvollisuutena on myös maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
--------------------------------------
+
 kirjataanko tähän vai erilliseen sopimukseen?
--------------------------------------
+
 
 ##3.2 IT
 
