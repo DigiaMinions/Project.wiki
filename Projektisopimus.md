@@ -12,7 +12,7 @@ erillinen sopimus.
 #2 SOPIMUKSEN KOHDE
 
 Sopimuksella sovitaan IT:n ohjelmistonkehitysprojekteista (jäljempänä Projekti), joissa on 
-mukana opiskelijoita. Tarkempi määrittely erillisessä vaatimusmäärittelyssä.
+mukana opiskelijoita. Projektin tarkempi määrittely erillisessä vaatimusmäärittely-dokumentissa.
 
 #3 SOPIMUKSEN OSAPUOLTEN VELVOLLISUUDET
 
