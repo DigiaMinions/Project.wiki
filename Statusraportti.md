@@ -4,17 +4,16 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Selvitetään kelpaako JAMK:n dokumenttipohja asiakkaalle
+- Kirjoitetaan sopimusta ja vaatimusmäärittelyä
 
 ## Edistymisiä
 
 - Aihe ja konsepti esitelty asiakkaalle.
+- Dokumenttipohjien sopivuus vahvistettu
 
 ## Ongelmia
 
 ## Esteitä
-
-- Ei voida aloittaa dokumentaatioita ennen kuin on selvillä dokumenttipohjien sopivuus.
 
 # Katselmoinnit
 
