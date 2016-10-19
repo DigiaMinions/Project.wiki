@@ -31,15 +31,14 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 ##Projektidokumentaatio
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
-|Salassapitosopimus|Ei tarvita||||
-|Esiprojektisuunnitelma|||||
-|Esivaatimusmäärittely|||||
-|Projektisuunnitelma|||||
-|Esivaatimusmäärittely|||||
-|Vaatimusmäärittely|||||
-|Testaussuunnitelma|||||
-|Julkaisusuunnitelma|||||
-|Lähdekoodi|||||
-|Tekninen dokumentaatio|||||
-|Käyttöohje|||||
-|Oppimispäiväkirja|||||
+|Salassapitosopimus|Tulossa||||
+|Esiprojektisuunnitelma|Tulossa||||
+|Esivaatimusmäärittely|Tulossa||||
+|Projektisuunnitelma|Tulossa||||
+|Vaatimusmäärittely|Tulossa||||
+|Testaussuunnitelma|Tulossa||||
+|Julkaisusuunnitelma|Tulossa||||
+|Lähdekoodi|Tulossa|||Koko Ryhmä|
+|Tekninen dokumentaatio|Tulossa||||
+|Käyttöohje|Tulossa||||
+|Oppimispäiväkirja|Tulossa|||Henkilökohtainen|
