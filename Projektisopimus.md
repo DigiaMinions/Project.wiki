@@ -24,10 +24,8 @@ ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, joita tarvitaa
 projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoittamiin välineisiin.
 Toimeksiantaja antaa Ryhmälle sen tarvitsemat aineistot sekä tarvittaessa sisällöllistä opastusta ja 
 koulutusta projektin tavoitteiden saavuttamiseksi. 
-Toimeksiantajan velvollisuutena on myös maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
-
--------------kirjataanko tähän vai erilliseen sopimukseen?----------------
-
+Toimeksiantajan velvollisuutena on kustantaa Amazon Web Services Cloud -tili Ryhmälle Projektia varten.
+Muista maksullisista hankinnoista keskustellaan ja sovitaan suullisesti.
 
 ##3.2 IT
 
@@ -55,8 +53,7 @@ halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle j�
 
 ##4.2 IT
 
-IT:llä on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin.
-IT:llä on oikeus käyttää Projektia referenssinään.
+IT:llä on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin ja referenssinään.
 
 ##4.3 Ryhmä
 
@@ -84,7 +81,6 @@ joka on hankinnan tehnyt.
 # 7 MAKSUT JA MAKSUAIKATAULU
 
 Maksut ja niiden aikataulu sovitaan erikseen.
------------MISSÄ?--------------
 
 # 8 MUUTOSTEN TEKEMINEN SOPIMUKSEEN
 
