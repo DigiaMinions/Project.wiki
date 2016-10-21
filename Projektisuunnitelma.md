@@ -1,54 +1,52 @@
 
 Projektisuunnitelman sisältö
 
-1. Toimeksianto
+- 1. Projektin kuvaus
 
 tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
 
-2. Projektiorganisaatio
+- 2. Projektiorganisaatio
 
 organisaation esittely, vastuut ja päätöksentekoprosessi
 
-3. Projektin vaiheet ja taloudelliset tavoitteet
+- 3. Projektin vaiheet ja taloudelliset tavoitteet
 
 tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
 
-4. Laadun varmistus
+- 4. Laadun varmistus
 
 menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
 
-5. Tiedonvälitys ja projektin etenemisen seuranta
+- 5. Tiedonvälitys ja projektin etenemisen seuranta
 
 projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus, projektikansio
 
-6. Projektin päättyminen
+- 6. Projektin päättyminen
 
 luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
 
-## 1 Projektin ja lopputuotteen kuvaus
+## 1 Projektin kuvaus
 
 ”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
 
 ## 1.1 Tausta ja lähtökohdat
 
 <Missä ja mitä on lähdetty kehittämään?>
-”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
-Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
-Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
+Projektin lähtökohtana on Digia Oy:n tarve kehittää vaihtoehtoinen ratkaisu IoT-datan keräämiseen, visualisointiin ja raportointiin. Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän IIO12110 ohjelmistotuotannon käytännöt- ja IIO12200 ohjelmistoprojekti ‑opintojaksojen puitteissa.
 
 ## 1.2 Tavoitteet ja tehtävät
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
-< Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
-< Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
-< Kenelle tulos tuotetaan?>
-”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
+Tavoitteena on rakentaa IoT-ratkaisuja hyödyntävä, sekä pilvessä toimiva, kaksisuuntainen toteutus lemmikin ruokkimista ja tarkkailua varten. Järjestelmän on tarkoitus voida nappia painamalla, tai ajastettuna, päästää kuivamuonaa lemmikin kuppiin ja tarkkailla ruokakupin tilannetta kameralla, painoanturilla tai jollain toisella välineellä. Riippuen tavoitteiden täyttymisnopeudesta ratkaisuun saatetaan pyrkiä lisäämään erinäisiä lisätoimintoja, kuten vesikupin täyttö ja tarkkailu. Tarkempi määrittely vaatimusmäärittelyssä.
+
+Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.
 
 ## 1.3 Rajaus ja liittymät
 
 Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
 Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
 Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
+
+
 
 ## 1.4 Oikeudet
 
