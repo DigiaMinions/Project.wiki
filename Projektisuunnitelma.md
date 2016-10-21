@@ -3,7 +3,7 @@ Projektisuunnitelman sisältö
 
 - 1. Projektin kuvaus
 
-tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
+tausta ja lähtökohdat, tavoitteet, rajaus, tulos
 
 - 2. Projektiorganisaatio
 
@@ -33,13 +33,11 @@ Tässä dokumentissa kuvataan Projektin taustaa, tavoitteita, tehtäviä, vaihej
 
 Projektin lähtökohtana on Digia Oy:n tarve kehittää vaihtoehtoinen ratkaisu IoT-datan keräämiseen, visualisointiin ja raportointiin. Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän IIO12110 ohjelmistotuotannon käytännöt- ja IIO12200 ohjelmistoprojekti ‑opintojaksojen puitteissa.
 
-## 1.2 Tavoitteet ja tehtävät
+## 1.2 Tavoitteet
 
 Tavoitteena on rakentaa IoT-ratkaisuja hyödyntävä, sekä pilvessä toimiva, kaksisuuntainen toteutus lemmikin ruokkimista ja tarkkailua varten. Järjestelmän on tarkoitus voida nappia painamalla, tai ajastettuna, päästää kuivamuonaa lemmikin kuppiin ja tarkkailla ruokakupin tilannetta kameralla, painoanturilla tai jollain toisella välineellä. Riippuen tavoitteiden täyttymisnopeudesta ratkaisuun saatetaan pyrkiä lisäämään erinäisiä lisätoimintoja, kuten vesikupin täyttö ja tarkkailu. Tarkempi määrittely vaatimusmäärittelyssä.
 
-Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.
-
-## 1.3 Rajaus ja liittymät
+## 1.3 Rajaus
 
 Projektia rajoittaa projektiryhmän käytössä oleva työvoima, aika ja rahoitus ja sen ulkopuolelle jäävät seuraavat asiakokonaisuudet:
 - Koulutus järjestelmän käyttöön dokumentaation ulkopuolella
