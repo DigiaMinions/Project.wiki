@@ -25,13 +25,12 @@ projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhte
 
 luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
 
-## 1 Projektin kuvaus
+# 1 Projektin kuvaus
 
-”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+Tässä dokumentissa kuvataan Projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota.
 
 ## 1.1 Tausta ja lähtökohdat
 
-<Missä ja mitä on lähdetty kehittämään?>
 Projektin lähtökohtana on Digia Oy:n tarve kehittää vaihtoehtoinen ratkaisu IoT-datan keräämiseen, visualisointiin ja raportointiin. Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän IIO12110 ohjelmistotuotannon käytännöt- ja IIO12200 ohjelmistoprojekti ‑opintojaksojen puitteissa.
 
 ## 1.2 Tavoitteet ja tehtävät
