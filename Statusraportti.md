@@ -4,7 +4,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Kirjoitetaan sopimusta ja vaatimusmäärittelyä
+- Kirjoitetaan sopimusta, projektisuunnitelmaa ja vaatimusmäärittelyä
 
 ## Edistymisiä
 
