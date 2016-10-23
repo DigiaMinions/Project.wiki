@@ -96,13 +96,16 @@ Auttaa projektiryhmää teknisissä ongelmatilanteissa.
 
 Valmistaa tuotteen.
 
-# 3. Projektin ajalliset tavoitteet	
+# 3 Aikataulu
+
+[Aikataulu ja resurssit]() sivulla on tarkempi määrittely aikataulusta. 
+Projektin on tarkoitus lähteä käyntiin syksyllä 2016 ja valmistua keväällä 2017.
 
 ## 3.1 Pilkkominen ja vaiheistus
 
 Tietojärjestelmäprojekti jakautuu seitsemään vaiheeseen: perustaminen, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Projekti käynnistyy syksyllä 2016, jolloin hahmotellaan mitä toteutetaan ja miten toteutetaan. Projektin toteutus tapahtuu keväällä 2017.
 
-#### Perustaminen, syksy 2016
+### Perustaminen, syksy 2016
 
 Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumentaatio Projektin käynnistämiseksi:
 * Projektisuunnitelma
@@ -113,30 +116,32 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
 
-#### Analyysi, syksy 2016
+### Analyysi, syksy 2016
 
 Hahmotellaan kuva siitä mitä tehtävänanto vaatii ja kartoitetaan mitä sen toteuttamiseksi tarvitaan. Nämä kirjataan dokumentaatioon.
 
-#### Suunnittelu, toteutus ja testaus, syksy 2016 / kevät 2017
+### Suunnittelu, toteutus ja testaus, syksy 2016 / kevät 2017
 
 Alustava suunnitelma Projektin toteutuksesta tehdään keväällä syksyn toteuttamisvaihetta varten, jonka pohjalta voidaan aloittaa työskentely myöhemmin.
-Lopullista ja täydellistä suunnitelmaa tehtävänannon toteutukseen ei ole kuitenkaan mahdollista tehdä projektin alkumetreillä, joten sitä toistetaan ja muokataan projektin edetessä toteutuksen ja testauksen kanssa.
+Lopullista ja täydellistä suunnitelmaa tehtävänannon toteutukseen ei ole kuitenkaan mahdollista tehdä projektin alkumetreillä, joten suunnitteluvaihetta toistetaan ja muokataan projektin edetessä toteutuksen ja testauksen kanssa.
 
-#### Lopetus, kevät 2017
+### Lopetus, kevät 2017
 
 Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. 
 Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Esitys pidetään viimeisessä johtoryhmän kokouksessa ja siellä luovutetaan loppuraportti ja lopputuote Toimeksiantajalle, jonka jälkeen projektiorganisaatio puretaan.
 
 # 4. Laadunvarmistus
 
-Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
-Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
-Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
-Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
+Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvilla scrum-tapaamisilla. Ongelmatilanteissa konsultoidaan Tukiryhmää. Seuraavia työkaluja hyödynnetään laadun varmistamiseksi:
+
+* Trello
+* Slack
+* Github
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
+
+
 ## 4.2 Muutosten hallinta
 
 Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
