@@ -144,30 +144,44 @@ Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvil
 
 ## 4.2 Muutosten hallinta
 
-Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
+Mikäli joku Projektin osallisista niin toivoo, voidaan toimintamalleihin tehdä muutoksia mikäli se sopii kaikille osallisille. Muutokset kirjataan dokumentaatioon.
 
 ## 4.3 Dokumentointi
 
-Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
+Dokumentit taltioidaan Projektin GitHub-repositorion wikiin.
 
 ## 4.4 Riskien hallinta
 
-Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
-
-Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
-
+Riskienhallinta on dokumentoitu erillisessä [riskienhallintasuunnitelmassa]().
 
 ## 4.5 Katselmointikäytäntö
 
-Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
+Eri katselmointien käytännöt ovat seuraavat.
+
+### Välitulosten katselmointi
+
+lorem ipsum dolor
+
+### Lopputuloksen katselmointi
+
+lorem ipsum dolor
+
+### Dokumenttien katsemlointi
+
+lorem ipsum dolor
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
-Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
+*[Kommunikaatiosuunnitelma]()
+*[Riskienhallintasuunnitelma]()
+*[Projektisopimus]()
+*[Vaatimusmäärittely]()
+*[Tekninen dokumentaatio]()
+*[Käyttöohjeet]()
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
-Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
+Suunnitelman muuttuessa se kirjataan heti siihen kuuluuvaan dokumentaatioon.
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
