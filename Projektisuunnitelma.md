@@ -103,7 +103,7 @@ Projektin on tarkoitus lähteä käyntiin syksyllä 2016 ja valmistua kevääll�
 
 ## 3.1 Pilkkominen ja vaiheistus
 
-Tietojärjestelmäprojekti jakautuu seitsemään vaiheeseen: perustaminen, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Projekti käynnistyy syksyllä 2016, jolloin hahmotellaan mitä toteutetaan ja miten toteutetaan. Projektin toteutus tapahtuu keväällä 2017.
+Tietojärjestelmäprojekti jakautuu seitsemään vaiheeseen: perustaminen, suunnittelu, toteutus, testaus ja lopettaminen. Projekti käynnistyy syksyllä 2016, jolloin hahmotellaan mitä toteutetaan ja miten toteutetaan. Projektin toteutus tapahtuu keväällä 2017.
 
 ### Perustaminen - syksy 2016
 
@@ -115,10 +115,6 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 * Riskienhallintasuunnitelma
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
-
-### Analyysi - syksy 2016
-
-Hahmotellaan kuva siitä mitä tehtävänanto vaatii ja kartoitetaan mitä sen toteuttamiseksi tarvitaan. Nämä kirjataan dokumentaatioon.
 
 ### Suunnittelu, toteutus ja testaus - syksy 2016 / kevät 2017
 
@@ -140,7 +136,7 @@ Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvil
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-
+Päätetään 
 
 ## 4.2 Muutosten hallinta
 
