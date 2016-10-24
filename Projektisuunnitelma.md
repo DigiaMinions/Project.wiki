@@ -105,7 +105,7 @@ Projektin on tarkoitus lähteä käyntiin syksyllä 2016 ja valmistua kevääll�
 
 Tietojärjestelmäprojekti jakautuu seitsemään vaiheeseen: perustaminen, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Projekti käynnistyy syksyllä 2016, jolloin hahmotellaan mitä toteutetaan ja miten toteutetaan. Projektin toteutus tapahtuu keväällä 2017.
 
-### Perustaminen, syksy 2016
+### Perustaminen - syksy 2016
 
 Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumentaatio Projektin käynnistämiseksi:
 * Projektisuunnitelma
@@ -116,16 +116,16 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
 
-### Analyysi, syksy 2016
+### Analyysi - syksy 2016
 
 Hahmotellaan kuva siitä mitä tehtävänanto vaatii ja kartoitetaan mitä sen toteuttamiseksi tarvitaan. Nämä kirjataan dokumentaatioon.
 
-### Suunnittelu, toteutus ja testaus, syksy 2016 / kevät 2017
+### Suunnittelu, toteutus ja testaus - syksy 2016 / kevät 2017
 
 Alustava suunnitelma Projektin toteutuksesta tehdään keväällä syksyn toteuttamisvaihetta varten, jonka pohjalta voidaan aloittaa työskentely myöhemmin.
-Lopullista ja täydellistä suunnitelmaa tehtävänannon toteutukseen ei ole kuitenkaan mahdollista tehdä projektin alkumetreillä, joten suunnitteluvaihetta toistetaan ja muokataan projektin edetessä toteutuksen ja testauksen kanssa.
+Lopullista ja täydellistä suunnitelmaa tehtävänannon toteutukseen ei ole kuitenkaan mahdollista tehdä projektin alkumetreillä, joten suunnitteluvaihetta toistetaan ja suunnitelmaa muokataan projektin edetessä toteutuksen ja testauksen kanssa.
 
-### Lopetus, kevät 2017
+### Lopetus - kevät 2017
 
 Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. 
 Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Esitys pidetään viimeisessä johtoryhmän kokouksessa ja siellä luovutetaan loppuraportti ja lopputuote Toimeksiantajalle, jonka jälkeen projektiorganisaatio puretaan.
