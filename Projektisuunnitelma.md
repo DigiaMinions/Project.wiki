@@ -31,7 +31,7 @@ Tässä dokumentissa kuvataan Projektin taustaa, tavoitteita, tehtäviä, vaihej
 
 ## 1.1 Tausta ja lähtökohdat
 
-Projektin lähtökohtana on Digia Finland Oyj:n tarve kehittää vaihtoehtoinen ratkaisu IoT-datan keräämiseen, visualisointiin ja raportointiin. Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän IIO12110 ohjelmistotuotannon käytännöt- ja IIO12200 ohjelmistoprojekti ‑opintojaksojen puitteissa.
+Projektin lähtökohtana on Digia Finland Oy:n tarve kehittää vaihtoehtoinen ratkaisu IoT-datan keräämiseen, visualisointiin ja raportointiin. Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän IIO12110 ohjelmistotuotannon käytännöt- ja IIO12200 ohjelmistoprojekti ‑opintojaksojen puitteissa.
 
 ## 1.2 Tavoitteet
 
