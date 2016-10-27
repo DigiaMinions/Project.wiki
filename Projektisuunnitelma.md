@@ -172,15 +172,15 @@ Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hy
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
-*[Kommunikaatiosuunnitelma]()
-*[Riskienhallintasuunnitelma]()
-*[Projektisopimus]()
-*[Vaatimusmäärittely]()
-*[Tekninen dokumentaatio]()
-*[Käyttöohjeet]()
-*[Loppudokumentaatio]()
+* [Kommunikaatiosuunnitelma]()
+* [Riskienhallintasuunnitelma]()
+* [Projektisopimus]()
+* [Vaatimusmäärittely]()
+* [Tekninen dokumentaatio]()
+* [Käyttöohjeet]()
+* [Loppudokumentaatio]()
 
-##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
+## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
 Suunnitelman muuttuessa se kirjataan heti siihen kuuluuvaan dokumentaatioon.
 
