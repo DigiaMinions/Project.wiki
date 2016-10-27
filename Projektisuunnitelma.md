@@ -52,7 +52,7 @@ Eri osapuolten oikeudet on määritelty projektisopimuksessa.
 
 ## 1.5 Termit ja määritelmät
 
-IoT: Internet of things - internetiin liitettyjen hyödykkeiden verkko, jonka avulla hyödykkeitä voidaan hallinnoida verkon yli.
+IoT: Internet of things - internetiin liitettyjen hyödykkeiden verkko, jonka avulla hyödykkeitä voidaan hallinnoida.
 
 # 2. Projektiorganisaatio
 
