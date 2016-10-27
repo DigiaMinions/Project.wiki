@@ -19,11 +19,11 @@ menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi
 
 - 5. Tiedonvälitys ja projektin etenemisen seuranta
 
-projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus, projektikansio
+viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus
 
 - 6. Projektin päättyminen
 
-luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
+luovutus, käyttöönotto, ylläpito, arkistointi, loppuraportti, projektin virallinen päättäminen
 
 # 1. Projektin kuvaus
 
