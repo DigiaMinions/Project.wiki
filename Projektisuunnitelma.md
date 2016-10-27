@@ -190,9 +190,9 @@ Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos k
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta
 
-Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla.
+Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
 
-Tarkemmat tiedot [viestintäsuunnitelmassa]().
+Tarkemmat tiedot tiedonvälityksestä [viestintäsuunnitelmassa]().
 
 # 6. Projektin päättyminen
 
