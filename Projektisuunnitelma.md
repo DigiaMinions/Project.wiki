@@ -178,6 +178,7 @@ Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hy
 * [Vaatimusmäärittely]()
 * [Tekninen dokumentaatio]()
 * [Käyttöohjeet]()
+* [Aikataulu ja resurssit]()
 * [Loppudokumentaatio]()
 
 ## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
@@ -192,7 +193,7 @@ Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos k
 
 Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
 
-Tarkemmat tiedot tiedonvälityksestä [viestintäsuunnitelmassa]().
+Tarkemmat tiedot tiedonvälityksestä [viestintäsuunnitelmassa]() ja aikataulusta sekä resursseista [aikatauluissa ja resursseissa]().
 
 # 6. Projektin päättyminen
 
