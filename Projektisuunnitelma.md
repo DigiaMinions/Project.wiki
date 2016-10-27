@@ -139,7 +139,8 @@ Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvil
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-Päätetään 
+Välituloksia hyväksytetään Toimeksiantajalla pääosin slackin kautta keskustelemalla. 
+Ryhmä ylläpitää sen lisäksi GitHubissa wikisivua joka kertoo Projektin tilanteen kaikille siitä kiinnostuneille.
 
 ## 4.2 Muutosten hallinta
 
@@ -159,15 +160,15 @@ Eri katselmointien käytännöt ovat seuraavat.
 
 ### Välitulosten katselmointi
 
-lorem ipsum dolor
+Ryhmä ylläpitää sivustoa joka selvittää Projektin tilanteen kaikille siitä kiinnostuneille. Lisäksi pyynnöstä Ryhmä tekee lisäselvityksiä.
 
 ### Lopputuloksen katselmointi
 
-lorem ipsum dolor
+Lopputulos katselmoidaan projektin lopetuksen yhteydessä Toimeksiantajan, Ryhmän ja IT:n edustajan tapaamisessa.
 
 ### Dokumenttien katsemlointi
 
-lorem ipsum dolor
+Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hyväksytetään kaikilla ennen kuin Projektisopimus allekirjoitetaan. Projektin edetessä uudet sekä muokatut dokumentit hyväksytetään Slack-kanavan kautta Toimeksiantajalla ja laitetaan Ryhmän ylläpitämälle GitHub wikisivustolle näkyviin.
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
@@ -177,6 +178,7 @@ lorem ipsum dolor
 *[Vaatimusmäärittely]()
 *[Tekninen dokumentaatio]()
 *[Käyttöohjeet]()
+*[Loppudokumentaatio]()
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
@@ -184,32 +186,33 @@ Suunnitelman muuttuessa se kirjataan heti siihen kuuluuvaan dokumentaatioon.
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
-Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
+Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos kukaan Ryhmän jäsen on kykeneväinen sitä jatkamaan. Projekti luovutetaan sellaisenaan siihen erikseen sovittuna päivämääränä tai kun todetaan ettei Ryhmä kykene toimimaan.
 
-# 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
+# 5. Tiedonvälitys ja projektin etenemisen seuranta
 
-Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
+Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla.
+
+Tarkemmat tiedot [viestintäsuunnitelmassa]().
+
 # 6. Projektin päättyminen
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
-Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
+Ryhmä ei järjestä käyttöönottokoulutusta lopputuotteen käyttöön, mutta dokumentoi käyttöohjeet ja tekniset tiedot.
+Projektin tuotos luovutetaan Projektin lopetusvaiheessa dokumentaation kanssa Toimeksiantajalle sellaisenaan.
 
-## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
+## 6.2 Projektin virallinen päättäminen
 
-”Projektiryhmien dokumentaatiosta IT-instituutille jäävä osa tallennetaan Optimaan.” Toimeksiantajan tulee selkeästi määritellä, mitkä dokumentit voidaan jättää opiksi seuraaville projekteille. Tyypillisesti eri suunnitelmat ja loppuraportti ovat tällaisia dokumentteja. 
+Projektin päättyy virallisesti kun asiakas hyväksyy tuotteen, mutta kuitenkin viimeistään p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.
 
-## 6.3 Projektin virallinen päättäminen
+## 6.3 Lopetustilaisuus
 
-On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
-”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
+Päätösseminaari pidetään pp.kk.vv, johon osallistuu Ryhmä, IT:n edustaja ja Projektin Omistaja mahdollisine kumppaneineen tai Projektin Omistajan edustaja mahdollisine kumppaneineen.
 
-## 6.4 Lopetustilaisuus
+## 6.4 Projektin loppuraportti
 
-Yleensä projektit päätetään yhteiseen päätösseminaariin. Tähän kirjataan osallistujat ja ajankohta. 
+Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä ja luovutetaan Projektin lopetuksen yhteydessä Toimeksiantajalle lopputuotteen kanssa.
 
-## 6.5 Projektin loppuraportti
 
-Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
 Liitteet
 Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
