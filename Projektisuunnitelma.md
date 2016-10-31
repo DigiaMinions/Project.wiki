@@ -96,9 +96,8 @@ Auttaa projektiryhmää teknisissä ongelmatilanteissa.
 
 Valmistaa tuotteen ja dokumentaatiot.
 
-# 3 Aikataulu
+# 3 Aikataulu ja resurssit
 
-[Aikataulu ja resurssit]() -dokumentissa on tarkempi määrittely aikataulusta. 
 Projekti lähtee käyntiin syksyllä 2016 ja valmistuu keväällä 2017.
 
 ## 3.1 Pilkkominen ja vaiheistus
@@ -125,6 +124,10 @@ Suunnitteluvaihetta toistetaan ja suunnitelmaa muokataan projektin edetessä tot
 
 Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. 
 Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Esitys pidetään viimeisessä johtoryhmän kokouksessa ja siellä luovutetaan loppuraportti ja lopputuote Toimeksiantajalle, jonka jälkeen projektiorganisaatio puretaan.
+
+## 3.2 Resurssit
+
+TODO
 
 # 4. Laadunvarmistus
 
