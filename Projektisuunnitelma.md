@@ -139,7 +139,7 @@ Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvil
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-Välituloksia hyväksytetään Toimeksiantajalla pääosin slackin kautta keskustelemalla. 
+Välituloksia hyväksytetään Toimeksiantajalla pääosin slackin kautta keskustelemalla, jonka lisäksi järjestetään. 
 Ryhmä ylläpitää sen lisäksi GitHubissa wikisivua joka kertoo Projektin tilanteen kaikille siitä kiinnostuneille.
 
 ## 4.2 Muutosten hallinta
@@ -170,7 +170,7 @@ Lopputulos katselmoidaan projektin lopetuksen yhteydessä Toimeksiantajan, Ryhm�
 
 Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hyväksytetään kaikilla ennen kuin Projektisopimus allekirjoitetaan. Projektin edetessä uudet sekä muokatut dokumentit hyväksytetään Slack-kanavan kautta Toimeksiantajalla ja laitetaan Ryhmän ylläpitämälle GitHub wikisivustolle näkyviin.
 
-## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
+## 4.6 Projektisuunnitelmaa täydentävät dokumentit
 
 * [Riskienhallintasuunnitelma]()
 * [Projektisopimus]()
@@ -192,11 +192,6 @@ Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos k
 
 Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
 Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän kokoontuminen, jossa katselmoidaan mitä on saavutettu ja miten tulisi edetä. Tapaaminen voidaan toteuttaa etänä videon välityksellä tai kasvotusten sovitussa tilassa.
-
-Vaiheet ovat seuraavat:
-* Perustaminen, analyysi ja esitutkimus
-* Suunnittelu, toteutus ja testaus
-* Lopetus
 
 # 6. Projektin päättyminen
 
