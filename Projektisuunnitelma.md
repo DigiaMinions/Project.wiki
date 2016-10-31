@@ -129,9 +129,9 @@ Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtor
 
 Kukaan Ryhmän jäsen ei saa palkkaa Projektista Toimeksiantajalta, vaan jäsenet saavat opintopisteitä JAMK:lta.
 
------------------------------------
-Keskustelut resursseista vielä kesken
------------------------------------
+
+**NEUVOTTELUT RESURSSEISTA VIELÄ KESKEN!**
+
 
 # 4. Laadunvarmistus
 
