@@ -164,7 +164,7 @@ Eri katselmointien käytännöt ovat seuraavat.
 
 ### Välitulosten katselmointi
 
-Ryhmä ylläpitää sivustoa joka selvittää Projektin tilanteen kaikille siitä kiinnostuneille. Lisäksi pyynnöstä Ryhmä tekee lisäselvityksiä.
+Ryhmä ylläpitää sivustoa joka selvittää Projektin tilanteen kaikille siitä kiinnostuneille. Lisäksi pyynnöstä Ryhmä tekee lisäselvityksiä. Lisäksi kohdassa 3.1 kerrottujen vaiheiden lopussa, tai aikana, pidetään ainakin yksi erikseen sovittu tapaaminen jossa katselmoidaan toimintamallit ja tulokset.
 
 ### Lopputuloksen katselmointi
 
@@ -172,7 +172,7 @@ Lopputulos katselmoidaan projektin lopetuksen yhteydessä Toimeksiantajan, Ryhm�
 
 ### Dokumenttien katsemlointi
 
-Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hyväksytetään kaikilla ennen kuin Projektisopimus allekirjoitetaan. Projektin edetessä uudet sekä muokatut dokumentit hyväksytetään Slack-kanavan kautta Toimeksiantajalla ja laitetaan Ryhmän ylläpitämälle GitHub wikisivustolle näkyviin.
+Projektisopimus, Vaatimusmäärittely ja Projektisuunnitelma liitteineen katselmoidaan ja hyväksytetään kaikilla ennen kuin Projektisopimus allekirjoitetaan. Projektin edetessä uudet sekä muokatut dokumentit hyväksytetään Slack-kanavan kautta Toimeksiantajalla ja laitetaan Ryhmän ylläpitämälle GitHub wikisivustolle näkyviin.
 
 ## 4.6 Projektisuunnitelmaa täydentävät dokumentit
 
