@@ -64,7 +64,7 @@ Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instit
 
 - Janne Möttölä, H8244@student.jamk.fi
 - Miika Avela, H4211@student.jamk.fi
-- Aleksi Vuorea, H8346@student.jamk.fi
+- Aleksi Vuorela, H8346@student.jamk.fi
 - Sami Autio, H8543@student.jamk.fi
 - Marko Leppälahti, H4019@student.jamk.fi
 
