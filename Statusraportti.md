@@ -4,12 +4,13 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Kirjoitetaan sopimusta, projektisuunnitelmaa ja vaatimusmäärittelyä
+- Kirjoitetaan sopimusta, projektisuunnitelmaa, viestintäsuunnitelmaa, riskienhallintasuunnitelmaa ja vaatimusmäärittelyä
 
 ## Edistymisiä
 
 - Aihe ja konsepti esitelty asiakkaalle.
-- Dokumenttipohjien sopivuus vahvistettu
+- Dokumenttipohjien sopivuus vahvistettu.
+- Alustava projektisopimus ja projektisuunnitelma tehty katselmoitavaksi.
 
 ## Ongelmia
 
@@ -31,14 +32,14 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 ##Projektidokumentaatio
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
-|Salassapitosopimus|Tulossa||||
-|Esiprojektisuunnitelma|Tulossa||||
-|Esivaatimusmäärittely|Tulossa||||
-|Projektisuunnitelma|Tulossa||||
-|Vaatimusmäärittely|Tulossa||||
-|Testaussuunnitelma|Tulossa||||
-|Julkaisusuunnitelma|Tulossa||||
+|Salassapitosopimus|Tulossa|||Janne Möttölä|
+|Esiprojektisuunnitelma|Alustava versio katselmoitavana|||Janne Möttölä|
+|Esivaatimusmäärittely|Tulossa|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
+|Projektisuunnitelma|Tulossa|||TBA|
+|Vaatimusmäärittely|Tulossa|||TBA|
+|Testaussuunnitelma|Tulossa|||TBA|
+|Viestintäsuunnitelma|Tulossa|||Janne Möttölä|
 |Lähdekoodi|Tulossa|||Koko Ryhmä|
-|Tekninen dokumentaatio|Tulossa||||
-|Käyttöohje|Tulossa||||
+|Tekninen dokumentaatio|Tulossa|||TBA|
+|Käyttöohje|Tulossa|||TBA|
 |Oppimispäiväkirja|Tulossa|||Henkilökohtainen|
