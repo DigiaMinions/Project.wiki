@@ -70,13 +70,13 @@ Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instit
 
 ### Johtoryhmä
 
-- Janne Möttölä, ryhmän projektipäällikkö
+- Janne Möttölä, Ryhmän projektipäällikkö
 - Marko Rintamäki, JAMK-IT:n edustaja
-- pilviarkkari?
+- Petri Rosenström, Digian edustaja
 
 ### Tukiryhmä
 
-- pasi, digia
+- Pasi Lantiainen, Digia
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
@@ -94,7 +94,7 @@ Auttaa projektiryhmää teknisissä ongelmatilanteissa.
 
 #### Projektiryhmä
 
-Valmistaa tuotteen.
+Valmistaa tuotteen ja dokumentaatiot.
 
 # 3 Aikataulu
 
