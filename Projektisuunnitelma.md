@@ -98,7 +98,7 @@ Valmistaa tuotteen ja dokumentaatiot.
 
 # 3 Aikataulu
 
-[Aikataulu ja resurssit]() sivulla on tarkempi määrittely aikataulusta. 
+[Aikataulu ja resurssit]() -dokumentissa on tarkempi määrittely aikataulusta. 
 Projektin on tarkoitus lähteä käyntiin syksyllä 2016 ja valmistua keväällä 2017.
 
 ## 3.1 Pilkkominen ja vaiheistus
