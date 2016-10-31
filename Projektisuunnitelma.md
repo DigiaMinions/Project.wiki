@@ -127,7 +127,11 @@ Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtor
 
 ## 3.2 Resurssit
 
-TODO
+Kukaan Ryhmän jäsen ei saa palkkaa Projektista Toimeksiantajalta, vaan jäsenet saavat opintopisteitä JAMK:lta.
+
+-----------------------------------
+Keskustelut resursseista vielä kesken
+-----------------------------------
 
 # 4. Laadunvarmistus
 
