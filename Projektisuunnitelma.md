@@ -111,7 +111,6 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 * Projektisuunnitelma
 * Vaatimusmäärittely 
 * Projektisopimus
-* Viestintäsuunnitelma
 * Riskienhallintasuunnitelma
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
