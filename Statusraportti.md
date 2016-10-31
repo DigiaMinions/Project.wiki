@@ -33,7 +33,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
 |Salassapitosopimus|Tulossa|||Janne Möttölä|
-|Projektisuunnitelma|Tulossa|||Janne Möttölä|
+|Projektisuunnitelma|Alustava versio katselmoitavana|||Janne Möttölä|
 |Projektisopimus|Alustava versio katselmoitavana|||Janne Möttölä|
 |Vaatimusmäärittely|Tulossa|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
 |Testaussuunnitelma|Tulossa|||TBA|
