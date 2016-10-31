@@ -72,11 +72,11 @@ Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instit
 
 - Janne Möttölä, Ryhmän projektipäällikkö
 - Marko Rintamäki, JAMK-IT:n edustaja
-- Petri Rosenström, Digian edustaja
+- Petri Rosenström, Digian edustaja, petri.rosenstrom@digia.com
 
 ### Tukiryhmä
 
-- Pasi Lantiainen, Digia
+- Pasi Lantiainen, Digia, pasi.lantiainen@digia.com
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
