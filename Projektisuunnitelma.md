@@ -99,13 +99,13 @@ Valmistaa tuotteen ja dokumentaatiot.
 # 3 Aikataulu
 
 [Aikataulu ja resurssit]() -dokumentissa on tarkempi määrittely aikataulusta. 
-Projektin on tarkoitus lähteä käyntiin syksyllä 2016 ja valmistua keväällä 2017.
+Projekti lähtee käyntiin syksyllä 2016 ja valmistuu keväällä 2017.
 
 ## 3.1 Pilkkominen ja vaiheistus
 
 Tietojärjestelmäprojekti jakautuu seitsemään vaiheeseen: perustaminen, esisuunnittelu, suunnittelu, toteutus, testaus ja lopettaminen. Projekti käynnistyy syksyllä 2016, jolloin hahmotellaan mitä toteutetaan ja miten toteutetaan. Projektin toteutus tapahtuu keväällä 2017.
 
-### Perustaminen - syksy 2016
+### Perustaminen, analyysi ja esitutkimus - syksy 2016
 
 Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumentaatio Projektin käynnistämiseksi:
 * Projektisuunnitelma
@@ -116,9 +116,7 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
 
-### Esitutkimus - syksy 2016
-
-Alustava karkea suunnitelma Projektin toteutuksesta tehdään esitutkimusvaiheessa keväällä syksyn toteuttamisvaihetta varten, jonka pohjalta voidaan aloittaa työskentely myöhemmin.
+Alustava karkea suunnitelma Projektin toteutuksesta tehdään esitutkimusvaiheessa syksyllä kevään toteuttamisvaihetta varten, jonka pohjalta voidaan aloittaa työskentely myöhemmin.
 
 ### Suunnittelu, toteutus ja testaus - kevät 2017
 
@@ -172,7 +170,6 @@ Projektisuunnitelma, Projektisopimus ja Vaatimusmäärittely katselmoidaan ja hy
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
-* [Kommunikaatiosuunnitelma]()
 * [Riskienhallintasuunnitelma]()
 * [Projektisopimus]()
 * [Vaatimusmäärittely]()
@@ -187,13 +184,17 @@ Suunnitelman muuttuessa se kirjataan heti siihen kuuluuvaan dokumentaatioon.
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
-Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos kukaan Ryhmän jäsen on kykeneväinen sitä jatkamaan. Projekti luovutetaan sellaisenaan siihen erikseen sovittuna päivämääränä tai kun todetaan ettei Ryhmä kykene toimimaan.
+Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos kukaan Ryhmän jäsen on kykeneväinen sitä jatkamaan. Projekti luovutetaan sellaisenaan siihen erikseen sovittuna päivämääränä tai kun on konsensus siitä ettei Ryhmä kykene toimimaan.
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta
 
 Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
+Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän kokoontuminen, jossa katselmoidaan mitä on saavutettu ja miten tulisi edetä. Tapaaminen voidaan toteuttaa etänä videon välityksellä tai kasvotusten sovitussa tilassa.
 
-Tarkemmat tiedot tiedonvälityksestä [viestintäsuunnitelmassa]() ja aikataulusta sekä resursseista [aikatauluissa ja resursseissa]().
+Vaiheet ovat seuraavat:
+* Perustaminen, analyysi ja esitutkimus
+* Suunnittelu, toteutus ja testaus
+* Lopetus
 
 # 6. Projektin päättyminen
 
