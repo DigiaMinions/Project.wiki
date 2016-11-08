@@ -20,6 +20,8 @@ väli- ja lopputulosten hyväksymismenettely, muutosten hallinta, dokumentointi,
 
 - 5. Tiedonvälitys ja projektin etenemisen seuranta
 
+asd
+
 - 6. Projektin päättyminen
 
 lopputuotteen luovutus ja käyttöönotto, projektin virallinen päättäminen, lopetustilaisuus, projektin loppuraportti
