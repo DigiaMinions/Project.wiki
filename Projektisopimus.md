@@ -20,12 +20,10 @@ mukana opiskelijoita. Projektin tarkempi määrittely erillisessä vaatimusmää
 
 Toimeksiantajan velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
 projektisuunnitelmaa yksityiskohtien osalta, luovuttaa projektin ajaksi Ryhmän käyttöön 
-ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, joita tarvitaan ko. 
-projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoittamiin välineisiin.
+ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, jotka tässä dokumentissa mainitaan.
 Toimeksiantaja antaa Ryhmälle sen tarvitsemat aineistot sekä tarvittaessa sisällöllistä opastusta ja 
 koulutusta projektin tavoitteiden saavuttamiseksi. 
-Toimeksiantajan velvollisuutena on kustantaa Amazon Web Services Cloud -tili Ryhmälle Projektia varten.
-Muista maksullisista hankinnoista keskustellaan ja sovitaan suullisesti.
+Toimeksiantajan velvollisuutena on kustantaa Amazon Web Services Cloud -tili Ryhmälle Projektia varten sekä toimittaa Ryhmälle Raspberry Pi käyttöön. Muista hankinnoista keskustellaan ja sovitaan suullisesti.
 
 ##3.2 IT
 
