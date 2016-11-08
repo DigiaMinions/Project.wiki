@@ -1,7 +1,7 @@
 
 ##### Projektisuunnitelman sisältö
 
-[1. Projektin kuvaus](# Projektin kuvaus)
+[1. Projektin kuvaus](#Projektin_kuvaus)
 
 tausta ja lähtökohdat, tavoitteet, rajaus, oikeudet, termit ja määritelmät
 
