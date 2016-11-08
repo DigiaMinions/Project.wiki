@@ -3,27 +3,25 @@ Projektisuunnitelman sisältö
 
 - 1. Projektin kuvaus
 
-tausta ja lähtökohdat, tavoitteet, rajaus, tulos
+tausta ja lähtökohdat, tavoitteet, rajaus, oikeudet, termit ja määritelmät
 
 - 2. Projektiorganisaatio
 
 organisaation esittely, vastuut ja päätöksentekoprosessi
 
-- 3. Projektin vaiheet ja taloudelliset tavoitteet
+- 3. Aikataulu ja resurssit
 
-tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
+Pilkkominen ja vaiheistus, resurssit
 
 - 4. Laadun varmistus
 
-menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
+väli- ja lopputulosten hyväksymismenettely, muutosten hallinta, dokumentointi, riskien hallinta, katselmointikäytäntö, projektisuunnitelmaa täydentävät dokumentit, suunnitelmien tarkistus- ja päivitysajankohdat, projektin keskeyttämiskriteerit
 
 - 5. Tiedonvälitys ja projektin etenemisen seuranta
 
-viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus
-
 - 6. Projektin päättyminen
 
-luovutus, käyttöönotto, ylläpito, arkistointi, loppuraportti, projektin virallinen päättäminen
+lopputuotteen luovutus ja käyttöönotto, projektin virallinen päättäminen, lopetustilaisuus, projektin loppuraportti
 
 # 1. Projektin kuvaus
 
@@ -197,14 +195,14 @@ Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän k
 
 # 6. Projektin päättyminen
 
-## 6.1 Lopputuotteen luovutus, käyttöönotto
+## 6.1 Lopputuotteen luovutus ja käyttöönotto
 
 Ryhmä ei järjestä käyttöönottokoulutusta lopputuotteen käyttöön, mutta dokumentoi käyttöohjeet ja tekniset tiedot.
 Projektin tuotos luovutetaan Projektin lopetusvaiheessa dokumentaation kanssa Toimeksiantajalle sellaisenaan.
 
 ## 6.2 Projektin virallinen päättäminen
 
-Projektin päättyy virallisesti kun asiakas hyväksyy tuotteen, mutta kuitenkin viimeistään p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.
+Projektin päättyy virallisesti kun asiakas hyväksyy tuotteen, mutta kuitenkin viimeistään projektisopimuksessa sovittuna päivänä, jolloin projektisopimuksen voimassaoloaika päättyy.
 
 ## 6.3 Lopetustilaisuus
 
