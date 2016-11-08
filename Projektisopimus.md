@@ -176,12 +176,12 @@ Sopimuksesta on tehty kolme samasanaista kappaletta, yksi kullekin osapuolelle.
 
 Jyväskylässä ____.____.2016 
 
-Toimeksiantaja
+Toimeksiantajan edustaja
 
 
 _____________________________________________  / _____________________________________________  
 
-IT
+IT:n edustaja
 
 
 _____________________________________________  / _____________________________________________  
