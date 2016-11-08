@@ -17,10 +17,9 @@ Pilkkominen ja vaiheistus, resurssit
 
 väli- ja lopputulosten hyväksymismenettely, muutosten hallinta, dokumentointi, riskien hallinta, katselmointikäytäntö, projektisuunnitelmaa täydentävät dokumentit, suunnitelmien tarkistus- ja päivitysajankohdat, projektin keskeyttämiskriteerit
 
-
 - 5. Tiedonvälitys ja projektin etenemisen seuranta
 
-asd
+tiedonvälitys, seuranta
 
 - 6. Projektin päättyminen
 
@@ -193,7 +192,12 @@ Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos k
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta
 
+## 5.1 Tiedonvälitys
+
 Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
+
+## 5.2 Seuranta
+
 Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän kokoontuminen, jossa katselmoidaan mitä on saavutettu ja miten tulisi edetä. Tapaaminen voidaan toteuttaa etänä videon välityksellä tai kasvotusten sovitussa tilassa.
 
 # 6. Projektin päättyminen
