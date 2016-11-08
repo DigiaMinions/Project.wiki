@@ -220,5 +220,5 @@ Päätösseminaari pidetään pp.kk.vv, johon osallistuu Ryhmä, IT:n edustaja j
 Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä ja luovutetaan Projektin lopetuksen yhteydessä Toimeksiantajalle lopputuotteen kanssa.
 
 
-Liitteet
+- Liitteet
 Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
