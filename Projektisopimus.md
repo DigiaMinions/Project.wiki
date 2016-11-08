@@ -164,6 +164,7 @@ kustannusten takaisinmaksuvelvollisuutta.
 # 18 LIITTEET
 
 Sopimuksen liitteinä on seuraavat dokumentit:
+- Projektisuunnitelma
 - Vaatimusmäärittely
 - Riskienhallintasuunnitelma
 
