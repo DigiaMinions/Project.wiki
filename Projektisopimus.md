@@ -176,7 +176,7 @@ Sopimuksesta on tehty kolme samasanaista kappaletta, yksi kullekin osapuolelle.
 
 Jyväskylässä ____.____.2016 
 
-Toimeksiantajan edustaja
+Toimeksiantajan edustaja / Projektin omistaja
 
 
 _____________________________________________  / _____________________________________________  
