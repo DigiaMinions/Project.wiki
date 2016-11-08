@@ -161,7 +161,13 @@ osoittautuu epätarkoituksenmukaiseksi. Sopimuksen purkautuessa ei Sopimuksen
 osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden 
 kustannusten takaisinmaksuvelvollisuutta.
 
-# 18 ALLEKIRJOITUKSET JA PÄIVÄYS
+# 18 LIITTEET
+
+Sopimuksen liitteinä on seuraavat dokumentit:
+- Vaatimusmäärittely
+- Riskienhallintasuunnitelma
+
+# 19 ALLEKIRJOITUKSET JA PÄIVÄYS
 
 Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
 allekirjoittaneet nimikirjoituksineen ja nimenselvennöksineen. 
