@@ -129,7 +129,7 @@ Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtor
 
 Kukaan Ryhmän jäsen ei saa palkkaa Projektista Toimeksiantajalta, vaan jäsenet saavat opintopisteitä JAMK:lta vastineeksi työstään.
 
-Projektilla ei ole varsinaista budjettia tai varoja mitä Ryhmä saa käyttää, vaan mahdollisista hankinnoista keskustellaan Projektin Omistajan kanssa ja niistä sovitaan erikseen. Toimeksiantaja sitoutuu hankkimaan Ryhmälle Projektia varten AWS-tilin.
+Projektilla ei ole varsinaista budjettia tai varoja mitä Ryhmä saa käyttää, vaan mahdollisista hankinnoista keskustellaan Projektin Omistajan kanssa ja niistä sovitaan erikseen.
 
 # 4. Laadunvarmistus
 
