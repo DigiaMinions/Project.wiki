@@ -17,6 +17,7 @@ Pilkkominen ja vaiheistus, resurssit
 
 väli- ja lopputulosten hyväksymismenettely, muutosten hallinta, dokumentointi, riskien hallinta, katselmointikäytäntö, projektisuunnitelmaa täydentävät dokumentit, suunnitelmien tarkistus- ja päivitysajankohdat, projektin keskeyttämiskriteerit
 
+
 - 5. Tiedonvälitys ja projektin etenemisen seuranta
 
 - 6. Projektin päättyminen
