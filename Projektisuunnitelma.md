@@ -174,12 +174,11 @@ Projektisopimus, Vaatimusmäärittely ja Projektisuunnitelma liitteineen katselm
 
 ## 4.6 Projektisuunnitelmaa täydentävät dokumentit
 
-* [Riskienhallintasuunnitelma]()
-* [Projektisopimus]()
-* [Vaatimusmäärittely]()
+* [Riskienhallintasuunnitelma](https://github.com/DigiaMinions/Project/wiki/Riskienhallintasuunnitelma)
+* [Projektisopimus](https://github.com/DigiaMinions/Project/wiki/Projektisopimus)
+* [Vaatimusmäärittely](https://github.com/DigiaMinions/Project/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 * [Tekninen dokumentaatio]()
 * [Käyttöohjeet]()
-* [Aikataulu ja resurssit]()
 * [Loppudokumentaatio]()
 
 ## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
