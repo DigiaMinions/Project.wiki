@@ -11,6 +11,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Aihe ja konsepti esitelty asiakkaalle.
 - Dokumenttipohjien sopivuus vahvistettu.
 - Alustava projektisopimus ja projektisuunnitelma tehty katselmoitavaksi.
+- Stack-rakenne alkaa olla selvillä.
 
 ## Ongelmia
 - Ei ole
