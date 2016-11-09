@@ -5,6 +5,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 #Tiimin yleistilanne
 
 - Kirjoitetaan sopimusta, projektisuunnitelmaa, viestintäsuunnitelmaa, riskienhallintasuunnitelmaa ja vaatimusmäärittelyä
+- Selvitellään hankintoja projektia varten, joiden pohjalta voidaan kirjoittaa vaatimusmäärittely tarkemmin
 
 ## Edistymisiä
 
