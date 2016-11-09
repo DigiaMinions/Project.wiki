@@ -30,7 +30,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Tehtävien hallinta|Työnjako|||Kaikki vastuussa|
 |Kommunikaatio toimeksiantajalle|Slack|||Janne Möttölä|
 |Työkalut ja koneet|Henkilökohtaiset koneet ja koulun koneet||||
-|Aikataulussa pysyminen|Github ja trello|||Kaikki|
+|Aikataulussa pysyminen|Github, Slack ja Trello|||Kaikki|
 
 ##Projektidokumentaatio
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
