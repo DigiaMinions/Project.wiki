@@ -36,6 +36,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Projektisuunnitelma|Alustava versio katselmoitavana|||Janne Möttölä|
 |Projektisopimus|Alustava versio katselmoitavana|||Janne Möttölä|
 |Vaatimusmäärittely|Tulossa|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
+|Riskienhallintasuunnitelma|||Marko Leppälahti|
+|Analyysi|||Aleksi Vuorela|
 |Testaussuunnitelma|Tulossa|||TBA|
 |Lähdekoodi|Tulossa|||Kaikki|
 |Tekninen dokumentaatio|Tulossa|||TBA|
