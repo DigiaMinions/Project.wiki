@@ -13,6 +13,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Alustava projektisopimus ja projektisuunnitelma tehty katselmoitavaksi.
 
 ## Ongelmia
+- Ei ole
 
 ## Esteitä
 - Odotellaan että projektin omistaja lähettää ryhmälle NDA:t sähköposteihin katselmoitavaksi.
