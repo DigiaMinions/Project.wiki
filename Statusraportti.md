@@ -15,6 +15,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 ## Ongelmia
 
 ## Esteitä
+- Odotellaan että projektin omistaja lähettää ryhmälle NDA:t sähköposteihin katselmoitavaksi.
 
 # Katselmoinnit
 
