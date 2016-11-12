@@ -28,10 +28,11 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Käyttöliittymä prototyyppi]()
 
 ### Johdatus
-Mikä on tämän dokumentin tehtävä? Mihin se liittyy ? 
+Minä haluan olla johto.
 
 ## Lyhyt tuotekuvaus
-Oleellista tuotteesta? mitä odotetaan?
+
+Valmistettava tuote on ratkaisu lemmikkieläinten etäseurannalle ja -ruokinnalle. Tuotteen tavoite on pystyä seuraamaan lemmikin ruokailukäyttäytymisiä, valvoa ruoan riittoisuutta sekä pystyä lisäämään sitä ruokakulhoon tarvittaessa.
 
 ### Tilaaja
 
@@ -55,18 +56,9 @@ Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelijat ryhmänä Di
 * Jyväskylän Ammattikorkeakoulu
 
 ### Asiakasprofiilit
-* [Analyysi, luku 1. Asiakkaan tarpeiden kartoitus](https://github.com/DigiaMinions/Project/wiki/Analyysi)
+* [Asiakasprofiilit](https://github.com/DigiaMinions/Project/wiki/Analyysi#1-asiakkaan-tarpeiden-kartoitus)
 
-### Asiakaspolku(Customer Journey Maps)
-
-TODO
-
-Millainen on yleinen asiakaspolku. Kuvaa esimerkiksi miten tuotetta käytetään?
-
-
-
-
-## Tuotteen osa-aluejako (Service Domain areas)
+## Tuotteen osa-aluejako
 
 Millaisiin osa-alueiseiin voidaan suunniteltu palvelu jakaa. Alla esimerkkejä
 
