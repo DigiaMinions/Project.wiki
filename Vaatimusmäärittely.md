@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ### Dokumentin versionumero
 
-Versionumero 0.1.
+Versionumero 0.3.
 
 ### Materiaalin luokittelu
 
@@ -15,17 +15,17 @@ Dokumentti on julkinen.
 Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 
 ### Sisältö
-* [Johdatus](#Johdatus)
-* [Lyhyt tuotekuvaus]()
-* [Tilaaja]()
-* [Toimittaja]()
-* [Aikataulu]()
-* [Sidosryhmät ja asiakkaat]()
-* [Tuotteen osa-aluejako]()
-* [Tärkeimmät piirteet/ominaisuudet]()
-* [Käyttötapaukset]()
-* [Riskihallinta]()
-* [Käyttöliittymä prototyyppi]()
+* [Johdatus](#johdatus)
+* [Lyhyt tuotekuvaus](#lyhyt-tuotekuvaus)
+* [Tilaaja](#tilaaja)
+* [Toimittaja](#toimittaja)
+* [Aikataulu](#aikataulu)
+* [Sidosryhmät ja asiakkaat](#sidosryhmät-ja-asiakkaat)
+* [Tuotteen osa-aluejako](#tuotteen-osa-aluejako)
+* [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteet/ominaisuudet)
+* [Käyttötapaukset](#käyttötapaukset)
+* [Riskihallinta](#riskihallinta)
+* [Käyttöliittymä prototyyppi](#käyttöliittymän-prototyyppi)
 
 ### Johdatus
 Minä haluan olla johto.
@@ -79,13 +79,13 @@ ohjelmiston osa-alueita ?
   * Laskutus ?
 
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Tärkeimmät piirteet/ominaisuudet
 
-* [Ominaisuus 1 - linkki kuvaukseen]()
-* [Ominaisuus 2 - linkki kuvaukseen]()
-* [Ominaisuus 3 - linkki kuvaukseen]()
-* [Ominaisuus 4 - linkki kuvaukseen]()
-* [Ominaisuus 5 - linkki kuvaukseen]()
+* Ruoan määrän seuranta
+* Ruoan lisääminen ruokakulhoon
+* Lemmikkieläimen läsnäolon havainnointi(?)
+* Videokuva ruokakulholta
+* Ruoankulutuksen tilastointi ja seuranta
 
 
 ## Käyttötapaukset
@@ -127,5 +127,3 @@ Palveluun liittyvä yleinen prototyyppi (ei ominaisuuskohtainen)
 ### Lähteet
 ### Standardit
 
-0
-Looking
