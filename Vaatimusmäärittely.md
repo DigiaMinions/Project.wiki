@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ### Dokumentin versionumero
 
-Versionumero 0.3.
+Versionumero 0.4.
 
 ### Materiaalin luokittelu
 
@@ -22,10 +22,10 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Aikataulu](#aikataulu)
 * [Sidosryhmät ja asiakkaat](#sidosryhmät-ja-asiakkaat)
 * [Tuotteen osa-aluejako](#tuotteen-osa-aluejako)
-* [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteet/ominaisuudet)
+* [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteetominaisuudet)
 * [Käyttötapaukset](#käyttötapaukset)
 * [Riskihallinta](#riskihallinta)
-* [Käyttöliittymä prototyyppi](#käyttöliittymän-prototyyppi)
+* [Käyttöliittymä prototyyppi](#käyttöliittymä-prototyyppi)
 
 ### Johdatus
 Minä haluan olla johto.
@@ -60,23 +60,19 @@ Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelijat ryhmänä Di
 
 ## Tuotteen osa-aluejako
 
-Millaisiin osa-alueiseiin voidaan suunniteltu palvelu jakaa. Alla esimerkkejä
+Fyysisen tuotteen osa-alueita
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+  * Keskusyksikkö - Raspberry Pi 3 Model B
+  * Ruoan määrän tunnistus - paineanturi?
+  * Ruoan lisäys ruokakulhoon - servot?
+  * Videokuva - Raspin oma kamera?
 
-Tuotteesta on saatavilla seuraavat versiot:
+Tuotteen ohjelmiston osa-alueita
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita ?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Datan keräys ja lähetys verkkoon, laitteen hallinnointi - AWS IoT
+  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon DynamoDB
+  * Kerätyn datan visualisointi käyttäjälle - Amazon QuickSight
+  * Loppukäyttäjän käyttöliittymä, ruoan määrän lisäys?
 
 
 ## Tärkeimmät piirteet/ominaisuudet
@@ -94,7 +90,7 @@ ohjelmiston osa-alueita ?
 
 Tässä vain kaksi tärkeintä. 
 
-* [Palveluun rekisteröityminen](kayttotapaus-pohja)
+* [Palveluun kirjautuminen](kayttotapaus-pohja)
 * [Salasanan vaihto](kayttotapaus-pohja)
 
 
@@ -104,7 +100,6 @@ Tässä vain kaksi tärkeintä.
 
 ### Käytettävyys
 
-
 ## Käyttöliittymä prototyyppi
 
 Palveluun liittyvä yleinen prototyyppi (ei ominaisuuskohtainen)
@@ -113,11 +108,6 @@ Palveluun liittyvä yleinen prototyyppi (ei ominaisuuskohtainen)
 ### Tarvittavat tiedot prototyypin tarkasteluun
 ## Linkki prototyyppiin
 ## Yhteyshenkilö
-
-
-### Palvelun karkea sijoittelunäkymä (Deployment diagram)
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
