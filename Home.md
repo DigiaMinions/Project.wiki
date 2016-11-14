@@ -4,7 +4,7 @@
 
 * 6.10 - 1h Suunnittelu
 * 19.10 - 2h Dokumentointi
-* 30.10 - 2h Dokumentointi
+* 30.10 - 3h Dokumentointi
 * 31.10 - 3h Dokumentointi
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 8.11 - 2h tarvikkeiden kartoitus ja dokumentointi
