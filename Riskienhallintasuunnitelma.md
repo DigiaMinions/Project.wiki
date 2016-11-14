@@ -10,11 +10,11 @@
 | RIS09 | Aika loppuu kesken| v2 | | | | Neuvotellaan asiakkaan kanssa, mitkä jäljellä olevista tekemättömistä ominaisuuksista olisi tärkeintä saada tehtyä|
 
 
-| Vakavuusluokka | kuvaus | Muuta |
-|:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
-| V2 | | | 
-| V3 | | | 
-| V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| Vakavuusluokka | todennäköisyys | kuvaus | Muuta |
+|:----:|:----:|:----:|:----:|
+| V1 | Vakava ongelma | hyvin suuri | | 
+| V2 | | | |
+| V3 | | | |
+| V4 | | | |
+| V5 | Ei haittaa, mutta tarkkailaan | ei todennäköistä | |
 
