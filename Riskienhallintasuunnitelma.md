@@ -8,7 +8,7 @@
 | RIS07 | Ryhmän jäsen(et) hukkuvat talven aikana lumihankeen eivätkä ilmaannu paikalle ennen kuin projekti on ohi| v1 | v4 | 4 | | Yritetään olla yhteydessä, ja jos ei saada kontaktia, niin jaetaan työt jäljellä olevien jäsenten kesken jos mahdollista. Muussa tapauksessa ollaan yhteydessä asiakkaaseen, ja yritetään muuttaa vaatimukset vastaamaan paremmin sen hetkisiä henkilöstöresursseja |
 | RIS08 | Projektin kustannukset karkaavat käsistä | v3 | v4 | 12 | | Rajoitukset aws-tilille, niin näin ei pääse käymään|
 | RIS09 | Aika loppuu kesken| v2 | v3 | 6 | | Neuvotellaan asiakkaan kanssa, mitkä jäljellä olevista tekemättömistä ominaisuuksista olisi tärkeintä saada tehtyä|
-
+| RIS10 | Projektitilan koneet ei toimi| v3 | v3 | 9 | | Käydään huutamassa labrainsseille ja toivotaan että tilanne korjaantuu nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua|
 
 | Vakavuusluokka | kuvaus | todennäköisyys | Muuta |
 |:----:|:----:|:----:|:----:|
