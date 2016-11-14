@@ -6,8 +6,8 @@
 | RIS09 | Aika loppuu kesken| v2 | v3 | 6 | | Neuvotellaan asiakkaan kanssa, mitkä jäljellä olevista tekemättömistä ominaisuuksista olisi tärkeintä saada tehtyä|
 | RIS05 | Elektroniikka hajoaa huolimattomasta käsittelystä johtuen | v2 | v4 | 8 | | Ehkäistään tämä ongelma pitämällä laite yhdessä sijainnissa, jolloin sen käsittelyn tarve saadaan minimoitua|
 | RIS06 | Elektroniikka hajoaa käyttäjästä riippumattomista syistä | v2 | v4 | 8 | | Jos budjetissa varaa, niin uudet osat tilaukseen mahdollisimman nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua.|
-| RIS08 | Projektin kustannukset karkaavat käsistä | v3 | v4 | 12 | | Rajoitukset aws-tilille, niin näin ei pääse käymään|
 | RIS10 | Projektitilan koneet ei toimi| v3 | v3 | 9 | | Käydään huutamassa labrainsseille ja toivotaan että tilanne korjaantuu nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua|
+| RIS08 | Projektin kustannukset karkaavat käsistä | v3 | v4 | 12 | | Rajoitukset aws-tilille, niin näin ei pääse käymään|
 | RIS02 | Osaaminen loppuu kesken| v3 | v4 | 12 |   | Etsitään ja konsultoiidaan henkilöä kenellä on osaamista kyseiseen asiaan|
 
 | Vakavuusluokka | kuvaus | todennäköisyys | Muuta |
