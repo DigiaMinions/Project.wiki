@@ -1,4 +1,4 @@
-| RISKI ID |	Kuvaus | Vakavuus | Todennäköisyys | Tulo | Kuka hoitaa | Kuka hoitaa| Miten toimitaan |
+| RISKI ID |	Kuvaus | Vakavuus | Todennäköisyys | Tulo | Kuka hoitaa| Miten toimitaan |
 |:----|:----|:----|:----|:----|:----|:----|:----|
 | RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 | v1 | 3  |   | Lyhyen sairastumisen aikana ei syytä toimia. pidempikestoisen sairastumisen aikana jaetaan sairastuneen henkilön työt muiden projektin jäsenten kesken jos mahdollista |
 | RIS02 | Osaaminen loppuu kesken| v3 | v4 | 12 |   | Etsitään ja konsultoiidaan henkilöä kenellä on osaamista kyseiseen asiaan|
