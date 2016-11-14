@@ -30,6 +30,7 @@
 
 * 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 13.11 - 4h Dokumentointia
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
