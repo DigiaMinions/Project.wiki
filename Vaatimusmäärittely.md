@@ -88,11 +88,7 @@ Tuotteen ohjelmiston osa-alueita
 
 ### Tärkeimmät käyttötapaukset  (Yleiset käyttötapaukset)
 
-Tässä vain kaksi tärkeintä. 
-
-* [Palveluun kirjautuminen](kayttotapaus-pohja)
-* [Salasanan vaihto](kayttotapaus-pohja)
-
+![](http://imgur.com/a/myuio)
 
 ## Riskihallinta
 
