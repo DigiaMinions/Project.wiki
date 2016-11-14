@@ -1,6 +1,6 @@
 | RISKI ID |	Kuvaus | Vakavuus | Kuka hoitaa | Miten toimitaan |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  Projektipäällikkö | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
