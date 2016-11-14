@@ -6,6 +6,7 @@
 
 ## Janne
 
+* 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
 * 19.10 - 2h Dokumentointi
 * 30.10 - 4h Dokumentointi
@@ -16,18 +17,21 @@
 
 ## Miika
 
+* 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 
 ## Aleksi
 
+* 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 
 ## Marko
 
+* 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 
 ## Sami
-
+* 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
