@@ -88,7 +88,7 @@ Tuotteen ohjelmiston osa-alueita
 
 ### Tärkeimmät käyttötapaukset  (Yleiset käyttötapaukset)
 
-![](http://imgur.com/a/myuio)
+![](http://i.imgur.com/di1Dmdf.png)
 
 ## Riskihallinta
 
