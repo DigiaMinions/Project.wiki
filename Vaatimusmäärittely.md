@@ -86,8 +86,6 @@ Tuotteen ohjelmiston osa-alueita
 
 ## Käyttötapaukset
 
-### Tärkeimmät käyttötapaukset  (Yleiset käyttötapaukset)
-
 ![](http://i.imgur.com/di1Dmdf.png)
 
 ## Riskihallinta
