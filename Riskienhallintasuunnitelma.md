@@ -6,10 +6,9 @@
 | RIS05 | Elektroniikka hajoaa huolimattomasta käsittelystä johtuen | v2 | | Ehkäistään tämä ongelma pitämällä laite yhdessä sijainnissa, jolloin sen käsittelyn tarve saadaan minimoitua|
 | RIS06 | Elektroniikka hajoaa käyttäjästä riippumattomista syistä | v2 | | Jos budjetissa varaa, niin uudet osat tilaukseen mahdollisimman nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua.|
 | RIS07 | Ryhmän jäsen(et) hukkuvat talven aikana lumihankeen eivätkä ilmaannu paikalle ennen kuin projekti on ohi| v1 | | Yritetään olla yhteydessä, ja jos ei saada kontaktia, niin jaetaan työt jäljellä olevien jäsenten kesken jos mahdollista. Muussa tapauksessa ollaan yhteydessä asiakkaaseen, ja yritetään muuttaa vaatimukset vastaamaan paremmin sen hetkisiä henkilöstöresursseja |
-| RIS08 | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
+| RIS08 | Projektin kustannukset karkaavat käsistä | v3 | | Rajoitukset aws-tilille, niin näin ei pääse käymään|
+| RIS09 | Aika loppuu kesken| v2 | | Neuvotellaan asiakkaan kanssa, mitkä jäljellä olevista tekemättömistä ominaisuuksista olisi tärkeintä saada tehtyä|
+
 
 | Vakavuusluokka | kuvaus | Muuta |
 |:----:|:----:|:----:|
