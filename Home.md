@@ -13,12 +13,14 @@
 * 31.10 - 3h Dokumentointi
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 8.11 - 2h tarvikkeiden kartoitus ja dokumentointi
+* 21.11 - 3h Suunnittelua
 
 
 ## Miika
 
 * 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 21.11 - 3h Suunnittelua
 
 ## Aleksi
 
@@ -39,3 +41,4 @@
 * 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 21.11 - 3h Suunnittelua
