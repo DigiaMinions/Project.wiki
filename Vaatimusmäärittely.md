@@ -113,7 +113,7 @@ Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan
 ##### Kokoaminen ja käyttöönotto
 Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
-Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteydenotto AWS IoT-tiliin
+Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
 #### 3. Quicksight
 
 ### Toiminnallisuudet ja toteuttamisjärjestys
