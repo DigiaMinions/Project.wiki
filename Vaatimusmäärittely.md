@@ -19,7 +19,6 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Lyhyt tuotekuvaus](#lyhyt-tuotekuvaus)
 * [Tilaaja](#tilaaja)
 * [Toimittaja](#toimittaja)
-* [Aikataulu](#aikataulu)
 * [Sidosryhmät ja asiakkaat](#sidosryhmät-ja-asiakkaat)
 * [Tuotteen osa-aluejako](#tuotteen-osa-aluejako)
 * [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteetominaisuudet)
@@ -46,9 +45,6 @@ Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelijat ryhmänä Di
  * Aleksi Vuorela
  * Sami Autio
  * Marko Leppälahti
-
-### Aikataulu
-[Projektin aikataulu](https://github.com/DigiaMinions/Project/wiki/Resurssit-ja-aikataulu)
 
 ## Sidosryhmät ja asiakkaat 
 ### Sidosryhmät
