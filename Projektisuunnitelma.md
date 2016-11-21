@@ -77,6 +77,7 @@ Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instit
 ### Tukiryhmä
 
 - Pasi Lantiainen, Digia, pasi.lantiainen@digia.com
+- Pasi Manninen, JAMK, pasi.manninen@jamk.fi
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
