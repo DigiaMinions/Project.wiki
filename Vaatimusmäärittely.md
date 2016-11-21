@@ -95,7 +95,7 @@ Tuotteen ohjelmiston osa-alueita
 ## Fyysisen tuotteen prototyyppi
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
 
-## Arkkitehtuuri prototyyppi
+## Softan rakenteen prototyyppi
 ![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/arkkitehtuuri.png)
 
 ### Prototyypin esittely
