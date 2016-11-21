@@ -24,7 +24,9 @@
 
 * 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
+* 1.11 - 2h Analyysin kirjoittaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 21.11 - 3h Suunnittelua
 
 ## Marko
 
