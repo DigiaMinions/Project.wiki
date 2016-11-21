@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ### Dokumentin versionumero
 
-Versionumero 0.4.
+Versionumero 0.5.
 
 ### Materiaalin luokittelu
 
@@ -63,8 +63,10 @@ Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelijat ryhmänä Di
 Fyysisen tuotteen osa-alueita
 
   * Keskusyksikkö - Raspberry Pi 3 Model B
-  * Ruoan määrän tunnistus - paineanturi?
-  * Ruoan lisäys ruokakulhoon - servot?
+  * Ruoan määrän tunnistus - 1KG Scale Load Cell Weight Weighing Sensor + HX711 AD Module
+!(http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)[http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g]
+
+  * Ruoan lisäys ruokakulhoon - SM-S4315M Servo
   * Videokuva - Raspin oma kamera?
 
 Tuotteen ohjelmiston osa-alueita
