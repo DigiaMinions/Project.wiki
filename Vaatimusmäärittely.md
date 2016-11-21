@@ -92,9 +92,8 @@ Tuotteen ohjelmiston osa-alueita
 
 ### Käytettävyys
 
-## Käyttöliittymä prototyyppi
+## Fyysisen tuotteen prototyyppi
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
-Palveluun liittyvä yleinen prototyyppi (ei ominaisuuskohtainen)
 
 ## Arkkitehtuuri prototyyppi
 ![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/arkkitehtuuri.png)
