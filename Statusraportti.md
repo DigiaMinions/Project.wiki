@@ -13,12 +13,14 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Dokumenttipohjien sopivuus vahvistettu.
 - Alustava projektisopimus ja projektisuunnitelma tehty katselmoitavaksi.
 - Stack-rakenne alkaa olla selvillä.
+- Tilattavat osat tiedossa.
+- Ryhmä saanut NDA:n katselmoitavaksi.
 
 ## Ongelmia
 - Ei ole
 
 ## Esteitä
-- Odotellaan että projektin omistaja lähettää ryhmälle NDA:t sähköposteihin katselmoitavaksi.
+- Ei ole
 
 # Katselmoinnit
 
