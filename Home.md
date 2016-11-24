@@ -41,4 +41,5 @@
 * 4.10 - 1h Tilaajan tapaaminen
 * 6.10 - 1h Suunnittelu
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 16.11 - 1h Anturien etsiminen
 * 21.11 - 3h Suunnittelua
