@@ -17,10 +17,10 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Ryhmä saanut NDA:n katselmoitavaksi.
 
 ## Ongelmia
-- Ei ole
+- Projektin omistaja liian kiireinen lukemaan dokumentaatioita.
 
 ## Esteitä
-- Ei ole
+- Projekti ei etene ennen kun saadaan allekirjoitettua sopimukset.
 
 # Katselmoinnit
 
