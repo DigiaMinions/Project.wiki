@@ -4,17 +4,9 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Kirjoitetaan sopimusta, projektisuunnitelmaa, viestintäsuunnitelmaa, riskienhallintasuunnitelmaa ja vaatimusmäärittelyä
-- Selvitellään hankintoja projektia varten, joiden pohjalta voidaan kirjoittaa vaatimusmäärittely tarkemmin
+- Odotellaan vastauksia projektinomistajalta
 
 ## Edistymisiä
-
-- Aihe ja konsepti esitelty asiakkaalle.
-- Dokumenttipohjien sopivuus vahvistettu.
-- Alustava projektisopimus ja projektisuunnitelma tehty katselmoitavaksi.
-- Stack-rakenne alkaa olla selvillä.
-- Tilattavat osat tiedossa.
-- Ryhmä saanut NDA:n katselmoitavaksi.
 
 ## Ongelmia
 - Projektin omistaja liian kiireinen lukemaan dokumentaatioita.
