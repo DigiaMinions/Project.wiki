@@ -31,3 +31,4 @@
 * Tilattavat osat tiedossa.
 * Ryhmä saanut NDA:n katselmoitavaksi.
 * Todettu että NDA voidaan allekirjoittaa.
+* Alustava teline laitteille hahmoteltu
