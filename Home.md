@@ -36,7 +36,7 @@
 * 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 13.11 - 4h Dokumentointia
-* 21.11 - xh AWS IOT selvittelyä
+* 21.11 - 3h AWS IOT selvittelyä
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
