@@ -20,6 +20,7 @@
 
 * 4.10 - 1h Tilaajan tapaaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
+* 20.11 - 3h Dokumentointi
 * 21.11 - 3h Suunnittelua
 
 ## Aleksi
