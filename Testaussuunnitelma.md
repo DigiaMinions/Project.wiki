@@ -15,8 +15,8 @@ Toteutetaan nelivaiheinen CI/CD-putki tutoriaalin mukaan:
 4. Jatkuva julkaisu **AWS CodePipeline**
   * Asennetaan Jenkinsiin AWS CodePipeline Plugin
 
-Testaussuunnitelma
-IEEE829
+## Testaussuunnitelma (IEEE829)
+
 1. Johdanto
 2. Testauksen kohde ja tavoitteet
 3. Testausympäristö
