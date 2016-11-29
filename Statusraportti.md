@@ -8,11 +8,15 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 ## Edistymisiä
 
+- Tavattu projektin omistajan kanssa ja allekirjoitettu NDA-sopimuksia. Yhdellä vielä allekirjoittamatta.
+- Sovittu aikataulu projektin alustavien dokumenttien valmistumiseen ja katselmointiin
+- Vaihdettu puhelinnumeroita projektinomistajan kanssa
+
 ## Ongelmia
-- Projektin omistaja liian kiireinen lukemaan dokumentaatioita.
+- Ei ole.
 
 ## Esteitä
-- Projekti ei etene ennen kun saadaan allekirjoitettua sopimukset.
+- Ei ole.
 
 # Katselmoinnit
 
