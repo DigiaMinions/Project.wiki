@@ -6,8 +6,8 @@ Toteutetaan nelivaiheinen CI/CD-putki tutoriaalin mukaan:
 1. Versionhallinta **Github**
   * Uudet muutokset koodiin pusketaan Githubiin
 
-2. Buildaus **Jenkins**
-  * Hostataan Jenkins build-serveri Amazon EC2 instanssiin, oikeudet hoidetaan IAM rolen kautta
+2. Jatkuva integraatio **Jenkins**
+  * Hostataan Jenkins build-serveri Amazon EC2 instanssiin, oikeudet IAM rolen kautta
 
 3. Testausautomaatio **Jenkins**
   * Uuden buildin yhteydessä ajetaan testit läpi Jenkinsillä automaattisesti
