@@ -14,6 +14,8 @@
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 8.11 - 2h tarvikkeiden kartoitus ja dokumentointi
 * 21.11 - 3h Suunnittelua
+* 28.11 - 1h projektin ongelmien läpikäyntiä
+* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 
 
 ## Miika
@@ -22,6 +24,7 @@
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 20.11 - 3h Dokumentointi
 * 21.11 - 3h Suunnittelua
+* 28.11 - 1h projektin ongelmien läpikäyntiä
 
 ## Aleksi
 
@@ -30,6 +33,8 @@
 * 1.11 - 2h Analyysin kirjoittaminen
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 21.11 - 3h Suunnittelua
+* 28.11 - 1h projektin ongelmien läpikäyntiä
+* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 
 ## Marko
 
@@ -37,6 +42,8 @@
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 13.11 - 4h Dokumentointia
 * 21.11 - 3h AWS IOT selvittelyä
+* 28.11 - 1h projektin ongelmien läpikäyntiä
+* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
@@ -44,3 +51,5 @@
 * 2.11 - 5h Stackin kartoitus ja suunnittelu
 * 16.11 - 1h Anturien etsiminen
 * 21.11 - 3h Suunnittelua
+* 28.11 - 1h projektin ongelmien läpikäyntiä
+* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
