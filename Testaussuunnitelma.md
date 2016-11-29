@@ -6,7 +6,7 @@ Testaussuunnitelmadokumentin tavoitteena on kuvata järjestelmälle suoritettava
 
 ## 2. Testauksen kohde ja tavoitteet
 
-Testauksen kohteena on 
+Testauksen kohteena on Digialle tuottamamme IoT-stack ratkaisu. Automatisoiduilla testeillä varmistamme järjestelmän toiminnan muutosten jälkeen, joita tulee jatkuvasti kehityksen aikana. Järjestelmän oleelliset funktiot, erityisesti dataa käsittelevät, testataan huolella. Näin varmistetaan esitettävän datan oikeellisuus, joka on erittäin tärkeää tuotteemme kannalta.
 
 ## 3. Testausympäristö
 
