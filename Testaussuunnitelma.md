@@ -42,7 +42,29 @@ Toteutetaan nelivaiheinen CI/CD-putki käyttäen **AWS CodePipelineä** tutoriaa
 Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-plugarilla tuotetaan automaattisesti testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset.
 
 ## 5. Testausstrategia ja integrointisuunnitelma
+
+**TODO**
+
 ## 6. Toimintojen testitapaukset, hyväaksymiskriteerit
+
+| Testitapaus | Odotettu tulos |
+| ------------- |:-------------:|
+| Käyttäjä kirjautuu sisään web-applikaatioon | Käyttäjä pääsee sisään hallitsemaan laitetta |
+| Käytäjä luo profiilin koiralleen | Koiran profiili tietoineen tallennetaan kantaan |
+| Käyttäjä lisää ruokaa kuppiin napilla | Laite syöttää ruokaa kuppiin |
+| Käyttäjä luo päivittäisen, ajastetun "Meal Planin" | Laite syöttää ruokaa kuppiin automaattisesti määriteltyjen aikojen mukaan |
+| Käyttäjä klikkaa auki näkymän kupin tämän hetkisestä ruoka tilanteesta | Piirretään kuva ruudulle, kuinka paljon kupissa on ruokaa |
+| Käyttäjä klikkaa auki näkymän ruokailu graafeista | Piirretään graafit ruudulle |
+| Käyttäjä klikkaa auki live stream näkymän | Näytetään live stream web-kameran välityksellä |
+
 ## 7. Ei-toiminnallisten ominaisuuksien testaaminen
+
+**TODO**
+
 ## 8. Erikoistilanteet
+
+**TODO**
+
 ## 9. Ominaisuudet, joita ei testata
+
+**TODO**
