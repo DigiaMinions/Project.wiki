@@ -45,7 +45,7 @@ Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-pl
 
 **TODO**
 
-## 6. Toimintojen testitapaukset, hyväaksymiskriteerit
+## 6. Toimintojen testitapaukset, hyväksymistestit
 
 | Testitapaus | Odotettu tulos |
 | ------------- |:-------------:|
