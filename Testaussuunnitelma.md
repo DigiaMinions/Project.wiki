@@ -54,7 +54,7 @@ Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-pl
 | Käyttäjä lisää ruokaa kuppiin napilla | Laite syöttää ruokaa kuppiin |
 | Käyttäjä luo päivittäisen, ajastetun "Meal Planin" | Laite syöttää ruokaa kuppiin automaattisesti määriteltyjen aikojen mukaan |
 | Käyttäjä klikkaa auki näkymän kupin tämän hetkisestä ruoka tilanteesta | Piirretään kuva ruudulle, kuinka paljon kupissa on ruokaa |
-| Käyttäjä klikkaa auki näkymän ruokailu graafeista | Piirretään graafit ruudulle |
+| Käyttäjä klikkaa auki näkymän ruokailuun liittyvistä graafeista | Piirretään graafit ruudulle |
 | Käyttäjä klikkaa auki live stream näkymän | Näytetään live stream web-kameran välityksellä |
 
 ## 7. Ei-toiminnallisten ominaisuuksien testaaminen
