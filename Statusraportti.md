@@ -4,7 +4,9 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Odotellaan vastauksia projektinomistajalta
+- Tuotetaan projektisuunnitelmaan tarkempi aikataulu 7.12 mennessä
+- Tuotetaan projektisuunnitelmaan hahmotelma testausautomaatiosta
+- Toimitetaan projektisopimus kaikkine tarpeellisine liitteineen katselmoitavaksi 12.12
 
 ## Edistymisiä
 
