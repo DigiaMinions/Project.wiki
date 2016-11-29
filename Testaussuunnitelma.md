@@ -14,7 +14,7 @@ Järjestelmän oleelliset funktiot, erityisesti dataa käsittelevät, testataan 
 
 ### CI/CD-putki
 
-Toteutetaan nelivaiheinen CI/CD-putki tutoriaalin mukaan: [https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html](https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html)
+Toteutetaan nelivaiheinen CI/CD-putki käyttäen **AWS CodePipelineä** tutoriaalin mukaan: [https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html](https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html)
 
 1. Versionhallinta **Github**
   * Uudet muutokset koodiin pusketaan Githubiin
@@ -23,7 +23,8 @@ Toteutetaan nelivaiheinen CI/CD-putki tutoriaalin mukaan: [https://docs.aws.amaz
   * Dev-branchi mergetään masteriin kun homma todetaan toimivaksi
 
 2. Jatkuva integraatio **Jenkins**
-  * Hostataan Jenkins build-serveri Amazon EC2 instanssiin, oikeudet hoidetaan IAM rolen kautta
+  * Hostataan Jenkins build-serveri Amazon EC2 instanssiin, oikeudet IAM rolen kautta
+  * Asennetaan Jenkinsiin AWS CodePipeline Plugin
   * Vältytään yhteensopivuus ongelmilta myöhemmin. Ne huomataan heti, kun integraatio tehdään jokaisen muutoksen yhteydessä
   * Buildi tehdään aina samalle alustalle, vältytään "Kyllä tämä toimi minun koneellani..." -ongelmalta
 
@@ -32,10 +33,14 @@ Toteutetaan nelivaiheinen CI/CD-putki tutoriaalin mukaan: [https://docs.aws.amaz
   * Testaus framework: [Mocha](https://mochajs.org/)?
     * Mm. [SC5 serverless boilerplate](https://github.com/SC5/sc5-serverless-boilerplate) käyttää Mochaa 
 
-4. Jatkuva julkaisu **AWS CodePipeline**
-  * Asennetaan Jenkinsiin AWS CodePipeline Plugin
+4. Jatkuva julkaisu **AWS CodeDeploy**
+  * Julkaistaan automaattisesti uusin versio jokaisen onnistuneen buildin jälkeen
+  * Julkaisu tapahtuu Amazon EC2 instanssiin
 
 ## 4. Testauksen organisointi ja raportointi
+
+Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-plugarilla tuotetaan automaattisesti testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset.
+
 ## 5. Testausstrategia ja integrointisuunnitelma
 ## 6. Toimintojen testitapaukset, hyväaksymiskriteerit
 ## 7. Ei-toiminnallisten ominaisuuksien testaaminen
