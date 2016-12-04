@@ -1,4 +1,4 @@
-#Syksy 2016
+# Syksy 2016
 
 ## Pre-sprints, viikot 44-48
 
@@ -12,6 +12,8 @@
 - 12.12 Projektisopimus kaikkine oleellisine liitteineen valmiina esiteltäväksi ja katselmoitavaksi
 - 16.12 Projektinsopimuksen allekirjoitus
 - Osien tilaus
+
+# Kevät 2017
 
 ## Sprint 1, viikko 1
 
