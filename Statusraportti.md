@@ -30,7 +30,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |:----:|:----:|:----:|:----:|:----:|
 |Työskentelytilat|D431, neloskerroksen projektitilat ja koti|||-|
 |Versionhallinta, lähdekoodi|Github|||Kaikki vastuussa|
-|Tehtävien hallinta|Työnjako|||Kaikki vastuussa|
+|Tehtävien hallinta|Työnjako|||Janne Möttölä|
 |Kommunikaatio toimeksiantajalle|Slack, puhelin|||Janne Möttölä|
 |Työkalut ja koneet|Henkilökohtaiset koneet ja koulun koneet||||
 |Aikataulussa pysyminen|Github, Slack ja Trello|||Kaikki|
