@@ -19,13 +19,7 @@ Mock-rajapintojen toteutusta
 
 ## Sprint 2, viikko 2
 
-Raspberry pi:n konfigurointi ?
-Mock-rajapintojen toteutusta ja integrointia
-- AWS IoT
-- DynamoDB
-- Amazon QuickSight
-- Servot
-- Kamera
+Mock-rajapintojen toteutus ja integrointi
 
 ## Sprint 3, viikko 3
 
