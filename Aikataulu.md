@@ -12,6 +12,7 @@
 - 12.12 Projektisopimus kaikkine oleellisine liitteineen valmiina esiteltäväksi ja katselmoitavaksi
 - 16.12 Projektinsopimuksen allekirjoitus
 - Osien tilaus
+- Valmistelevaa tutkimusta ja toteutusta työkaluketjuista
 
 # Kevät 2017
 
