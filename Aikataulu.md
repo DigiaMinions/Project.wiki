@@ -6,13 +6,12 @@
 - Keskustellaan asiakkaan kanssa toimeksiannosta
 - Hahmotellaan toteutusta
 
-## Sprint 0, viikot 48 - 52
-
-### Projektin käynnistys
+## Sprint 0, Projektin käynnistys, viikot 48 - 52
 
 - 7.12 mennessä alustava aikataulutus valmiina
 - 12.12 Projektisopimus kaikkine oleellisine liitteineen valmiina esiteltäväksi ja katselmoitavaksi
 - 16.12 Projektinsopimuksen allekirjoitus
+- Osien tilaus
 
 ## Sprint 1, viikko 1
 
