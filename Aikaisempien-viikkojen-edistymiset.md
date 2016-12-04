@@ -32,3 +32,11 @@
 * Ryhmä saanut NDA:n katselmoitavaksi.
 * Todettu että NDA voidaan allekirjoittaa.
 * Alustava teline laitteille hahmoteltu
+
+## Viikko 48
+
+- Tavattu projektin omistajan kanssa ja allekirjoitettu NDA-sopimuksia. Yhdellä vielä allekirjoittamatta.
+- Sovittu aikataulu projektin alustavien dokumenttien valmistumiseen ja katselmointiin
+- Vaihdettu puhelinnumeroita projektinomistajan kanssa
+- Aloitettu testausdokumentaatio
+- Aloitettu projektin aikataulun dokumentointi
