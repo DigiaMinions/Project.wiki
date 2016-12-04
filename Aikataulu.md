@@ -69,3 +69,9 @@ Fyysisen rungon teko ja osien kiinnitys
 ## Sprint 8, viikko 8
 - Testausta
 - Loppudokumentaatio
+
+## Projektin luovutus
+
+- Dokumentaatiot
+- Tuote
+- Muuta?
