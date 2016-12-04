@@ -59,12 +59,12 @@ Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-pl
 
 ## 7. Ei-toiminnallisten ominaisuuksien testaaminen
 
-**TODO**
+Mikäli aika riittää, suoritetaan skaalautuvuus- ja suorituskykytestejä, joilla pyritään selvittämään valitun stack rakenteen valmiutta tuotannossa käyttämiselle.
 
 ## 8. Erikoistilanteet
 
-**TODO**
+Projektin edetessä pyritään ajattelemaan mitkä voisivat olla niitä erikoistilainteita, joita tuotteen käytössä saattaisi ilmetä. Näille tehdään testejä riippuen tilanteen vakavuudesta.
 
 ## 9. Ominaisuudet, joita ei testata
 
-**TODO**
+Käyttöliittymän käyttäjäystävällisyyttä ja käytettävyyttä tullaan testaamaan joko vähän tai ei ollenkaan.
