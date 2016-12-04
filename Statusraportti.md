@@ -14,7 +14,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Sovittu aikataulu projektin alustavien dokumenttien valmistumiseen ja katselmointiin
 - Vaihdettu puhelinnumeroita projektinomistajan kanssa
 - Aloitettu testausdokumentaatio
-- Aloitettu aikataulun dokumentointi
+- Aloitettu projektin aikataulun dokumentointi
 
 ## Ongelmia
 - Ei ole.
@@ -41,10 +41,11 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Salassapitosopimus|Tulossa|||Janne Möttölä|
 |Projektisuunnitelma|Alustava versio katselmoitavana|||Janne Möttölä|
 |Projektisopimus|Alustava versio katselmoitavana|||Janne Möttölä|
+|Aikataulu|Tulossa|||Janne Möttölä|
 |Vaatimusmäärittely|Tulossa|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
 |Riskienhallintasuunnitelma|Tulossa|||Marko Leppälahti|
 |Analyysi|Tehty|||Aleksi Vuorela|
-|Testaussuunnitelma|Tulossa|||TBA|
+|Testaussuunnitelma|Tulossa|||Aleksi Vuorela, Sami Autio|
 |Lähdekoodi|Tulossa|||Kaikki|
 |Tekninen dokumentaatio|Tulossa|||TBA|
 |Käyttöohje|Tulossa|||TBA|
