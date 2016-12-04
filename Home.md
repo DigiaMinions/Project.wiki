@@ -16,6 +16,7 @@
 * 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
+* 04.11 - 3h aikataulun hahmottelua ja dokumentointia
 
 
 ## Miika
