@@ -13,6 +13,8 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Tavattu projektin omistajan kanssa ja allekirjoitettu NDA-sopimuksia. Yhdellä vielä allekirjoittamatta.
 - Sovittu aikataulu projektin alustavien dokumenttien valmistumiseen ja katselmointiin
 - Vaihdettu puhelinnumeroita projektinomistajan kanssa
+- Aloitettu testausdokumentaatio
+- Aloitettu aikataulun dokumentointi
 
 ## Ongelmia
 - Ei ole.
