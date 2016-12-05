@@ -20,7 +20,7 @@
 
 Mock-rajapintojen toteutusta
 - AWS IoT
-- DynamoDB
+- Database - mikä?
 - Amazon QuickSight
 - Servot
 - Kamera
@@ -47,7 +47,7 @@ Työkaluketjun pystytys ja integrointi jatkuvaan integraatioon, testaukseen ja j
 
 Integroinnit raudan ja rajapintojen välillä
 - AWS IoT
-- DynamoDB
+- Database - mikä?
 - Amazon QuickSight
 - Servot
 - Kamera
