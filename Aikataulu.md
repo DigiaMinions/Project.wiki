@@ -16,7 +16,7 @@
 
 # Kevät 2017
 
-## Sprint 1, viikko 1
+## Sprint 1, 2.1 - 8.1
 
 Mock-rajapintojen toteutusta
 - AWS IoT
@@ -25,25 +25,25 @@ Mock-rajapintojen toteutusta
 - Servot
 - Kamera
 
-## Sprint 2, viikko 2
+## Sprint 2, 9.1 - 15.1
 
 Mock-rajapintojen toteutus ja integrointi yhteen
 
-## Sprint 3, viikko 3
+## Sprint 3, 16.1 - 22.1
 
 Työkaluketjun pystytys ja integrointi jatkuvaan integraatioon, testaukseen ja julkaisuun.
 - Github
 - Jenkins
 - AWS CodeDeploy
 
-## Sprint 4, viikko 4
+## Sprint 4, 23.1 - 29.1
 
 - Työkaluketjun pystytys ja integrointi jatkuu
 - Mockien testausta
 - Vaatimusmäärittelyn tarkennus
 - Raspberry Pi:n konfigurointia
 
-## Sprint 5, viikko 5
+## Sprint 5, 30.1 - 5.2
 
 Integroinnit raudan ja rajapintojen välillä
 - AWS IoT
@@ -57,21 +57,21 @@ Fyysisen rungon teko ja osien kiinnitys
 - Raspberry Pi
 - Painoanturi
 
-## Sprint 6, viikko 6
+## Sprint 6, 6.2 - 12.2
 
 - Git-kloonin pystyttämisen automatisointi
 - Testausta
 
-## Sprint 7, viikko 7
+## Sprint 7, 13.2 - 19.2
 
 - Git-kloonin pystyttämisen automatisointi
 - Testausta
 
-## Sprint 8, viikko 8
+## Sprint 8, 20.2 - 26.2
 - Testausta
 - Loppudokumentaatio
 
-## Projektin luovutus
+## Projektin luovutus 27.2
 
 - Dokumentaatiot
 - Tuote
