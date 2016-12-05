@@ -10,14 +10,9 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 ## Edistymisiä
 
-- Tavattu projektin omistajan kanssa ja allekirjoitettu NDA-sopimuksia. Yhdellä vielä allekirjoittamatta.
-- Sovittu aikataulu projektin alustavien dokumenttien valmistumiseen ja katselmointiin
-- Vaihdettu puhelinnumeroita projektinomistajan kanssa
-- Aloitettu testausdokumentaatio
-- Aloitettu projektin aikataulun dokumentointi
-
 ## Ongelmia
-- Ei ole.
+- Ilmeni että QuickSight ei tue DynamoDB:tä. Täytyy valita vaihtoehtoinen database.
+- QuickSightissa epäselkeyksiä embedding-mahdollisuuksissa.
 
 ## Esteitä
 - Ei ole.
