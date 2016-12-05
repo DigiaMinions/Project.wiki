@@ -8,7 +8,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Tuotetaan projektisuunnitelmaan hahmotelma testausautomaatiosta
 - Toimitetaan projektisopimus kaikkine tarpeellisine liitteineen katselmoitavaksi 12.12
 
-## Edistymisiä
+## Edistymisiä tällä viikolla
 
 ## Ongelmia
 - Ilmeni että QuickSight ei tue DynamoDB:tä. Täytyy valita vaihtoehtoinen database.
