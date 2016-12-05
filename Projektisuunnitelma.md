@@ -100,7 +100,7 @@ Valmistaa tuotteen ja dokumentaatiot.
 # 3 Aikataulu ja resurssit
 
 Projekti lähtee käyntiin syksyllä 2016 ja valmistuu keväällä 2017.
-Tarkempi aikataulu on nähtävissä [Aikataulut dokumentaatiossa](https://github.com/DigiaMinions/Project/wiki/Aikataulu).
+Tarkempi aikataulu on nähtävissä [Aikatauludokumentaatiossa](https://github.com/DigiaMinions/Project/wiki/Aikataulu).
 
 ## 3.1 Pilkkominen ja vaiheistus
 
