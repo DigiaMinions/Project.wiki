@@ -6,7 +6,7 @@
 - Keskustellaan asiakkaan kanssa toimeksiannosta
 - Hahmotellaan toteutusta
 
-## Sprint 0, Projektin käynnistys, viikot 48 - 52
+## 0. Sprint, Projektin käynnistys, viikot 48 - 52
 
 - 7.12 mennessä alustava aikataulutus valmiina
 - 12.12 Projektisopimus kaikkine oleellisine liitteineen valmiina esiteltäväksi ja katselmoitavaksi
@@ -16,7 +16,7 @@
 
 # Kevät 2017
 
-## Sprint 1, 2.1 - 8.1
+## 1. Sprint, 2.1 - 8.1
 
 Mock-rajapintojen toteutusta
 - AWS IoT
@@ -25,25 +25,25 @@ Mock-rajapintojen toteutusta
 - Servot
 - Kamera
 
-## Sprint 2, 9.1 - 15.1
+## 2. Sprint, 9.1 - 15.1
 
 Mock-rajapintojen toteutus ja integrointi yhteen
 
-## Sprint 3, 16.1 - 22.1
+## 3. Sprint, 16.1 - 22.1
 
 Työkaluketjun pystytys ja integrointi jatkuvaan integraatioon, testaukseen ja julkaisuun.
 - Github
 - Jenkins
 - AWS CodeDeploy
 
-## Sprint 4, 23.1 - 29.1
+## 4. Sprint, 23.1 - 29.1
 
 - Työkaluketjun pystytys ja integrointi jatkuu
 - Mockien testausta
 - Vaatimusmäärittelyn tarkennus
 - Raspberry Pi:n konfigurointia
 
-## Sprint 5, 30.1 - 5.2
+## 5. Sprint, 30.1 - 5.2
 
 Integroinnit raudan ja rajapintojen välillä
 - AWS IoT
@@ -57,17 +57,17 @@ Fyysisen rungon teko ja osien kiinnitys
 - Raspberry Pi
 - Painoanturi
 
-## Sprint 6, 6.2 - 12.2
+## 6. Sprint, 6.2 - 12.2
 
 - Git-kloonin pystyttämisen automatisointi
 - Testausta
 
-## Sprint 7, 13.2 - 19.2
+## 7. Sprint, 13.2 - 19.2
 
 - Git-kloonin pystyttämisen automatisointi
 - Testausta
 
-## Sprint 8, 20.2 - 26.2
+## 8. Sprint, 20.2 - 26.2
 - Testausta
 - Loppudokumentaatio
 
