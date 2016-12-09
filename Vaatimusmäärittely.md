@@ -96,7 +96,8 @@ Tuotteen ohjelmiston osa-alueita
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
 
 ## Softan rakenteen prototyyppi
-![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/arkkitehtuuri.png)
+Softa-arkkitehtuuri v0.2
+![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/softa_arkkitehtuuri_02.jpg)
 
 ### Prototyypin esittely
 ### Tarvittavat tiedot prototyypin tarkasteluun
