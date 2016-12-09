@@ -25,6 +25,8 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Käyttötapaukset](#käyttötapaukset)
 * [Riskihallinta](#riskihallinta)
 * [Testaus](#testaus)
+* [Prototyyppi](#prototyyppi)
+* [Yhteyshenkilö](#yhteyshenkilo)
 
 
 ### Johdatus
@@ -93,10 +95,12 @@ Tuotteen ohjelmiston osa-alueita
 ## Testaus
 [Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
 
-## Fyysisen tuotteen prototyyppi
+## Prototyyppi
+
+### Fyysisen tuotteen prototyyppi
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
 
-## Softan rakenteen prototyyppi
+### Softan rakenteen prototyyppi
 Softa-arkkitehtuuri v0.2
 ![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/softa_arkkitehtuuri_02.jpg)
 
