@@ -48,7 +48,7 @@ Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelijat ryhmänä Di
 
 ## Sidosryhmät ja asiakkaat 
 ### Sidosryhmät
-* Digia Finland Oy
+* Digia Finland Oyj
 * Jyväskylän Ammattikorkeakoulu
 
 ### Asiakasprofiilit
@@ -90,6 +90,9 @@ Tuotteen ohjelmiston osa-alueita
 
 [Riskienhallintasuunnitelma](https://github.com/DigiaMinions/Project/wiki/Riskienhallintasuunnitelma)
 
+## Testaus
+[Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
+
 ### Käytettävyys
 
 ## Fyysisen tuotteen prototyyppi
@@ -99,10 +102,8 @@ Tuotteen ohjelmiston osa-alueita
 Softa-arkkitehtuuri v0.2
 ![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/softa_arkkitehtuuri_02.jpg)
 
-### Prototyypin esittely
-### Tarvittavat tiedot prototyypin tarkasteluun
-## Linkki prototyyppiin
 ## Yhteyshenkilö
+Petri Rosenström, Digia Finland Oyj
 
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
@@ -114,10 +115,5 @@ Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
 Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
 
-## Testaus
-[Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
 
-## Standardit ja lähteet
-### Lähteet
-### Standardit
 
