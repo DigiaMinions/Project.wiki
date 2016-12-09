@@ -40,6 +40,7 @@
 * 21.11 - 3h AWS IOT selvittelyä
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
+* 9.12 - xh aws iot thing shadows ja lambda funktio
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
