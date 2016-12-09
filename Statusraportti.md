@@ -9,10 +9,10 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Toimitetaan projektisopimus kaikkine tarpeellisine liitteineen katselmoitavaksi 12.12
 
 ## Edistymisiä tällä viikolla
+- Suunniteltiin uusi stackrakenne ilmenneiden ongelmien takia.
 
 ## Ongelmia
-- Ilmeni että QuickSight ei tue DynamoDB:tä. Täytyy valita vaihtoehtoinen database.
-- QuickSightissa epäselkeyksiä embedding-mahdollisuuksissa.
+- Ei ole.
 
 ## Esteitä
 - Ei ole.
