@@ -63,14 +63,14 @@ Fyysisen tuotteen osa-alueita
 [Ebay link](http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)
 
   * Ruoan lisäys ruokakulhoon - SM-S4315M Servo
-  * Videokuva - Raspin oma kamera?
+  * Videokuva (Optionaalinen) - Raspin oma kamera?
 
 Tuotteen ohjelmiston osa-alueita
 
-  * Datan keräys ja lähetys verkkoon, laitteen hallinnointi - AWS IoT
-  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon DynamoDB
-  * Kerätyn datan visualisointi käyttäjälle - Microsoft Power BI
-  * Loppukäyttäjän käyttöliittymä, ruoan määrän lisäys?
+  * Datan keräys ja lähetys verkkoon, laitteen hallinnointi, ruoan lisäys - AWS IoT
+  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon RDS, MySql/MsSql
+  * Kerätyn datan visualisointi - Microsoft Power BI
+  * Loppukäyttäjän käyttöliittymä - Virtuaalikone (Amazon EC2)
 
 
 ## Tärkeimmät piirteet/ominaisuudet
@@ -78,7 +78,7 @@ Tuotteen ohjelmiston osa-alueita
 * Ruoan määrän seuranta
 * Ruoan lisääminen ruokakulhoon
 * Lemmikkieläimen läsnäolon havainnointi(?)
-* Videokuva ruokakulholta
+* Videokuva ruokakulholta(?)
 * Ruoankulutuksen tilastointi ja seuranta
 
 
