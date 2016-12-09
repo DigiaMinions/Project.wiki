@@ -24,7 +24,8 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteetominaisuudet)
 * [Käyttötapaukset](#käyttötapaukset)
 * [Riskihallinta](#riskihallinta)
-* [Käyttöliittymä prototyyppi](#käyttöliittymä-prototyyppi)
+* [Testaus](#testaus)
+
 
 ### Johdatus
 Minä haluan olla johto.
@@ -87,13 +88,10 @@ Tuotteen ohjelmiston osa-alueita
 ![](http://i.imgur.com/di1Dmdf.png)
 
 ## Riskihallinta
-
 [Riskienhallintasuunnitelma](https://github.com/DigiaMinions/Project/wiki/Riskienhallintasuunnitelma)
 
 ## Testaus
 [Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
-
-### Käytettävyys
 
 ## Fyysisen tuotteen prototyyppi
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
