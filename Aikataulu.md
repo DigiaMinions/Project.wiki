@@ -20,8 +20,8 @@
 
 Mock-rajapintojen toteutusta
 - AWS IoT
-- Database - mikä?
-- Amazon QuickSight
+- RDS/MySQL
+- PowerBi
 - Servot
 - Kamera
 
@@ -47,8 +47,8 @@ Työkaluketjun pystytys ja integrointi jatkuvaan integraatioon, testaukseen ja j
 
 Integroinnit raudan ja rajapintojen välillä
 - AWS IoT
-- Database - mikä?
-- Amazon QuickSight
+- RDS/MySQL
+- Power Bi
 - Servot
 - Kamera
 
