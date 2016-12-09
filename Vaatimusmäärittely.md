@@ -69,7 +69,7 @@ Tuotteen ohjelmiston osa-alueita
 
   * Datan keräys ja lähetys verkkoon, laitteen hallinnointi - AWS IoT
   * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon DynamoDB
-  * Kerätyn datan visualisointi käyttäjälle - Amazon QuickSight
+  * Kerätyn datan visualisointi käyttäjälle - Microsoft Power BI
   * Loppukäyttäjän käyttöliittymä, ruoan määrän lisäys?
 
 
@@ -105,7 +105,7 @@ Tuotteen ohjelmiston osa-alueita
 
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
-#### 1. DynamoDB, AWS IoT
+#### 1. DynamoDB, AWS IoT, Power BI
 Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan
 #### 2. Rauta
 ##### Kokoaminen ja käyttöönotto
