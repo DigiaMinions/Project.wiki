@@ -43,7 +43,7 @@ Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-pl
 
 ## 5. Testausstrategia ja integrointisuunnitelma
 
-**TODO**
+Osa komponenteista saatetaan mockupata ennen toteuttamista. Näitä mockupeja käytetään integrointien testaamisessa ennen kuin oikeat komponentit ovat saatavilla.
 
 ## 6. Toimintojen testitapaukset, hyväksymistestit
 
