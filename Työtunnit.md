@@ -11,7 +11,7 @@
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 04.11 - 3h aikataulun hahmottelua ja dokumentointia
-
+* 9.12 - 6h Stackin uudelleen kartoitus
 
 ## Miika
 
@@ -20,6 +20,7 @@
 * 20.11 - 3h Dokumentointi
 * 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
 * 28.11 - 1h projektin ongelmien läpikäyntiä
+* 9.12 - 6h Stackin uudelleen kartoitus
 
 ## Aleksi
 
@@ -31,6 +32,7 @@
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 29.11 - 4h Testaussuunnitelman kirjoitus, CI/CD-putkeen ja muihin Amazonin palveluihin tutustuminen
+* 9.12 - 6h Stackin uudelleen kartoitus
 
 ## Marko
 
@@ -51,3 +53,4 @@
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 4.12 - 1h Testaussuunitelman laatimista
+* 9.12 - 6h Stackin uudelleen kartoitus
