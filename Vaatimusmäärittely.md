@@ -68,7 +68,7 @@ Fyysisen tuotteen osa-alueita
 Tuotteen ohjelmiston osa-alueita
 
   * Datan keräys ja lähetys verkkoon, laitteen hallinnointi, ruoan lisäys - AWS IoT
-  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon RDS, MySql/MsSql
+  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon RDS, MySql
   * Kerätyn datan visualisointi - Microsoft Power BI
   * Loppukäyttäjän käyttöliittymä - Virtuaalikone (Amazon EC2)
 
@@ -105,14 +105,13 @@ Tuotteen ohjelmiston osa-alueita
 
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
-#### 1. DynamoDB, AWS IoT, Power BI
-Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan
+#### 1. AWS IoT, AWS RDS, AWS Lambda, MS Power BI
+Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan. Power BI:n yhdistäminen tietokantaan ja datan visualisointi
 #### 2. Rauta
 ##### Kokoaminen ja käyttöönotto
 Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
 Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
-#### 3. Quicksight
 
 ### Toiminnallisuudet ja toteuttamisjärjestys
 
