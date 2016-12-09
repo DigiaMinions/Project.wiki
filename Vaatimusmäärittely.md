@@ -113,7 +113,7 @@ Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
 Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
 
-### Testaus
+## Testaus
 [Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
 
 ## Standardit ja lähteet
