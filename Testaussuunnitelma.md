@@ -35,11 +35,7 @@ Järjestelmän oleelliset funktiot, erityisesti dataa käsittelevät, testataan 
 
 4. Jatkuva julkaisu **AWS CodeDeploy**
   * Julkaistaan automaattisesti uusin versio jokaisen onnistuneen buildin jälkeen
-  * Julkaisu tapahtuu Amazon EC2 instanssiin
-
-## 4. Testauksen organisointi ja raportointi
-
-Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-plugarilla tuotetaan automaattisesti testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset. -->
+  * Julkaisu tapahtuu Amazon EC2 instanssiin -->
 
 1. Versionhallinta **Github**
   * Uudet muutokset koodiin pusketaan Githubiin
@@ -51,8 +47,13 @@ Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-pl
   * Muutokset pullataan Githubista
   * Niistä buildataan uusi versio
   * Uutta versiota vasten ajetaan testit
-  * Mikäli testit menevät läpi, niin suoritetaan deployment tuotantoon
-  
+  * Mikäli testit menevät läpi, niin julkaistaan tuotantoon
+
+
+## 4. Testauksen organisointi ja raportointi
+
+Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Näistä koostetaan testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset.
+
 ## 5. Testausstrategia ja integrointisuunnitelma
 
 Osa komponenteista saatetaan mockupata ennen toteuttamista. Näitä mockupeja käytetään integrointien testaamisessa ennen kuin oikeat komponentit ovat saatavilla.
