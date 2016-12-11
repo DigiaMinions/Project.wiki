@@ -63,10 +63,10 @@ tekemiään tuotoksia omissa projekteissaan.
 
 Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
 muiden aineettomien oikeuksien suojaamat aineettomat oikeudet kuuluvat yksinomaan 
-Toimeksiantajalle pois lukien kohdassa 4 olevat poikkeukset. Mikäli Projektin aikana 
-syntyy siihen liittyviä keksintöjä, maksaa Toimeksiantaja niistä Ryhmän jäsenille 
-kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiantajan 
-kesken tehtävällä kirjallisella sopimuksella.
+Toimeksiantajalle pois lukien kohdassa 4 olevat poikkeukset. Mikäli Ryhmä keksii Projektin 
+aikana arvokkaita keksintöjä joiden oikeudet jäävät Toimeksiantajalle, maksaa 
+Toimeksiantaja niistä Ryhmän jäsenille kohtuullisen korvauksen; tämä korvaus sovitaan 
+erikseen Ryhmän ja Toimeksiantajan kesken tehtävällä kirjallisella sopimuksella.
 
 # 6 OIKEUS MATERIAALIIN JA AINEISTOON
 
@@ -111,7 +111,7 @@ kokoukseen kuultavaksi asiantuntijoita.
 # 11 TAKUU JA YLLÄPITO
 
 IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
-tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
+Projektin lopputuotetta, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
 korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
 
 # 12 VAHINGONKORVAUKSET, VASTUUNRAJOITUKSET JA KIISTOJEN RATKAISU
@@ -143,7 +143,7 @@ henkilökohtainen arvosana.
 Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
 palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
 Toimeksiantaja voi halutessaan Projektin päättymisen jälkeen palkata Ryhmään kuuluvia 
-henkilöitä. Toimeksiantaja voi halutessaan palkita Projektin päättymisen jälkeen antaa 
+henkilöitä. Toimeksiantaja voi halutessaan palkita Projektin päättymisen jälkeen
 Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvaraisuuden 
 suhteen ei ole rajoituksia.
 
