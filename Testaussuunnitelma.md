@@ -14,7 +14,7 @@ Järjestelmän oleelliset funktiot, erityisesti dataa käsittelevät, testataan 
 
 ### CI/CD-putki
 
-Toteutetaan nelivaiheinen CI/CD-putki käyttäen **AWS CodePipelineä** tutoriaalin mukaan: [https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html](https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html)
+<!-- Toteutetaan nelivaiheinen CI/CD-putki käyttäen **AWS CodePipelineä** tutoriaalin mukaan: [https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html](https://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-4.html)
 
 1. Versionhallinta **Github**
   * Uudet muutokset koodiin pusketaan Githubiin
@@ -39,8 +39,20 @@ Toteutetaan nelivaiheinen CI/CD-putki käyttäen **AWS CodePipelineä** tutoriaa
 
 ## 4. Testauksen organisointi ja raportointi
 
-Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-plugarilla tuotetaan automaattisesti testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset.
+Automatisoidut testit ajetaan aina uuden buildin yhteydessä. Jenkinsin JUnit-plugarilla tuotetaan automaattisesti testiraportit, joissa esitellään testiajoista saadut tulokset muodossa, jonka perusteella on mahdollisimman helppoa tehdä tarvittavat muutokset. -->
 
+1. Versionhallinta **Github**
+  * Uudet muutokset koodiin pusketaan Githubiin
+  * Käytetään erillisiä brancheja featureiden kehittämiseen
+  * Featureiden valmistuttua ne mergetään dev-branchiin
+  * Dev-branchi mergetään masteriin kun homma todetaan toimivaksi
+
+2. Jatkuva integraatio / deployment **AWS CodePipeline**
+  * Muutokset pullataan Githubista
+  * Niistä buildataan uusi versio
+  * Uutta versiota vasten ajetaan testit
+  * Mikäli testit menevät läpi, niin suoritetaan deployment tuotantoon
+  
 ## 5. Testausstrategia ja integrointisuunnitelma
 
 Osa komponenteista saatetaan mockupata ennen toteuttamista. Näitä mockupeja käytetään integrointien testaamisessa ennen kuin oikeat komponentit ovat saatavilla.
