@@ -1,5 +1,5 @@
 
-##### Projektisuunnitelman sisältö
+# Projektisuunnitelman sisältö
 
 1. Projektin kuvaus
 
@@ -25,6 +25,8 @@ tiedonvälitys, seuranta
 
 lopputuotteen luovutus ja käyttöönotto, projektin virallinen päättäminen, lopetustilaisuus, projektin loppuraportti
 
+- 7. Liitteet
+
 # 1. Projektin kuvaus
 
 Tässä dokumentissa kuvataan Projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota.
@@ -44,7 +46,6 @@ Projektia rajoittaa projektiryhmän käytössä oleva työvoima, aika ja rahoitu
 - Projektin päättymisen jälkeinen järjestelmän pystytys ja ylläpito
 - Vaihtoehtoiset järjestelmän käyttöliittymän kielet
 
-
 ## 1.4 Oikeudet
 
 Eri osapuolten oikeudet on määritelty projektisopimuksessa.
@@ -52,13 +53,15 @@ Eri osapuolten oikeudet on määritelty projektisopimuksessa.
 ## 1.5 Termit ja määritelmät
 
 - IoT: Internet of things - internetiin liitettyjen hyödykkeiden verkko, jonka avulla hyödykkeitä voidaan hallinnoida.
-- IT : Informaatio teknologia
+- IT : Informaatio teknologia - viittaa JAMK-IT organisaatioon
+- JAMK : Jyväskylän ammattikorkeakoulu
+- Scrum : Scrum on projektinhallinnan viitekehys, jota käytetään yleisesti ketterässä ohjelmistokehityksessä.
 
 # 2. Projektiorganisaatio
 
 ## 2.1 Organisaation esittely
 
-Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.
+Projektin organisaatioon kuuluu viisi Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat.
 
 ### Projektiryhmä
 
@@ -113,6 +116,7 @@ Koostetaan Ryhmä toteuttamaan tehtävänantoa ja tuotetaan tarvittava dokumenta
 * Vaatimusmäärittely 
 * Projektisopimus
 * Riskienhallintasuunnitelma
+* Testaussuunnitelma
 
 Perustamisvaiheessa rakennetaan myös focus-ketju jolla Ryhmä pysyy Projektin tasalla ja kommunikointikäytänteet jolla Ryhmä kommunikoi Toimeksiantajan kanssa. Vaiheen lopussa käydään läpi ensimmäinen johtoryhmän kokous jossa allekirjoitetaan projektisopimus.
 
@@ -143,7 +147,8 @@ Projektin laatua tarkkaillaan ja varmistetaan vähintään viikottain tapahtuvil
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-Välituloksia hyväksytetään Toimeksiantajalla pääosin slackin kautta keskustelemalla, jonka lisäksi järjestetään. 
+Välituloksia hyväksytetään Toimeksiantajalla pääosin slackin kautta keskustelemalla, jonka lisäksi järjestetään
+erillisiä johtoryhmän tapaamisia missä käydään Ryhmän työn hedelmiä läpi. 
 Ryhmä ylläpitää sen lisäksi GitHubissa wikisivua joka kertoo Projektin tilanteen kaikille siitä kiinnostuneille.
 
 ## 4.2 Muutosten hallinta
@@ -156,7 +161,7 @@ Dokumentit taltioidaan Projektin GitHub-repositorion wikiin.
 
 ## 4.4 Riskien hallinta
 
-Riskienhallinta on dokumentoitu erillisessä [riskienhallintasuunnitelmassa]().
+Riskienhallinta on dokumentoitu erillisessä [riskienhallintasuunnitelmassa](https://github.com/DigiaMinions/Project/wiki/Riskienhallintasuunnitelma).
 
 ## 4.5 Katselmointikäytäntö
 
@@ -179,6 +184,7 @@ Projektisopimus, Vaatimusmäärittely ja Projektisuunnitelma liitteineen katselm
 * [Riskienhallintasuunnitelma](https://github.com/DigiaMinions/Project/wiki/Riskienhallintasuunnitelma)
 * [Projektisopimus](https://github.com/DigiaMinions/Project/wiki/Projektisopimus)
 * [Vaatimusmäärittely](https://github.com/DigiaMinions/Project/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [Testaussuunnitelma](https://github.com/DigiaMinions/Project/wiki/Testaussuunnitelma)
 * [Tekninen dokumentaatio]()
 * [Käyttöohjeet]()
 * [Loppudokumentaatio]()
@@ -189,17 +195,18 @@ Suunnitelman muuttuessa se kirjataan heti siihen kuuluuvaan dokumentaatioon.
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
-Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos kukaan Ryhmän jäsen on kykeneväinen sitä jatkamaan. Projekti luovutetaan sellaisenaan siihen erikseen sovittuna päivämääränä tai kun on konsensus siitä ettei Ryhmä kykene toimimaan.
+Koska Projekti tehdään keskeisenä osana opintoja, sitä ei keskeytetä, jos kukaan Ryhmän jäsen on kykeneväinen sitä jatkamaan. Projekti luovutetaan sellaisenaan siihen erikseen sovittuna päivämääränä tai kun on konsensus siitä ettei
+Projektia kyetä jatkamaan.
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta
 
 ## 5.1 Tiedonvälitys
 
-Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa.
+Pääasiallinen yhdeydenpito toimijoiden välillä tapahtuu Slack-kanavan kautta ja yleinen tiedotus Projektin etenemisestä projektin wikisivuston avulla sekä Trellossa. Ryhmän sisäinen tiedonvälitys tapahtuu Slack-kanavan kautta ja viikottaisella scrumilla.
 
 ## 5.2 Seuranta
 
-Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän kokoontuminen, jossa katselmoidaan mitä on saavutettu ja miten tulisi edetä. Tapaaminen voidaan toteuttaa etänä videon välityksellä tai kasvotusten sovitussa tilassa.
+Jokaisen vaiheen aikana tai lopussa pidetään erikseen sovittava johtoryhmän kokoontuminen, jossa katselmoidaan mitä on saavutettu ja miten tulisi edetä. Tapaaminen voidaan toteuttaa etänä videon välityksellä tai kasvotusten sovitussa tilassa. Ryhmän sisäinen työn seuranta tapahtuu Trellossa.
 
 # 6. Projektin päättyminen
 
@@ -214,12 +221,11 @@ Projektin päättyy virallisesti kun asiakas hyväksyy tuotteen, mutta kuitenkin
 
 ## 6.3 Lopetustilaisuus
 
-Päätösseminaari pidetään pp.kk.vv, johon osallistuu Ryhmä, IT:n edustaja ja Projektin Omistaja mahdollisine kumppaneineen tai Projektin Omistajan edustaja mahdollisine kumppaneineen.
+Päätösseminaari pidetään 3.3.2017, johon osallistuu Ryhmä, IT:n edustaja ja Projektin Omistaja mahdollisine kumppaneineen tai Projektin Omistajan edustaja mahdollisine kumppaneineen.
 
 ## 6.4 Projektin loppuraportti
 
 Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä ja luovutetaan Projektin lopetuksen yhteydessä Toimeksiantajalle lopputuotteen kanssa.
 
-
-- Liitteet
+# 7 Liitteet
 Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
