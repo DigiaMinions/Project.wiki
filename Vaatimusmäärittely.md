@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ### Dokumentin versionumero
 
-Versionumero 0.6.
+Versionumero 0.7.
 
 ### Materiaalin luokittelu
 
@@ -26,11 +26,12 @@ Dokumentin omistaa Digia Finland Oy sekä ryhmä DigiaMinions.
 * [Riskihallinta](#riskihallinta)
 * [Testaus](#testaus)
 * [Prototyyppi](#prototyyppi)
-* [Yhteyshenkilö](#yhteyshenkilo)
+* [Yhteyshenkilö](#yhteyshenkilö)
+* [Julkaisusuunnitelma ja priorisointi] (#julkaisusuunnitelma-ja-priorisointi)
 
 
 ### Johdatus
-Minä haluan olla johto.
+Projekti on toteutettu kursseille IIO12110 - Ohjelmistotuotannon käytännöt, sekä IIO12200 - Ohjelmistoprojekti, Jyväskylän Ammattikorkeakoulussa, Ohjelmistotekniikan linjalla IIO14S1. Projektin tilaajana toimii Digia Finland Oyj.
 
 ## Lyhyt tuotekuvaus
 
