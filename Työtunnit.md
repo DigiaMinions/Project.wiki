@@ -54,3 +54,4 @@
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 4.12 - 1h Testaussuunitelman laatimista
 * 9.12 - 6h Stackin uudelleen kartoitus
+* 11.12 - 1h Testaussuunitelman muokkaus CI/CD ketjun osalta
