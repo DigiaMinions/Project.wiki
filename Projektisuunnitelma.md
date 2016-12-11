@@ -41,8 +41,7 @@ Tavoitteena on rakentaa IoT-ratkaisuja hyödyntävä, sekä pilvessä toimiva, k
 
 Projektia rajoittaa projektiryhmän käytössä oleva työvoima, aika ja rahoitus ja sen ulkopuolelle jäävät seuraavat asiakokonaisuudet:
 - Koulutus järjestelmän käyttöön dokumentaation ulkopuolella
-- Käyttöympäristön rakentaminen
-- Projektin päättymisen jälkeinen järjestelmän ylläpito
+- Projektin päättymisen jälkeinen järjestelmän pystytys tai ylläpito
 - Vaihtoehtoiset järjestelmän käyttöliittymän kielet
 
 
