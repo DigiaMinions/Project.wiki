@@ -41,7 +41,7 @@ Tavoitteena on rakentaa IoT-ratkaisuja hyödyntävä, sekä pilvessä toimiva, k
 
 Projektia rajoittaa projektiryhmän käytössä oleva työvoima, aika ja rahoitus ja sen ulkopuolelle jäävät seuraavat asiakokonaisuudet:
 - Koulutus järjestelmän käyttöön dokumentaation ulkopuolella
-- Projektin päättymisen jälkeinen järjestelmän pystytys tai ylläpito
+- Projektin päättymisen jälkeinen järjestelmän pystytys ja ylläpito
 - Vaihtoehtoiset järjestelmän käyttöliittymän kielet
 
 
@@ -51,7 +51,8 @@ Eri osapuolten oikeudet on määritelty projektisopimuksessa.
 
 ## 1.5 Termit ja määritelmät
 
-IoT: Internet of things - internetiin liitettyjen hyödykkeiden verkko, jonka avulla hyödykkeitä voidaan hallinnoida.
+- IoT: Internet of things - internetiin liitettyjen hyödykkeiden verkko, jonka avulla hyödykkeitä voidaan hallinnoida.
+- IT : Informaatio teknologia
 
 # 2. Projektiorganisaatio
 
