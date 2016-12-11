@@ -3,6 +3,7 @@
 - 2x SM-S4315M SERVO, 35€, [Linkki](http://robomaa.fi/sm-s4315m-servo)
 - Raspberry pi kamera moduuli, 36€, [Linkki](http://robomaa.fi/raspberry-pi/raspberry-pi-camera-module-5mp)
 - +toimitusmaksut
+- Yhteisarvio 85€
 
 # Palvelut
 - AWS IoT, 15€/kk
@@ -10,3 +11,4 @@
 - Power Bi - 10€/kk
 - RDS + MySQL, 13€/kk
 - EC2 virtuaalikone, 10€/kk
+- Yhteisarvio 53€/kk
