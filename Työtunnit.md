@@ -13,6 +13,8 @@
 * 04.11 - 3h aikataulun hahmottelua ja dokumentointia
 * 9.12 - 6h Stackin uudelleen kartoitus
 
+Yhteensä 32h
+
 ## Miika
 
 * 4.10 - 1h Tilaajan tapaaminen
@@ -22,6 +24,8 @@
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 9.12 - 6h Stackin uudelleen kartoitus
 * 12.12. - 1h Vaatimusmäärittelyn dokumentointi
+
+Yheensä 20h
 
 ## Aleksi
 
@@ -35,6 +39,8 @@
 * 29.11 - 4h Testaussuunnitelman kirjoitus, CI/CD-putkeen ja muihin Amazonin palveluihin tutustuminen
 * 9.12 - 6h Stackin uudelleen kartoitus
 
+Yhteensä 24h
+
 ## Marko
 
 * 4.10 - 1h Tilaajan tapaaminen
@@ -43,7 +49,9 @@
 * 21.11 - 3h AWS IOT selvittelyä
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
-* 9.12 - xh aws iot MQTT client , lambda funktio
+* 9.12 - 6h aws iot MQTT client , lambda funktio
+
+Yhteensä 21h
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
@@ -56,3 +64,11 @@
 * 4.12 - 1h Testaussuunitelman laatimista
 * 9.12 - 6h Stackin uudelleen kartoitus
 * 11.12 - 1h Testaussuunitelman muokkaus CI/CD ketjun osalta
+
+Yhteensä 21h
+
+## Yhteistuntimäärä ja lasku
+
+- Yhteensä 118h
+- Palkka 50€/h
+- 118 * 50€ = 5900€
