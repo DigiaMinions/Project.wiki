@@ -20,8 +20,9 @@
 - Fyysiset osat 90€
 - Kolmannen osapuolen palvelut 53€/kk
 
-Kokonaissumma 90€ + 118 * 50€ = 5990€
-+ 53€/kk palveluista
+Hankinnat ja työt 90€ + 118 * 50€ = 5990€
+
+Laskun summa = 5990€ + 53€/kk
 
 #Työtunnit
 Tehdyn työn tekijä, kohde, päivämäärä ja kesto
