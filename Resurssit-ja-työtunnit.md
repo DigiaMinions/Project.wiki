@@ -1,11 +1,11 @@
-# Fyysiset hankinnat
+# Tarvittavat fyysiset hankinnat
 - 1KG Scale Load Cell Weight Weighing Sensor + HX711 AD Module, 5€, [Linkki](http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)
 - 2x SM-S4315M SERVO, 35€, [Linkki](http://robomaa.fi/sm-s4315m-servo)
 - Raspberry pi kamera moduuli, 36€, [Linkki](http://robomaa.fi/raspberry-pi/raspberry-pi-camera-module-5mp)
 - +toimitusmaksut
 - Yhteisarvio 90€
 
-# Palvelut
+# Tarvittavat kolmannen osapuolen palvelut
 - AWS IoT, 15€/kk
 - Lambda-funktiot, 5€/kk
 - Power Bi - 10€/kk
@@ -13,15 +13,18 @@
 - EC2 virtuaalikone, 10€/kk
 - Yhteisarvio 53€/kk
 
-## Yhteistuntimäärä ja lasku
+# Lasku hankinnoista ja tehdystä työstä
 
 - Työtunnit yhteensä 118h
 - Palkka 50€/h
 - Fyysiset osat 90€
-- Palvelut 53€/kk
+- Kolmannen osapuolen palvelut 53€/kk
 
 Kokonaissumma 90€ + 118 * 50€ = 5990€
 + 53€/kk palveluista
+
+#Työtunnit
+Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 
 ## Janne
 
