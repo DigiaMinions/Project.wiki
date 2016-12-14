@@ -17,14 +17,14 @@ Tarvittavat hankinnat, palvelut ja yhteenveto tämänhetkisestä laskusta.
 
 ## Lasku hankinnoista ja tehdystä työstä
 
-- Työtunnit yhteensä 118h
+- Työtunnit yhteensä 119h
 - Palkka 50€/h
 - Fyysiset osat 90€
 - Kolmannen osapuolen palvelut 53€/kk
 
-Hankinnat ja työt 90€ + 118 * 50€ = 5990€
+Hankinnat ja työt 90€ + 119 * 50€ = 6040€
 
-Laskun summa = 5990€ + 53€/kk
+Laskun summa = 6040€ + 53€/kk
 
 # Tehdyt työtunnit
 Tehdyn työn tekijä, kohde, päivämäärä ja kesto
@@ -43,8 +43,9 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 04.11 - 3h aikataulun hahmottelua ja dokumentointia
 * 9.12 - 6h Stackin uudelleen kartoitus
+* 14.12 - 1h hinta-arviointia projektille
 
-Yhteensä 32h
+Yhteensä 33h
 
 ## Miika
 
