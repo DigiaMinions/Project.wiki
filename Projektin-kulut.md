@@ -1,3 +1,7 @@
+- Tiimin nimi: Digiaminions
+- Toimeksiantaja: Digia
+
+
 ## Lasku hankinnoista ja tehdystä työstä
 
 - Työtunnit yhteensä 119h
