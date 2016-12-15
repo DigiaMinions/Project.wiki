@@ -37,7 +37,7 @@ tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä ni
 
 Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
 johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
-Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia tukevaan koulutukseen. Ryhmän vastuulla on Raspberry Pi:n käytön raportointi Toimeksiantajalle erikseen sovittavalla tavalla. 
+Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia tukevaan koulutukseen. Ryhmän vastuulla on Raspberry Pi:n, Amazon Web Services -tilien ja muiden Toimeksiantajan toimittamien tarvikkeiden, sekä palveluiden, käytön raportointi Toimeksiantajalle erikseen sovittavalla tavalla. 
 
 #4 SOPIMUKSEN OSAPUOLTEN OIKEUDET
 
