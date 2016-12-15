@@ -15,16 +15,6 @@ Tarvittavat hankinnat, palvelut ja yhteenveto tämänhetkisestä laskusta.
 - EC2 virtuaalikone, 10€/kk
 - Yhteisarvio 53€/kk
 
-## Lasku hankinnoista ja tehdystä työstä
-
-- Työtunnit yhteensä 119h
-- Palkka 50€/h
-- Fyysiset osat 90€
-- Kolmannen osapuolen palvelut 53€/kk
-
-Hankinnat ja työt 90€ + 119 * 50€ = 6040€
-
-Laskun summa = 6040€ + 53€/kk
 
 # Tehdyt työtunnit
 Tehdyn työn tekijä, kohde, päivämäärä ja kesto
