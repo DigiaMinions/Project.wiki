@@ -23,7 +23,7 @@ projektisuunnitelmaa yksityiskohtien osalta, luovuttaa projektin ajaksi Ryhmän 
 ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, jotka tässä dokumentissa mainitaan.
 Toimeksiantaja antaa Ryhmälle sen tarvitsemat aineistot sekä tarvittaessa sisällöllistä opastusta ja 
 koulutusta projektin tavoitteiden saavuttamiseksi. 
-Toimeksiantajan velvollisuutena on kustantaa Amazon Web Services Cloud -tili Ryhmälle Projektia varten sekä toimittaa Ryhmälle Raspberry Pi käyttöön. Muista hankinnoista keskustellaan ja sovitaan suullisesti.
+Toimeksiantajan velvollisuutena on kustantaa Amazon Web Services Cloud -tili Ryhmälle Projektia varten sekä toimittaa Ryhmälle Raspberry Pi käyttöön Projektin ajaksi. Muista hankinnoista keskustellaan ja sovitaan suullisesti.
 
 ##3.2 IT
 
@@ -37,7 +37,7 @@ tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä ni
 
 Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
 johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
-Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia tukevaan koulutukseen.
+Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia tukevaan koulutukseen. Ryhmän vastuulla on Raspberry Pi:n käytön raportointi Toimeksiantajalle erikseen sovittavalla tavalla. 
 
 #4 SOPIMUKSEN OSAPUOLTEN OIKEUDET
 
