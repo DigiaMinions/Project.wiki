@@ -71,7 +71,7 @@ Yhteensä 24h
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 29.11 - 1h keskustelua projektin omistajan kanssa projektista
 * 9.12 - 6h aws iot MQTT client , lambda funktio
-* 16.12 - xh MQTT publish/subscribe(aws iot mock)
+* 16.12 - 6h MQTT publish/subscribe ja lambda rule
 
 Yhteensä 21h
 
