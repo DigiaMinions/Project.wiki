@@ -73,7 +73,7 @@ Yhteensä 24h
 * 9.12 - 6h aws iot MQTT client , lambda funktio
 * 16.12 - 6h MQTT publish/subscribe ja lambda rule
 
-Yhteensä 21h
+Yhteensä 27h
 
 ## Sami
 * 4.10 - 1h Tilaajan tapaaminen
