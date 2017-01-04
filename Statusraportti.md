@@ -48,7 +48,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 ### Janne
 
-- 4.1 - Github wikin päivittämistä
+- 4.1 - 1h - Github wikin päivittämistä
 
 ### Aleksi
 
