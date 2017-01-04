@@ -4,12 +4,10 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Tuotetaan projektisuunnitelmaan tarkempi aikataulu 7.12 mennessä
-- Tuotetaan projektisuunnitelmaan hahmotelma testausautomaatiosta
-- Toimitetaan projektisopimus kaikkine tarpeellisine liitteineen katselmoitavaksi 12.12
+- Palataan töihin
 
 ## Edistymisiä tällä viikolla
-- Suunniteltiin uusi stackrakenne ilmenneiden ongelmien takia.
+- Ei ole.
 
 ## Ongelmia
 - Ei ole.
