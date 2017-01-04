@@ -39,6 +39,11 @@
 - Aloitettu testausdokumentaatio
 - Aloitettu projektin aikataulun dokumentointi
 
+## Viikko 49
+
+- Suunniteltu uusi stackrakenne ilmenneiden ongelmien takia.
+- Päivitetty dokumentaatiot uutta rakennetta vastaaviksi.
+
 ## Viikko 50
 
 - Tavattu projektin omistajan kanssa ja allekirjoitettu projektisopimus ja viimeinen NDA-sopimus.
