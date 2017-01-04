@@ -47,8 +47,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 ## Tämän viikon työtunnit
 
 ### Janne
-
-- 4.1 - 1h - Github wikin päivittämistä
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+| 4.1 | 1h | Github wikin päivitys|
 
 ### Aleksi
 
