@@ -12,8 +12,6 @@
 * Aihe päätetty ja esitelty asiakkaalle
 * Dokumentaatio aloitettu
 
-## Viikko 43
-
 ## Viikko 44
 
 * Dokumentointia
@@ -40,3 +38,9 @@
 - Vaihdettu puhelinnumeroita projektinomistajan kanssa
 - Aloitettu testausdokumentaatio
 - Aloitettu projektin aikataulun dokumentointi
+
+## Viikko 50
+
+- Tavattu projektin omistajan kanssa ja allekirjoitettu projektisopimus ja viimeinen NDA-sopimus.
+- Sovittu viikottaisesta kulujen laskelmoinnista excel-taulukkoon.
+- Toimitettu pyyntö tilattavista osista toimeksiantajalle.
