@@ -43,3 +43,17 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Tekninen dokumentaatio|Tulossa|||TBA|
 |Käyttöohje|Tulossa|||TBA|
 |Oppimispäiväkirja|Tulossa|||Henkilökohtainen|
+
+## Tämän viikon työtunnit
+
+### Janne
+
+- 4.1 - Github wikin päivittämistä
+
+### Aleksi
+
+### Miika
+
+### Marko
+
+### Sami
