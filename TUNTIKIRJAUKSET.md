@@ -15,3 +15,5 @@
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 ## Sami
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
