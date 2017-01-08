@@ -11,6 +11,7 @@
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+| 8.1 | 3h | AWS IoT tutkimus, Raspberry Pi käyttöönotto (Raspbian), yhteys Raspista AWS IoT:iin. |
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
