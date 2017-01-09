@@ -1,4 +1,5 @@
-# Tämän viikon työtunnit
+# Tämän viikon työtunnit.
+Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 
 ## Janne
 |Milloin|Paljonko|Mitä|
