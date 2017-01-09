@@ -112,7 +112,10 @@ Petri Rosenström, Digia Finland Oyj
 ### Priorisointi 
 #### 1. AWS IoT, AWS RDS, AWS Lambda, MS Power BI
 Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan. Power BI:n yhdistäminen tietokantaan ja datan visualisointi
-#### 2. Rauta
+#### 2. Kehittäjäkehyksen automointi ja optimointi
+Codepipelinen integrointi jatkuvaan julkaisuun ja scriptattu ympäristön pystytys
+
+#### 3. Rauta
 ##### Kokoaminen ja käyttöönotto
 Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
