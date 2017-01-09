@@ -34,14 +34,14 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 ##Projektidokumentaatio
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
-|Salassapitosopimus|Tulossa|||Janne Möttölä|
-|Projektisuunnitelma|Alustava versio katselmoitavana|||Janne Möttölä|
-|Projektisopimus|Alustava versio katselmoitavana|||Janne Möttölä|
-|Aikataulu|Tulossa|||Janne Möttölä|
-|Vaatimusmäärittely|Tulossa|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
-|Riskienhallintasuunnitelma|Tulossa|||Marko Leppälahti|
+|Salassapitosopimus|Tehty|||Janne Möttölä|
+|Projektisuunnitelma|Tehty|||Janne Möttölä|
+|Projektisopimus|Tehty ja allekirjoitettu|||Janne Möttölä|
+|Aikataulu|Alustava versio tehty|||Janne Möttölä|
+|Vaatimusmäärittely|Alustava versio tehty|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
+|Riskienhallintasuunnitelma|Tehty|||Marko Leppälahti|
 |Analyysi|Tehty|||Aleksi Vuorela|
-|Testaussuunnitelma|Tulossa|||Aleksi Vuorela, Sami Autio|
+|Testaussuunnitelma|Tehty|||Aleksi Vuorela, Sami Autio|
 |Lähdekoodi|Tulossa|||Kaikki|
 |Tekninen dokumentaatio|Tulossa|||TBA|
 |Käyttöohje|Tulossa|||TBA|
