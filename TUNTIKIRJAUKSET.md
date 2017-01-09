@@ -16,7 +16,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
+|9.1|9h|Raspberry pi:n konfigurointi ja IoT mock, HW toiminnallisuudet|
 |10.1||
 |11.1||
 ## Marko
