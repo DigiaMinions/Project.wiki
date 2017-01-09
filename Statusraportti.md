@@ -7,7 +7,10 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Palataan töihin
 
 ## Edistymisiä tällä viikolla
-- Ei ole.
+* AWS RDS MySQL tietokanta pystytetty
+* AWS IoT mock tehty
+* EC2 virtuaalikone pystytetty
+* Codepipeline pystytetty (ei vielä loppuun konfiguroitu)
 
 ## Ongelmia
 - Ei ole.
