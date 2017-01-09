@@ -25,23 +25,23 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
 |Työskentelytilat|D431, neloskerroksen projektitilat ja koti|||-|
-|Versionhallinta, lähdekoodi|Github|||Kaikki vastuussa|
+|Versionhallinta, lähdekoodi|Github|16.12|Petri Rosenström|Kaikki vastuussa|
 |Tehtävien hallinta|Työnjako|||Janne Möttölä|
-|Kommunikaatio toimeksiantajalle|Slack, puhelin|||Janne Möttölä|
+|Kommunikaatio toimeksiantajalle|Slack, puhelin|16.12|Petri Rosenström|Janne Möttölä|
 |Työkalut ja koneet|Henkilökohtaiset koneet ja koulun koneet||||
 |Aikataulussa pysyminen|Github, Slack ja Trello|||Kaikki|
 
 ##Projektidokumentaatio
 |Osa-alue |	Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuullinen (tiimin puolesta)|
 |:----:|:----:|:----:|:----:|:----:|
-|Salassapitosopimus|Tehty|||Janne Möttölä|
-|Projektisuunnitelma|Tehty|||Janne Möttölä|
-|Projektisopimus|Tehty ja allekirjoitettu|||Janne Möttölä|
-|Aikataulu|Alustava versio tehty|||Janne Möttölä|
-|Vaatimusmäärittely|Alustava versio tehty|||Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
-|Riskienhallintasuunnitelma|Tehty|||Marko Leppälahti|
-|Analyysi|Tehty|||Aleksi Vuorela|
-|Testaussuunnitelma|Tehty|||Aleksi Vuorela, Sami Autio|
+|Salassapitosopimus|Tehty ja allekirjoitettu|16.12|Petri Rosenström|Janne Möttölä|
+|Projektisuunnitelma|Tehty|16.12|Petri Rosenström|Janne Möttölä|
+|Projektisopimus|Tehty ja allekirjoitettu|16.12|Petri Rosenström|Janne Möttölä|
+|Aikataulu|Alustava versio tehty|16.12|Petri Rosenström|Janne Möttölä|
+|Vaatimusmäärittely|Alustava versio tehty|16.12|Petri Rosenström|Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
+|Riskienhallintasuunnitelma|Tehty|16.12|Petri Rosenström|Marko Leppälahti|
+|Analyysi|Tehty|16.12|Petri Rosenström|Aleksi Vuorela|
+|Testaussuunnitelma|Tehty|16.12|Petri Rosenström|Aleksi Vuorela, Sami Autio|
 |Lähdekoodi|Tulossa|||Kaikki|
 |Tekninen dokumentaatio|Tulossa|||TBA|
 |Käyttöohje|Tulossa|||TBA|
