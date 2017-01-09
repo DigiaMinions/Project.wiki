@@ -33,8 +33,9 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 * 04.11 - 3h aikataulun hahmottelua ja dokumentointia
 * 9.12 - 6h Stackin uudelleen kartoitus
 * 14.12 - 1h hinta-arviointia projektille
+* 4.1 - 1h Github wikin päivitys
 
-Yhteensä 33h
+Yhteensä 34h
 
 ## Miika
 
@@ -44,9 +45,10 @@ Yhteensä 33h
 * 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
 * 28.11 - 1h projektin ongelmien läpikäyntiä
 * 9.12 - 6h Stackin uudelleen kartoitus
-* 12.12. - 1h Vaatimusmäärittelyn dokumentointi
+* 12.12 - 1h Vaatimusmäärittelyn dokumentointi
+* 8.1 - 3h AWS IoT käyttöönotto
 
-Yheensä 20h
+Yheensä 23h
 
 ## Aleksi
 
