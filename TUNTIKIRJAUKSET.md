@@ -4,16 +4,26 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|9.1|7h|Tietokannan pystytys, koordinointi|
+|10.1||
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|9.1|7h|Virtuaalikoneen ja codepipelinen pystytys|
+|10.1||
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
+|10.1||
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
+|10.1||
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|9.1|4h|Koordinointi, codepipelinen ja tietokannan pystytys
+|10.1||
