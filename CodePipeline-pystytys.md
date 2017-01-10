@@ -7,7 +7,7 @@ Muutamia huomioita pystytykseen liittyen:
 
 * Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.yml_-filu. Filussa määritellään, kuinka julkaisu tapahtuu.
 
-Filun struktuuri:
+Filun struktuuri ja selitykset:
 
 	version: 0.0
 	os: operating-system-name
@@ -16,10 +16,15 @@ Filun struktuuri:
 	hooks: deployment-lifecycle-event-mappings
 
 Version: version of your application
+
 OS: Operating system of your deployment targets, i.e.: Linux or Windows
+
 Files: name of the files copied to deployment target
+
 Permissions: how permissions are applied to files copied to deployment target
+
 Hooks: scripts to run at specific deployment lifecycle events during the deployment. The available event hooks are:
+
     * ApplicationStop: events to be performed when application is stopped
     * DownloadBundle: occurs when CodeDeploy agent downloads bundle from S3 bucket
     * BeforeInstall: occurs before AWSCodeDeploy starts deployment of application code to deployment target
