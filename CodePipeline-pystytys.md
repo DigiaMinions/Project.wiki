@@ -11,9 +11,9 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
 
 	version: version of your application
 	os: operating system of your deployment targets
-	files: ame of the files copied to deployment target
+	files: name of the files copied to deployment target
 	permissions: how permissions are applied to files copied to deployment target
-	hooks: scripts to run at specific deployment lifecycle events during the deployment.
+	hooks: scripts to run at specific deployment lifecycle events during the deployment
 
 **appspec.yml**
 
@@ -54,7 +54,7 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
     chmod +x ./install
     ./install auto
 
-CodeDeploy access Github userille:
+CodeDeploy access (minimi) Github userille:
 
     {
       "Version": "2012-10-17",
