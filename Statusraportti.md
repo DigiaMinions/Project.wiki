@@ -13,7 +13,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 * Codepipeline pystytetty
 
 ## Ongelmia
-- Ei ole.
+- Power Bin diagnostiikan embeddaaminen sivulle laitekohtaisesti on ongelmallinen.
 
 ## Esteitä
 - Ei ole.
