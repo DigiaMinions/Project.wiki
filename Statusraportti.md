@@ -10,7 +10,6 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 * AWS RDS MySQL tietokanta pystytetty
 * AWS IoT mock tehty
 * EC2 virtuaalikone pystytetty
-* Codepipeline pystytetty
 
 ## Ongelmia
 - Ei ole.
