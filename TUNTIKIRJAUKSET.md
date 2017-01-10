@@ -23,7 +23,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
-|10.1||
+|10.1|8,5h|Lambda funktio ja IAM Role|
 |11.1||
 ## Sami
 |Milloin|Paljonko|Mitä|
