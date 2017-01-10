@@ -54,7 +54,7 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
     chmod +x ./install
     ./install auto
 
-**CodeDeploy access (minimi) Github userille:**
+**CodeDeploy access Github userille:**
 
     {
       "Version": "2012-10-17",
