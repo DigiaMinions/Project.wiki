@@ -1,8 +1,10 @@
-Noudatettu pitkälti seuraavaa ohjetta:
+Noudatettu pitkälti seuraavia ohjeita:
 
-[http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html](http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html)
+* [http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html](http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html)
+* [https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/](https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/)
 
-CodeDeploy agentin asennus scripti
+**CodeDeploy agentin asennus scripti**
+(Ajetaan EC2 instanssin luonnin yhteydessä)
 
     #!/bin/bash
     yum -y update
