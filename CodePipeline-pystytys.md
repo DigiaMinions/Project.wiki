@@ -5,7 +5,7 @@ Noudatettu pitkälti seuraavia ohjeita:
 
 ## Huomioita pystytykseen liittyen
 
-Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.yml_-filu. Filussa määritellään, kuinka julkaisu tapahtuu.
+Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.yml_-filu. Filussa määritellään, kuinka deployment tapahtuu.
 
 **Filun struktuuri:**
 
@@ -54,7 +54,7 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
     chmod +x ./install
     ./install auto
 
-CodeDeploy access (minimi) Github userille:
+**CodeDeploy access (minimi) Github userille:**
 
     {
       "Version": "2012-10-17",
