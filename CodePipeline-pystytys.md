@@ -3,11 +3,11 @@ Noudatettu pitkälti seuraavia ohjeita:
 * [http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html](http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html)
 * [https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/](https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/)
 
-Muutamia huomioita pystytykseen liittyen:
+## Huomioita pystytykseen liittyen
 
-* Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.yml_-filu. Filussa määritellään, kuinka julkaisu tapahtuu.
+Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.yml_-filu. Filussa määritellään, kuinka julkaisu tapahtuu.
 
-Filun struktuuri ja selitykset:
+**Filun struktuuri ja selitykset:**
 
 	version: 0.0
 	os: operating-system-name
@@ -15,23 +15,23 @@ Filun struktuuri ja selitykset:
 	permissions: permissions-specifications
 	hooks: deployment-lifecycle-event-mappings
 
-Version: version of your application
+**Version**: version of your application
 
-OS: Operating system of your deployment targets, i.e.: Linux or Windows
+**OS**: Operating system of your deployment targets, i.e.: Linux or Windows
 
-Files: name of the files copied to deployment target
+**Files**: name of the files copied to deployment target
 
-Permissions: how permissions are applied to files copied to deployment target
+**Permissions**: how permissions are applied to files copied to deployment target
 
-Hooks: scripts to run at specific deployment lifecycle events during the deployment. The available event hooks are:
+**Hooks**: scripts to run at specific deployment lifecycle events during the deployment. The available event hooks are:
 
-    * ApplicationStop: events to be performed when application is stopped
-    * DownloadBundle: occurs when CodeDeploy agent downloads bundle from S3 bucket
-    * BeforeInstall: occurs before AWSCodeDeploy starts deployment of application code to deployment target
-    * Install: AWSCodeDeploy copies files to deployment targets
-    * AfterInstall: occurs once files are copied and installed to deployment targets
-    * ApplicationStart: occurs just before your application revision is started on the deployment target
-    * ValidateService: occurs after the service has been validated
+* ApplicationStop: events to be performed when application is stopped
+* DownloadBundle: occurs when CodeDeploy agent downloads bundle from S3 bucket
+* BeforeInstall: occurs before AWSCodeDeploy starts deployment of application code to deployment target
+* Install: AWSCodeDeploy copies files to deployment targets
+* AfterInstall: occurs once files are copied and installed to deployment targets
+* ApplicationStart: occurs just before your application revision is started on the deployment target
+* ValidateService: occurs after the service has been validated
 
 **appspec.yml**
 	version: 0.0
