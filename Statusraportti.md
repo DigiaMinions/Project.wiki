@@ -4,7 +4,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Palataan töihin
+- Rakennellaan mockeja ja integroidaan rajapintoja
 
 ## Edistymisiä tällä viikolla
 * AWS RDS MySQL tietokanta pystytetty
