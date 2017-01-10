@@ -3,6 +3,7 @@ Noudatettu pitkälti seuraavaa ohjetta:
 [http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html](http://docs.aws.amazon.com/codepipeline/latest/userguide/getting-started-cc.html)
 
 Code-deploy agentin asennus scripti
+
     #!/bin/bash
     yum -y update
     yum install -y ruby
