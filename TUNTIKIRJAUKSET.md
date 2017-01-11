@@ -6,7 +6,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |9.1|7h|Tietokannan pystytys, koordinointi|
 |10.1|8,5h|Tietokannan fiksailu, power bi:n käyttöön valjastus, reactin tutkiminen|
-|11.1||
+|11.1|8h|Reactin opiskelu ja frontendin väsäily|
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
