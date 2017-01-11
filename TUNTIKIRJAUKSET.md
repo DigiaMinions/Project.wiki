@@ -11,8 +11,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |9.1|7h|Virtuaalikoneen ja codepipelinen pystytys|
-|10.1||
-|11.1||
+|10.1|8h|Virtuaalikoneen ja codepipelinen pystytys|
+|11.1|8h|NodeJS asennus ja konfigurointi automaattisesti EC2 instanssiin|
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
