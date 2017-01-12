@@ -30,4 +30,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |9.1|4h|Koordinointi, codepipelinen ja tietokannan pystytys
 |10.1|8h|Power Bi tutkiminen ja testailu
-|11.1||
+|11.1|9h|Analysointi / Visualisointi työkalujen kartoitusta
