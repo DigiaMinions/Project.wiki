@@ -16,7 +16,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Power Bin diagnostiikan embeddaaminen sivulle laitekohtaisesti on ongelmallinen.
 
 ## Esteitä
-- Ei ole.
+- Ei saada visualisoitua laitteiden dataa ennen kun on löydetty vaihtoehto Power Bi:lle analytiikkaan ja visualisointiin.
 
 # Katselmoinnit
 
