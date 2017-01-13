@@ -17,8 +17,9 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |9.1|9h|Raspberry pi:n konfigurointi ja IoT mock, HW toiminnallisuudet|
-|10.1|9h| Raspberry Pi käyttöönottoautomatisointi ja toiminnallisuudet, GitHub - AWS Lambda SNS
-|11.1|8h| Raspberry Pi käyttöönottoautomatisointi, automoitujen päivitysten ja toiminnallisuuksien luonti, AWS Lambda
+|10.1|9h|Raspberry Pi käyttöönottoautomatisointi ja toiminnallisuudet, GitHub - AWS Lambda SNS
+|11.1|8h|Raspberry Pi käyttöönottoautomatisointi, automoitujen päivitysten ja toiminnallisuuksien luonti, AWS Lambda
+|13.1 |3h| Raspberry Pi:n ruokintaohjelmiston tekoa|
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
