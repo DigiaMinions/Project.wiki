@@ -18,7 +18,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Onko SAAS toivottava itse hostattuun open sourceen -ratkaisuun verrattuna?
+- Onko SAAS toivottava itse hostattuun open sourceen -ratkaisuun verrattuna? Onko itse hostattu ratkaisu ylipäänsä optio?
 
 # Katselmoinnit
 
