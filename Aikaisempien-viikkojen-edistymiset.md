@@ -49,3 +49,10 @@
 - Tavattu projektin omistajan kanssa ja allekirjoitettu projektisopimus ja viimeinen NDA-sopimus.
 - Sovittu viikottaisesta kulujen laskelmoinnista excel-taulukkoon.
 - Toimitettu pyyntö tilattavista osista toimeksiantajalle.
+
+## Viikko 2
+
+* AWS RDS MySQL tietokanta pystytetty
+* AWS IoT mock tehty
+* EC2 virtuaalikone pystytetty
+* Codepipeline pystytetty
