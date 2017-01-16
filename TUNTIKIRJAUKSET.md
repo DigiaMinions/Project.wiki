@@ -22,3 +22,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|16.1|8h|Analytiikkatyökalujen kartoitus ja testaus, palaveria|
