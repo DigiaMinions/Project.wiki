@@ -18,7 +18,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Miten varmistutaan että pilveen deployatessa kokoonpano toimii kirjastojen ja muiden suhteen?
+- Onko SAAS toivottava itse hostattuun open sourceen -ratkaisuun verrattuna?
 
 # Katselmoinnit
 
