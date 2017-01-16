@@ -4,6 +4,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|16.1|8h|Analytiikkatyökalujen kartoitus ja testaus|
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
