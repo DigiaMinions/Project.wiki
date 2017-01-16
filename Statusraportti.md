@@ -7,10 +7,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 - Rakennellaan mockeja ja integroidaan rajapintoja
 
 ## Edistymisiä tällä viikolla
-* AWS RDS MySQL tietokanta pystytetty
-* AWS IoT mock tehty
-* EC2 virtuaalikone pystytetty
-* Codepipeline pystytetty
+- Ei ole.
 
 ## Ongelmia
 - Power Bin diagnostiikan embeddaaminen sivulle laitekohtaisesti on ongelmallinen.
