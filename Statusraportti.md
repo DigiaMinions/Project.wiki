@@ -11,7 +11,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 ## Ongelmia
 - Power Bin diagnostiikan embeddaaminen sivulle laitekohtaisesti on ongelmallinen.
-
+- Labranet räjähtää
 ## Esteitä
 - Ei saada visualisoitua laitteiden dataa ennen kun on löydetty vaihtoehto Power Bi:lle analytiikkaan ja visualisointiin.
 
