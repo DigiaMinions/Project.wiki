@@ -39,7 +39,7 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |10.1|8,5h|Tietokannan fiksailu, power bi:n käyttöön valjastus, reactin tutkiminen|
 |11.1|8h|Reactin opiskelu ja frontendin väsäily|
 
-Yhteensä 34h
+Yhteensä 57,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -58,7 +58,7 @@ Yhteensä 34h
 |13.1 |3h|Raspberry Pi:n ruokintaohjelmiston tekoa|
 |15.1|1h|Github Event Triggereiden selvitystyö|
 
-Yheensä 23h
+Yheensä 53h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -76,7 +76,7 @@ Yheensä 23h
 |10.1|8h|Virtuaalikoneen ja codepipelinen pystytys|
 |11.1|8h|NodeJS asennus ja konfigurointi automaattisesti EC2 instanssiin|
 
-Yhteensä 24h
+Yhteensä 47h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -94,7 +94,7 @@ Yhteensä 24h
 |11.1|8h|Lambda funktio ja IAM Role|
 
 
-Yhteensä 27h
+Yhteensä 50,5h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -113,4 +113,4 @@ Yhteensä 27h
 |10.1|8h|Power Bi tutkiminen ja testailu
 |11.1|9h|Analysointi / Visualisointi työkalujen kartoitusta
 
-Yhteensä 21h
+Yhteensä 42h
