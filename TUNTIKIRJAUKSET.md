@@ -12,6 +12,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|16.1|8h|Vaihtoehtoisen analytiikka-/visualisointityökalun etsintä, Raspberry Pi threading + virheenhallinta|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
