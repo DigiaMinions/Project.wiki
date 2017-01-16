@@ -4,17 +4,21 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Rakennellaan mockeja ja integroidaan rajapintoja
+- Etsitään analytiikka/visualisointi -palikkaa stackiin joka vastaa tarpeita.
+- Tutustutaan Reactiin ja NodeJS:ään, jotta saadaan palvelimelle haluttu toiminnallisuus.
+- Rakennellaan IoT-toimintoja raspille.
 
 ## Edistymisiä tällä viikolla
 - Ei ole.
 
 ## Ongelmia
-- Power Bin diagnostiikan embeddaaminen sivulle laitekohtaisesti on ongelmallinen.
-- Labranet räjähtää.
+- Analytiikka/visualisointi -palikka puuttuu. Hankala löytää sopivaa palikkaa, joka olisi tietokantaan kiinnitettävä, websivulle embedattava saas-ratkaisu, jossa voitaisiin eritellä käyttäjäkohtaisesti näytettävä/analysoitava data.
 
 ## Esteitä
-- Ei saada visualisoitua laitteiden dataa ennen kun on löydetty vaihtoehto Power Bi:lle analytiikkaan ja visualisointiin.
+- Ei ole.
+
+## Avoimia kysymyksiä
+- Miten varmistutaan että pilveen deployatessa kokoonpano toimii kirjastojen ja muiden suhteen?
 
 # Katselmoinnit
 
