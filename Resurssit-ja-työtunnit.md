@@ -19,74 +19,98 @@
 Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 
 ## Janne
-
-* 4.10 - 1h Tilaajan tapaaminen
-* 6.10 - 1h Suunnittelu
-* 19.10 - 2h Projektisuunnitelman kirjoitus
-* 30.10 - 4h Projektisopimuksen ja projektisuunnitelman kirjoitus
-* 31.10 - 3h Projektisopimuksen ja projektisuunnitelman kirjoitus
-* 2.11 - 5h Stackin kartoitus ja suunnittelu
-* 8.11 - 2h tarvikkeiden kartoitus ja dokumentointi
-* 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
-* 28.11 - 1h projektin ongelmien läpikäyntiä
-* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
-* 04.11 - 3h aikataulun hahmottelua ja dokumentointia
-* 9.12 - 6h Stackin uudelleen kartoitus
-* 14.12 - 1h hinta-arviointia projektille
-* 4.1 - 1h Github wikin päivitys
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+|4.10 | 1h |Tilaajan tapaaminen|
+|6.10| 1h| Suunnittelu|
+| 19.10 | 2h| Projektisuunnitelman kirjoitus|
+| 30.10 | 4h| Projektisopimuksen ja projektisuunnitelman kirjoitus|
+| 31.10 | 3h| Projektisopimuksen ja projektisuunnitelman kirjoitus|
+| 2.11 | 5h| Stackin kartoitus ja suunnittelu|
+| 8.11 | 2h| tarvikkeiden kartoitus ja dokumentointi|
+| 21.11 | 3h| Rautapuolen suunnittelua ja stackin tutkimista|
+| 28.11 | 1h |projektin ongelmien läpikäyntiä|
+| 29.11 | 1h |keskustelua projektin omistajan kanssa projektista|
+| 04.11 | 3h |aikataulun hahmottelua ja dokumentointia|
+| 9.12 |6h| Stackin uudelleen kartoitus|
+| 14.12 | 1h| hinta-arviointia projektille|
+| 4.1 | 1h |Github wikin päivitys|
+|9.1|7h|Tietokannan pystytys, koordinointi|
+|10.1|8,5h|Tietokannan fiksailu, power bi:n käyttöön valjastus, reactin tutkiminen|
+|11.1|8h|Reactin opiskelu ja frontendin väsäily|
 
 Yhteensä 34h
 
 ## Miika
-
-* 4.10 - 1h Tilaajan tapaaminen
-* 2.11 - 5h Stackin kartoitus ja suunnittelu
-* 20.11 - 3h Dokumentointi
-* 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
-* 28.11 - 1h projektin ongelmien läpikäyntiä
-* 9.12 - 6h Stackin uudelleen kartoitus
-* 12.12 - 1h Vaatimusmäärittelyn dokumentointi
-* 8.1 - 3h AWS IoT käyttöönotto
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+| 4.10 | 1h |Tilaajan tapaaminen|
+| 2.11 | 5h |Stackin kartoitus ja suunnittelu|
+| 20.11 | 3h| Dokumentointi
+| 21.11 | 3h |Rautapuolen suunnittelua ja stackin tutkimista|
+| 28.11 | 1h| projektin ongelmien läpikäyntiä|
+| 9.12 | 6h| Stackin uudelleen kartoitus|
+| 12.12 | 1h| Vaatimusmäärittelyn dokumentointi|
+| 8.1 | 3h| AWS IoT käyttöönotto|
+|9.1|9h|Raspberry pi:n konfigurointi ja IoT mock, HW toiminnallisuudet|
+|10.1|9h|Raspberry Pi käyttöönottoautomatisointi ja toiminnallisuudet, GitHub - AWS Lambda SNS
+|11.1|8h|Raspberry Pi käyttöönottoautomatisointi, automoitujen päivitysten ja toiminnallisuuksien luonti, AWS Lambda
+|13.1 |3h|Raspberry Pi:n ruokintaohjelmiston tekoa|
+|15.1|1h|Github Event Triggereiden selvitystyö|
 
 Yheensä 23h
 
 ## Aleksi
-
-* 4.10 - 1h Tilaajan tapaaminen
-* 6.10 - 1h Suunnittelu
-* 1.11 - 2h Analyysin kirjoittaminen
-* 2.11 - 5h Stackin kartoitus ja suunnittelu
-* 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
-* 28.11 - 1h projektin ongelmien läpikäyntiä
-* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
-* 29.11 - 4h Testaussuunnitelman kirjoitus, CI/CD-putkeen ja muihin Amazonin palveluihin tutustuminen
-* 9.12 - 6h Stackin uudelleen kartoitus
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+| 4.10 | 1h| Tilaajan tapaaminen|
+| 6.10 | 1h |Suunnittelu|
+| 1.11 | 2h |Analyysin kirjoittaminen|
+| 2.11 | 5h |Stackin kartoitus ja suunnittelu|
+| 21.11 | 3h |Rautapuolen suunnittelua ja stackin tutkimista|
+| 28.11 | 1h |projektin ongelmien läpikäyntiä|
+| 29.11 | 1h |keskustelua projektin omistajan kanssa projektista|
+| 29.11 | 4h |Testaussuunnitelman kirjoitus, CI/CD-putkeen ja muihin Amazonin palveluihin tutustuminen|
+| 9.12 | 6h |Stackin uudelleen kartoitus|
+|9.1|7h|Virtuaalikoneen ja codepipelinen pystytys|
+|10.1|8h|Virtuaalikoneen ja codepipelinen pystytys|
+|11.1|8h|NodeJS asennus ja konfigurointi automaattisesti EC2 instanssiin|
 
 Yhteensä 24h
 
 ## Marko
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+| 4.10 | 1h |Tilaajan tapaaminen|
+| 2.11 | 5h |Stackin kartoitus ja suunnittelu|
+| 13.11 | 4h| Dokumentointia|
+| 21.11 | 3h| AWS IOT selvittelyä|
+| 28.11 | 1h| projektin ongelmien läpikäyntiä|
+| 29.11 | 1h| keskustelua projektin omistajan kanssa projektista|
+| 9.12 | 6h |aws iot MQTT client , lambda funktio|
+| 16.12 | 6h| aws iot publish/subscribe ja lambda rule (mock)|
+|9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
+|10.1|8,5h|Lambda funktio ja IAM Role|
+|11.1|8h|Lambda funktio ja IAM Role|
 
-* 4.10 - 1h Tilaajan tapaaminen
-* 2.11 - 5h Stackin kartoitus ja suunnittelu
-* 13.11 - 4h Dokumentointia
-* 21.11 - 3h AWS IOT selvittelyä
-* 28.11 - 1h projektin ongelmien läpikäyntiä
-* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
-* 9.12 - 6h aws iot MQTT client , lambda funktio
-* 16.12 - 6h aws iot publish/subscribe ja lambda rule (mock)
 
 Yhteensä 27h
 
 ## Sami
-* 4.10 - 1h Tilaajan tapaaminen
-* 6.10 - 1h Suunnittelu
-* 2.11 - 5h Stackin kartoitus ja suunnittelu
-* 16.11 - 1h Anturien etsiminen
-* 21.11 - 3h Rautapuolen suunnittelua ja stackin tutkimista
-* 28.11 - 1h projektin ongelmien läpikäyntiä
-* 29.11 - 1h keskustelua projektin omistajan kanssa projektista
-* 4.12 - 1h Testaussuunitelman laatimista
-* 9.12 - 6h Stackin uudelleen kartoitus
-* 11.12 - 1h Testaussuunitelman muokkaus CI/CD ketjun osalta
+|Milloin|Paljonko|Mitä|
+|:----:|:----:|:----:|
+| 4.10 | 1h| Tilaajan tapaaminen|
+| 6.10 | 1h |Suunnittelu|
+| 2.11 | 5h |Stackin kartoitus ja suunnittelu|
+| 16.11 | 1h| Anturien etsiminen|
+| 21.11 | 3h| Rautapuolen suunnittelua ja stackin tutkimista|
+| 28.11 | 1h| projektin ongelmien läpikäyntiä|
+| 29.11 | 1h| keskustelua projektin omistajan kanssa projektista|
+| 4.12 | 1h| Testaussuunitelman laatimista|
+| 9.12 | 6h| Stackin uudelleen kartoitus|
+| 11.12 | 1h| Testaussuunitelman muokkaus CI/CD ketjun osalta|
+|9.1|4h|Koordinointi, codepipelinen ja tietokannan pystytys
+|10.1|8h|Power Bi tutkiminen ja testailu
+|11.1|9h|Analysointi / Visualisointi työkalujen kartoitusta
 
 Yhteensä 21h
