@@ -18,7 +18,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|16.1|6h| lambdan korjaus, thing shadowin oppimista|
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
