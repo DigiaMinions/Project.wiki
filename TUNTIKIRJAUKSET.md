@@ -9,6 +9,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|16.1|8h| NodeJS + React |
+|17.1|8h| NodeJS + React |
 
 ## Miika
 |Milloin|Paljonko|Mitä|
