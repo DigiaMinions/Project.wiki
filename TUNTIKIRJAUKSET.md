@@ -19,6 +19,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |16.1|6h| lambdan korjaus, thing shadowin oppimista|
+|17.1|xh| git2rasp lambda funktio|
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
