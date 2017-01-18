@@ -5,20 +5,19 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 #Tiimin yleistilanne
 
 - Etsitään analytiikka/visualisointi -palikkaa stackiin joka vastaa tarpeita.
-- Tutustutaan Reactiin ja NodeJS:ään, jotta saadaan palvelimelle haluttu toiminnallisuus.
-- Rakennellaan IoT-toimintoja raspille.
 
 ## Edistymisiä tällä viikolla
-- Ei ole.
+- NodeJS saatu tulille
+- React saatu tulille
 
 ## Ongelmia
-- Analytiikka/visualisointi -palikka puuttuu. Hankala löytää sopivaa palikkaa, joka olisi tietokantaan kiinnitettävä, websivulle embedattava saas-ratkaisu, jossa voitaisiin eritellä käyttäjäkohtaisesti näytettävä/analysoitava data.
+Analytiikka/visualisointi -palikka puuttuu. Hankala löytää sopivaa palikkaa, joka olisi tietokantaan kiinnitettävä, websivulle embedattava saas-ratkaisu, jossa voitaisiin eritellä käyttäjäkohtaisesti näytettävä/analysoitava data.
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Onko SAAS toivottava itse hostattuun open sourceen -ratkaisuun verrattuna? Onko itse hostattu ratkaisu ylipäänsä optio?
+- 
 
 # Katselmoinnit
 
