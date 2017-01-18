@@ -4,7 +4,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Etsitään analytiikka/visualisointi -palikkaa stackiin joka vastaa tarpeita.
+- Testataan työkaluja
 
 ## Edistymisiä tällä viikolla
 - NodeJS saatu tulille
@@ -17,7 +17,7 @@ Analytiikka/visualisointi -palikka puuttuu. Hankala löytää sopivaa palikkaa, 
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- 
+- Ei ole.
 
 # Katselmoinnit
 
