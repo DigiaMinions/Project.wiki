@@ -10,8 +10,9 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|16.1|8h| NodeJS + React |
-|17.1|8h| NodeJS + React |
+|16.1|8h| NodeJS + React kehitysympäristön pystytys |
+|17.1|8h| NodeJS + React kehitysympäristön pystytys |
+|18.1|7h| Reactin opettelua ja frontin työstämistä |
 
 ## Miika
 |Milloin|Paljonko|Mitä|
