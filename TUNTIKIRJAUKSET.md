@@ -5,6 +5,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |16.1|8h|Analytiikkatyökalujen kartoitus ja testaus|
+|17.1|9h|Koordinointi, redashin/grafanan/openbouquetin asentelu ja tutkinta|
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
