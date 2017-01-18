@@ -15,7 +15,7 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
 	permissions: how permissions are applied to files copied to deployment target
 	hooks: scripts to run at specific deployment lifecycle events during the deployment
 
-**appspec.yml**
+**appspec.yml** (Esimerkki, jossa deployment tapahtuu Apache web-serverille)
 
 	version: 0.0
 
@@ -54,7 +54,8 @@ Reposta, josta CodeDeploy hakee sorsakoodit, tulee löytyä juuresta _appspec.ym
     chmod +x ./install
     ./install auto
 
-**CodeDeploy access Github userille:**
+**CodeDeploy access Github userille:** 
+(luodaan policy IAM userille, joka sallii deploymentin luomisen)
 
     {
       "Version": "2012-10-17",
