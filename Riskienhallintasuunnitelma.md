@@ -1,5 +1,6 @@
 | RISKI ID |	Kuvaus | Vakavuus | Todennäköisyys | Tulo | Kuka hoitaa| Miten toimitaan |
-|:----|:----|:----|:----|:----|:----|:----|:----|
+|:----|:----|:----|:----|:----|:----|:----|
+| RIS11 | Projekti valmistuu etuajassa | v1 | v2 | 2 | | Taputellaan toisia olalle ja kysytään laajempaa toimeksiantoa|
 | RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 | v1 | 3  |   | Lyhyen sairastumisen aikana ei syytä toimia. pidempikestoisen sairastumisen aikana jaetaan sairastuneen henkilön työt muiden projektin jäsenten kesken jos mahdollista |
 | RIS07 | Ryhmän jäsen(et) hukkuvat talven aikana lumihankeen eivätkä ilmaannu paikalle ennen kuin projekti on ohi| v1 | v4 | 4 | | Yritetään olla yhteydessä, ja jos ei saada kontaktia, niin jaetaan työt jäljellä olevien jäsenten kesken jos mahdollista. Muussa tapauksessa ollaan yhteydessä asiakkaaseen, ja yritetään muuttaa vaatimukset vastaamaan paremmin sen hetkisiä henkilöstöresursseja |
 | RIS03 | Elektroniikka hajoaa väärästä kytkennästä johtuen| v2 | v3 | 6 |  | Laitetaan uudet osat tilaukseen mahdollisimman nopeasti, jos budjetissa on varaa. Yritetään ennaltaehkäistä tämä sillä, että mahdollisimman moni projektin jäsen tarkastaa kytkennän ennen kuin kytketään virta. Jos piiri kuitenkin kärähtää, niin etsitään ja konsultoidaan jotain elektroniikasta paremmin ymmärtävää henkilöä|
