@@ -29,3 +29,5 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |16.1|8h|Analytiikkatyökalujen kartoitus ja testaus, palaveria|
+|17.1|6h|Analytiikka-/visualisointityökalujen kartoitus ja testaus|
+|18.1|9h|Graphicin ja grafanan asennusta ja testausta|
