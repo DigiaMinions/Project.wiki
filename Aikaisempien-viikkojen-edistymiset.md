@@ -56,3 +56,4 @@
 * AWS IoT mock tehty
 * EC2 virtuaalikone pystytetty
 * Codepipeline pystytetty
+* Codedeploy toimii
