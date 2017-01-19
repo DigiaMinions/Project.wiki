@@ -4,14 +4,18 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-aluee
 
 #Tiimin yleistilanne
 
-- Testataan työkaluja
+Rakennetaan sivustoa käyttäjille, kirjoitetaan ohjeita ja embedataan diagnostiikkaa
 
 ## Edistymisiä tällä viikolla
 - NodeJS saatu tulille
 - React saatu tulille
+- Grafana asennettu
+- Graphite asennettu
+- Grafanaan saatu dataa graphitesta
+- Grafanan visualisointi onnistuneesti testi-embedattu
 
 ## Ongelmia
-Analytiikka/visualisointi -palikka puuttuu. Hankala löytää sopivaa palikkaa, joka olisi tietokantaan kiinnitettävä, websivulle embedattava saas-ratkaisu, jossa voitaisiin eritellä käyttäjäkohtaisesti näytettävä/analysoitava data.
+- Ei ole.
 
 ## Esteitä
 - Ei ole.
