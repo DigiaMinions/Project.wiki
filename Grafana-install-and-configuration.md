@@ -8,7 +8,7 @@
 Start Grafana by running:
 
     $ sudo service grafana-server start
-This will start the grafana-server process as the grafana user, which was created during the package installation. To access the Grafana user interface, **_you need apache or some other HTTP-server installed on your host!_** The default HTTP port is 3000 and default user and group is admin.
+This will start the grafana-server process as the grafana user, which was created during the package installation. To access the Grafana user interface, **_you need apache or some other HTTP-server installed on your host! Refer to [Graphite install and configuration -guide()_** The default HTTP port is 3000 and default user and group is admin.
 You should now be able to find your Grafana user interface from http://YOURHOST:3000
 
 # Configuration
