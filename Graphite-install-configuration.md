@@ -215,9 +215,11 @@ In your web browser, visit your server's domain name or IP address:
 You should see a screen that looks like this:
 
 ![UI](https://assets.digitalocean.com/articles/graphite_install/default_screen.png)
+
 Before you go any further, you should log in so that you can save any graph settings you might make. Click on the "Login" button on the top menu bar and enter the username and password you configured when syncing the Django database.
 
 Next, If you open the tree for Graphite in the left-pane, you should see an entry for Carbon. This is where you can find graphs of data that Carbon recorded about itself. Click on a few of the options. Here, I'm graphing the metrics received and update operations metrics:
+
 ![Metrics](https://assets.digitalocean.com/articles/graphite_install/carbon_data.png)
 
 Now, let's try to send some data to Graphite. As you go through these steps, be aware that you almost never send stats to Graphite like this. There are much better ways of doing this, but this will help to demonstrate what is going on in the background and will also help you understand the limitations of the way that Graphite handles data. We will talk about how to get around these with companion services later.
@@ -235,6 +237,7 @@ Now, in the web interface, tell Graphite to show you the past 8 minutes. On the 
 Select 8 minutes from the pop up window. Click on the icon that says "Update Graph" to get the most recent data. You should see a graph with barely any information. This is because you have only sent it a few values, each of which are "4", so it has no variation.
 
 However, if you view the graph of the past 15 minutes (assuming that you sent the command a few different times, spaced out larger than 10 seconds but less than one minute), you should see something different:
+
 ![Composer](https://assets.digitalocean.com/articles/graphite_install/aggregation.png)
 
 This is because our first archive does not save data for fifteen minutes, so Graphite looks to our second archive for the rendering data. It looks different because we sent Graphite a "count" metric, which matches one of our aggregation definitions.
