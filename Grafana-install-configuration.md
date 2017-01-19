@@ -34,5 +34,7 @@ Proxy access means that the Grafana backend will proxy all requests from the bro
 
 Direct access is still supported because in some cases it may be useful to access a Data Source directly depending on the use case and topology of Grafana, the user, and the Data Source.
 
+For us, adding the port to the end of the host url resulted in connection failure. It worked fine without it.
+
 For further instructions visit [http://docs.grafana.org/datasources/graphite/](http://docs.grafana.org/datasources/graphite/)
 
