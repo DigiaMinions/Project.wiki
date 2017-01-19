@@ -14,7 +14,7 @@ You should now be able to find your Grafana user interface from http://YOURHOST:
 # Configuration
 The configuration file is located at /etc/grafana/grafana.ini.
 
-## Adding a data source
+## Adding graphite as a data source
 
 ![Adding the data source](http://docs.grafana.org/img/docs/v2/add_Graphite.jpg)
 
@@ -29,4 +29,10 @@ The configuration file is located at /etc/grafana/grafana.ini.
 |Default| Default data source means that it will be pre-selected for new panels.|
 |Url|The http protocol, ip and port of your graphite-web or graphite-api install.|
 |Access|Proxy = access via Grafana backend, Direct = access directly from browser.|
+
+Proxy access means that the Grafana backend will proxy all requests from the browser, and send them on to the Data Source. This is useful because it can eliminate CORS (Cross Origin Site Resource) issues, as well as eliminate the need to disseminate authentication details to the Data Source to the browser.
+
+Direct access is still supported because in some cases it may be useful to access a Data Source directly depending on the use case and topology of Grafana, the user, and the Data Source.
+
+For further instructions visit [http://docs.grafana.org/datasources/graphite/](http://docs.grafana.org/datasources/graphite/)
 
