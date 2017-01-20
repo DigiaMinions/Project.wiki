@@ -13,9 +13,12 @@ Rakennetaan sivustoa käyttäjille, kirjoitetaan ohjeita ja embedataan diagnosti
 - Graphite asennettu
 - Grafanaan saatu dataa graphitesta
 - Grafanan visualisointi onnistuneesti testi-embedattu
+- Vaihdettu tilattavat servot
+- Lambda muutettu MySQL-muodosta NoSQL-muotoon ja yhdistetty Graphiteen
+
 
 ## Ongelmia
-- Ei ole.
+- Codepipelinen käyttäminen raspin kanssa
 
 ## Esteitä
 - Ei ole.
