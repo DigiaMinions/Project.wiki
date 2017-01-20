@@ -16,6 +16,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |17.1|8h| NodeJS + React kehitysympäristön pystytys |
 |18.1|7h| Reactin opettelua ja frontin työstämistä |
 |19.1|9h| Reactin opettelua ja frontin työstämistä |
+|20.1|5h| Reactin opettelua ja frontin työstämistä, napin painamisella viesti clientiltä -> AWS IoT:ille |
 
 ## Miika
 |Milloin|Paljonko|Mitä|
