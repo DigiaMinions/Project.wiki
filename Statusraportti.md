@@ -22,6 +22,7 @@ Rakennetaan sivustoa käyttäjille, kirjoitetaan ohjeita ja embedataan diagnosti
 
 ## Avoimia kysymyksiä
 - Voiko yhden thingin takana olla monta raspia (AWS IoT)?
+- Miten saadaan testattua ja deployattua erikseen raspille skriptat automoidusti GitHubista? (crontab|apt-update/upgrade? eri repo raspille?) 
 
 # Katselmoinnit
 
