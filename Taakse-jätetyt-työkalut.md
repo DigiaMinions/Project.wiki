@@ -23,7 +23,7 @@ Melko helppo asentaa.
 
 ## Risut
 
-Käyttöliittymä ei ollut ollenkaan niin helppo käyttää kuin etusivulla luvattiin. Datasource (RDS/MySQL) saatiin kiinni, mutta metriikkojen ulos saaminen oli niin epäselvää että siirryttiin seuraavaan työkaluun. Osa webbisivun kriittisistä linkeistä, kuten downloadit, eivät toimineet muilla selaimilla kuin chromella.
+Epäselvä käyttöliittymä. Datasource (RDS/MySQL) saatiin kiinni, mutta hankaluuksien takia siirryttiin seuraavaan työkaluun. Osa webbisivun kriittisistä linkeistä, kuten downloadit, eivät toimineet muilla selaimilla kuin chromella.
 
 # Redash
 
@@ -38,3 +38,17 @@ Helppo asentaa ja käyttää. Erinomainen organisaation sisäiseen datan visuali
 ## Risut
 
 Ei tue parametrejä embedattuun visualisointiin. On valittava joko embed tai parametrit.
+
+# Mode Analytics
+
+https://modeanalytics.com/
+
+Työkalu visualisointiin ja analysointiin. 
+
+## Ruusut
+
+Selkeä käyttöliittymä. Suuria firmoja käyttäjinä. Mahdollisuus embedata analytiikka.
+
+## Risut
+
+Ilmaisversiolla ei saanut omaa datasourcea kiinni. Normaali hinta organisaatiolle 250$/kk. Hinnan takia työkalun tutkiminen lopetettiin nopeasti.
