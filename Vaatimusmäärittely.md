@@ -102,8 +102,8 @@ Tuotteen ohjelmiston osa-alueita
 ![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
 
 ### Softan rakenteen prototyyppi
-Softa-arkkitehtuuri v0.2
-![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/softa_arkkitehtuuri_02.jpg)
+Softa-arkkitehtuuri v0.4
+![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/softa-arkkitehtuuri_03.jpg)
 
 ## Yhteyshenkilö
 Petri Rosenström, Digia Finland Oyj
