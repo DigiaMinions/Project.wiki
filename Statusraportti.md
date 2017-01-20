@@ -21,7 +21,7 @@ Rakennetaan sivustoa käyttäjille, kirjoitetaan ohjeita ja embedataan diagnosti
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Ei ole.
+- Voiko yhden thingin takana olla monta raspia (AWS IoT)?
 
 # Katselmoinnit
 
