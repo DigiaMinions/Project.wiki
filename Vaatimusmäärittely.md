@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ### Dokumentin versionumero
 
-Versionumero 0.72
+Versionumero 0.73
 
 ### Materiaalin luokittelu
 
@@ -67,14 +67,15 @@ Fyysisen tuotteen osa-alueita
 [Ebay link](http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)
 
   * Ruoan lisäys ruokakulhoon - SM-S4315M Servo
-  * Videokuva (Optionaalinen) - Raspin oma kamera?
+  * Videokuva (Optionaalinen) - Raspin oma kamera
 
 Tuotteen ohjelmiston osa-alueita
 
   * Datan keräys ja lähetys verkkoon, laitteen hallinnointi, ruoan lisäys - AWS IoT
-  * Kerätyn datan säilytys ja hallinnointi tietokannassa - Amazon RDS, MySql
-  * Kerätyn datan visualisointi - Microsoft Power BI
-  * Loppukäyttäjän käyttöliittymä - Virtuaalikone (Amazon EC2)
+  * Kerätyn mittausdatan säilytys ja hallinnointi tietokannassa - Graphite (Amazon EC2)
+  * Asiakastietojen säilytys ja hallinnointi tietokannassa - MySql (Amazon RDS)
+  * Kerätyn datan visualisointi - Grafana (Amazon EC2)
+  * Loppukäyttäjän käyttöliittymä - Verkkosivu (Amazon EC2)
 
 
 ## Tärkeimmät piirteet/ominaisuudet
@@ -110,7 +111,7 @@ Petri Rosenström, Digia Finland Oyj
 
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
-#### 1. AWS IoT, AWS RDS, AWS Lambda, MS Power BI
+#### 1. AWS IoT, AWS RDS, AWS Lambda, Graphite, Grafana
 Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan. Power BI:n yhdistäminen tietokantaan ja datan visualisointi
 #### 2. Kehittäjäkehyksen automointi ja optimointi
 Codepipelinen integrointi jatkuvaan julkaisuun ja scriptattu ympäristön pystytys
