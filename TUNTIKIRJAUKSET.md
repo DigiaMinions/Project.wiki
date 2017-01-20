@@ -21,6 +21,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |16.1|8h|Vaihtoehtoisen analytiikka-/visualisointityökalun etsintä, Raspberry Pi threading + virheenhallinta|
 |17.1|9h|Stackin kartoitus, vaihtoehtoisten analytiikka-/visualisointityökalujen etsintä ja testaus|
+|18.1|11h|Graphite & Grafana asennus ja testaus, AWS Lambda uudelle tietokannalle|
+|19.1|1h|Grafana parametrisoitu embeddaus|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
