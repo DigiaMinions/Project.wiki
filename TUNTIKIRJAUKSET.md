@@ -24,6 +24,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |17.1|9h|Stackin kartoitus, vaihtoehtoisten analytiikka-/visualisointityökalujen etsintä ja testaus|
 |18.1|11h|Graphite & Grafana asennus ja testaus, AWS Lambda uudelle tietokannalle|
 |19.1|1h|Grafana parametrisoitu embeddaus|
+|20.1|7h|Raspberry Pi softaa, SNS toiminto Codepipelineen, Stackin kartoitus, Vaihtoehtoisten servojen etsintä|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
