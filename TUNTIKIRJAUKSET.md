@@ -41,3 +41,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |16.1|8h|Analytiikkatyökalujen kartoitus ja testaus, palaveria|
 |17.1|6h|Analytiikka-/visualisointityökalujen kartoitus ja testaus|
 |18.1|9h|Graphicin ja grafanan asennusta ja testausta|
+|19.1|2h|Stackin kartoitusta, Cloudfronttiin tutustumista|
