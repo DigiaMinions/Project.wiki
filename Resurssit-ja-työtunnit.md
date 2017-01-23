@@ -37,8 +37,13 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |9.1|7h|Tietokannan pystytys, koordinointi|
 |10.1|8,5h|Tietokannan fiksailu, power bi:n käyttöön valjastus, reactin tutkiminen|
 |11.1|8h|Reactin opiskelu ja frontendin väsäily|
+|16.1|8h|Analytiikkatyökalujen kartoitus ja testaus|
+|17.1|9h|Koordinointi, redashin/grafanan/openbouquetin asentelu ja tutkinta|
+|18.1|9,5h|Koordinointi, graphiten ja grafanan asennus/konffaus|
+|19.1|2,5h|Palaveri, grafanan konffaus|
+|20.1|6h|Koordinointi, osien valkkaus, wikin päivitys|
 
-Yhteensä 57,5h
+Yhteensä 92,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -56,8 +61,13 @@ Yhteensä 57,5h
 |11.1|8h|Raspberry Pi käyttöönottoautomatisointi, automoitujen päivitysten ja toiminnallisuuksien luonti, AWS Lambda
 |13.1 |3h|Raspberry Pi:n ruokintaohjelmiston tekoa|
 |15.1|1h|Github Event Triggereiden selvitystyö|
+|16.1|8h|Vaihtoehtoisen analytiikka-/visualisointityökalun etsintä, Raspberry Pi threading + virheenhallinta|
+|17.1|9h|Stackin kartoitus, vaihtoehtoisten analytiikka-/visualisointityökalujen etsintä ja testaus|
+|18.1|11h|Graphite & Grafana asennus ja testaus, AWS Lambda uudelle tietokannalle|
+|19.1|1h|Grafana parametrisoitu embeddaus|
+|20.1|7h|Raspberry Pi softaa, SNS toiminto Codepipelineen, Stackin kartoitus, Vaihtoehtoisten servojen etsintä|
 
-Yheensä 53h
+Yheensä 89h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -74,8 +84,13 @@ Yheensä 53h
 |9.1|7h|Virtuaalikoneen ja codepipelinen pystytys|
 |10.1|8h|Virtuaalikoneen ja codepipelinen pystytys|
 |11.1|8h|NodeJS asennus ja konfigurointi automaattisesti EC2 instanssiin|
+|16.1|8h| NodeJS + React kehitysympäristön pystytys |
+|17.1|8h| NodeJS + React kehitysympäristön pystytys |
+|18.1|7h| Reactin opettelua ja frontin työstämistä |
+|19.1|9h| Reactin opettelua ja frontin työstämistä |
+|20.1|5h| Reactin opettelua ja frontin työstämistä, napin painamisella viesti clientiltä -> AWS IoT:ille |
 
-Yhteensä 47h
+Yhteensä 84h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -91,9 +106,12 @@ Yhteensä 47h
 |9.1|7h|Raspberry pi:n konfigurointi ja IoT mock|
 |10.1|8,5h|Lambda funktio ja IAM Role|
 |11.1|8h|Lambda funktio ja IAM Role|
+|16.1|6h| lambdan korjaus, thing shadowin oppimista|
+|17.1|7h| git2rasp lambda funktio|
+|18.1|8h| testframework|
+|19.1|4h| testframework|
 
-
-Yhteensä 50,5h
+Yhteensä 75,5h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -111,5 +129,8 @@ Yhteensä 50,5h
 |9.1|4h|Koordinointi, codepipelinen ja tietokannan pystytys
 |10.1|8h|Power Bi tutkiminen ja testailu
 |11.1|9h|Analysointi / Visualisointi työkalujen kartoitusta
-
-Yhteensä 42h
+|16.1|8h|Analytiikkatyökalujen kartoitus ja testaus, palaveria|
+|17.1|6h|Analytiikka-/visualisointityökalujen kartoitus ja testaus|
+|18.1|9h|Graphicin ja grafanan asennusta ja testausta|
+|19.1|2h|Stackin kartoitusta, Cloudfronttiin tutustumista|
+Yhteensä 67h
