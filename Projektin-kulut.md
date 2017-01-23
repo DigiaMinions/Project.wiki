@@ -33,10 +33,10 @@
 
 ### Sprint 2
 
-- Tämän sprintin työtunnit: 127h
-- Sprinttien työtunnit tähän saakka: 256h
-- Sprintillä kulutetut resurssit: 127h * 50€ = 6350€
-- Hankinnat ja työt tähän saakka: 90€ + 256h * 50€ = **12890€**
+- Tämän sprintin työtunnit: 121h
+- Sprinttien työtunnit tähän saakka: 250h
+- Sprintillä kulutetut resurssit: 121h * 50€ = 6050€
+- Hankinnat ja työt tähän saakka: 90€ + 250h * 50€ = **12590€**
 
 ### Sprint 3
 
