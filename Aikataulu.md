@@ -48,7 +48,8 @@ Työkaluketjun pystytys ja integrointi jatkuvaan integraatioon, testaukseen ja j
 Integroinnit raudan ja rajapintojen välillä
 - AWS IoT
 - RDS/MySQL
-- Power Bi
+- Grafana
+- Graphite
 - Servot
 - Kamera
 
