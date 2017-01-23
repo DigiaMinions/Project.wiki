@@ -57,3 +57,14 @@
 * EC2 virtuaalikone pystytetty
 * Codepipeline pystytetty
 * Codedeploy toimii
+
+## Viikko 3
+
+- NodeJS saatu tulille
+- React saatu tulille
+- Grafana asennettu
+- Graphite asennettu
+- Grafanaan saatu dataa graphitesta
+- Grafanan visualisointi onnistuneesti testi-embedattu
+- Vaihdettu tilattavat servot
+- Lambda muutettu MySQL-muodosta NoSQL-muotoon ja yhdistetty Graphiteen
