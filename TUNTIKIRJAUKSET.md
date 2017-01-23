@@ -16,7 +16,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|23.1|8h|AWS IoT Device SDK debuggausta|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
