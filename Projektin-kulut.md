@@ -12,9 +12,7 @@
 - Sprintillä kulutetut resurssit: 40h * 50€ = 4250€
 - Hankinnat ja työt tähän saakka: 40h * 50€ = **4250€**
 
-##  Joulukuu
-
-### Sprint 0
+## Sprint 0
 
 - Tämän sprintin työtunnit: 40h
 - Sprinttien työtunnit tähän saakka: 125h
