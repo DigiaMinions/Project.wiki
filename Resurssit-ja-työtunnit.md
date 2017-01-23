@@ -5,7 +5,7 @@
 - Power HD HD-9001MG Analog servo, 15.50€, [Linkki](http://www.madpilot.fi/power-hd9001mg-analog-servo-56g-p-3960.html)
 - Raspberry pi kamera moduuli, 36€, [Linkki](http://robomaa.fi/raspberry-pi/raspberry-pi-camera-module-5mp)
 - +toimitusmaksut
-- Yhteisarvio 81€
+- Yhteisarvio 90€
 
 ## Tarvittavat kolmannen osapuolen palvelut (laskettu että palvelut jatkuvasti päällä)
 - AWS IoT, 15€/kk
