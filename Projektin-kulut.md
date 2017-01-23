@@ -7,40 +7,40 @@
 - Fyysiset osat 90€
 
 ## Pre-sprints
-
-- Tunnit yhteensä: 85h
-
-Kulutetut resurssit: 4250€
+- Tämän sprintin työtunnit: 85h
+- Sprinttien työtunnit tähän saakka: 85h
+- Sprintillä kulutetut resurssit: 40h * 50€ = 4250€
+- Hankinnat ja työt tähän saakka: 40h * 50€ = **4250€**
 
 ##  Joulukuu
 
 ### Sprint 0
 
-- Sprintin työtunnit: 40h
-- Työtunnit yhteensä 125h
-
-Hankinnat ja työt tähän saakka 90€ + 125 * 50€ = **6340€**
+- Tämän sprintin työtunnit: 40h
+- Sprinttien työtunnit tähän saakka: 125h
+- Sprintillä kulutetut resurssit: 90€ + 40h * 50€ = 2090€
+- Hankinnat ja työt tähän saakka: 90€ + 125h * 50€ = **6340€**
 
 ## Tammikuu
 
 ### Sprint 1
 
-- Sprintin työtunnit: 4h
-- Työtunnit yhteensä 129h
-
-Hankinnat ja työt tähän saakka 90€ + 129 * 50€ = **6540€**
+- Tämän sprintin työtunnit: 4h
+- Sprinttien työtunnit tähän saakka: 129h
+- Sprintillä kulutetut resurssit: 4h * 50€ = 200€
+- Hankinnat ja työt tähän saakka: 90€ + 129h * 50€ = **6540€**
 
 
 ### Sprint 2
 
-- Sprintin työtunnit: 127h
-- Työtunnit yhteensä 256h
-
-Hankinnat ja työt tähän saakka 90€ + 256* 50€ = **12890€**
+- Tämän sprintin työtunnit: 127h
+- Sprinttien työtunnit tähän saakka: 256h
+- Sprintillä kulutetut resurssit: 127h * 50€ = 6350€
+- Hankinnat ja työt tähän saakka: 90€ + 256h * 50€ = **12890€**
 
 ### Sprint 3
 
-- Sprintin työtunnit: 158h
-- Työtunnit yhteensä 414h
-
-Hankinnat ja työt tähän saakka 90€ + 414* 50€ = **20790€**
+- Tämän sprintin työtunnit: 158h
+- Sprinttien työtunnit tähän saakka: 414h
+- Sprintillä kulutetut resurssit: 158h * 50€ = 7900€
+- Hankinnat ja työt tähän saakka 90€ + 414* 50€ = **20790€**
