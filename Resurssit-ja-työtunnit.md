@@ -1,10 +1,11 @@
 # Tarvittavat hankinnat ja palvelut.
 ## Tarvittavat fyysiset hankinnat
 - 1KG Scale Load Cell Weight Weighing Sensor + HX711 AD Module, 5€, [Linkki](http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)
-- 2x SM-S4315M SERVO, 35€, [Linkki](http://robomaa.fi/sm-s4315m-servo)
+- Power HD HD-6001HB Analog servo, 9.95€, [Linkki](http://www.madpilot.fi/power-hd6001hb-analog-servo-43g-p-3961.html)
+- Power HD HD-9001MG Analog servo, 15.50€, [Linkki](http://www.madpilot.fi/power-hd9001mg-analog-servo-56g-p-3960.html)
 - Raspberry pi kamera moduuli, 36€, [Linkki](http://robomaa.fi/raspberry-pi/raspberry-pi-camera-module-5mp)
 - +toimitusmaksut
-- Yhteisarvio 90€
+- Yhteisarvio 81€
 
 ## Tarvittavat kolmannen osapuolen palvelut (laskettu että palvelut jatkuvasti päällä)
 - AWS IoT, 15€/kk
