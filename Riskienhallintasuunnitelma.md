@@ -6,6 +6,7 @@
 | RIS03 | Elektroniikka hajoaa väärästä kytkennästä johtuen| v2 | v3 | 6 |  | Laitetaan uudet osat tilaukseen mahdollisimman nopeasti, jos budjetissa on varaa. Yritetään ennaltaehkäistä tämä sillä, että mahdollisimman moni projektin jäsen tarkastaa kytkennän ennen kuin kytketään virta. Jos piiri kuitenkin kärähtää, niin etsitään ja konsultoidaan jotain elektroniikasta paremmin ymmärtävää henkilöä|
 | RIS09 | Aika loppuu kesken| v2 | v3 | 6 | | Neuvotellaan asiakkaan kanssa, mitkä jäljellä olevista tekemättömistä ominaisuuksista olisi tärkeintä saada tehtyä|
 | RIS05 | Elektroniikka hajoaa huolimattomasta käsittelystä johtuen | v2 | v4 | 8 | | Ehkäistään tämä ongelma pitämällä laite yhdessä sijainnissa, jolloin sen käsittelyn tarve saadaan minimoitua|
+| RIS12 | Valittu stackin osa ei toteuta haluttua toiminnallisuutta | v4 | v2 | 8 | | Ehkäistään tutkimalla ja testaamalla osat kunnolla. Etsitään pikimmiten korvaava osa jos riski toteutuu.|
 | RIS06 | Elektroniikka hajoaa käyttäjästä riippumattomista syistä | v2 | v4 | 8 | | Jos budjetissa varaa, niin uudet osat tilaukseen mahdollisimman nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua.|
 | RIS10 | Projektitilan koneet ei toimi| v3 | v3 | 9 | | Käydään huutamassa labrainsseille ja toivotaan että tilanne korjaantuu nopeasti, jotta peukaloiden pyörittämiseen kulutettu aika saataisiin minimoitua|
 | RIS08 | Projektin kustannukset karkaavat käsistä | v3 | v4 | 12 | | Rajoitukset aws-tilille, niin näin ei pääse käymään|
