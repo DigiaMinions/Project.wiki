@@ -6,13 +6,12 @@
 - +toimitusmaksut
 - Yhteisarvio 90€
 
-## Tarvittavat kolmannen osapuolen palvelut
+## Tarvittavat kolmannen osapuolen palvelut (laskettu että palvelut jatkuvasti päällä)
 - AWS IoT, 15€/kk
 - Lambda-funktiot, 5€/kk
-- Power Bi - 10€/kk
 - RDS + MySQL, 13€/kk
-- EC2 virtuaalikone, 10€/kk
-- Yhteisarvio 53€/kk
+- EC2 virtuaalikoneet (3), 30€/kk
+- Yhteisarvio 73€/kk
 
 
 # Tehdyt työtunnit
