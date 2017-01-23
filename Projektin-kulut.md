@@ -41,6 +41,6 @@
 ### Sprint 3
 
 - Tämän sprintin työtunnit: 158h
-- Sprinttien työtunnit tähän saakka: 414h
+- Sprinttien työtunnit tähän saakka: 408h
 - Sprintillä kulutetut resurssit: 158h * 50€ = 7900€
-- Hankinnat ja työt tähän saakka 90€ + 414* 50€ = **20790€**
+- Hankinnat ja työt tähän saakka 90€ + 408* 50€ = **20490€**
