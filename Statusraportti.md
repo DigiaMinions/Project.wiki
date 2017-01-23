@@ -1,24 +1,23 @@
 ##Statusraportti
 
-Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut.
+Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantajalle, mitkä osa-alueet ryhmä on suorittanut ja mitä projektissa tapahtuu.
 
 #Tiimin yleistilanne
 
-Rakennetaan sivustoa käyttäjille, kirjoitetaan ohjeita ja embedataan diagnostiikkaa
+Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota. 
 
 ## Edistymisiä tällä viikolla
-
+- Ei ole.
 
 
 ## Ongelmia
-- Codepipelinen käyttäminen raspin kanssa
+- Ei ole.
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Voiko yhden thingin takana olla monta raspia (AWS IoT)?
-- Miten saadaan testattua ja deployattua erikseen raspille skriptat automoidusti GitHubista? (crontab|apt-update/upgrade? eri repo raspille?) 
+- Ei ole.
 
 # Katselmoinnit
 
