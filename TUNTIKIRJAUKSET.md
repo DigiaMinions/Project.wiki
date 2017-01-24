@@ -4,7 +4,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|23.1|7,5h|Koordinointi, build- ja testblockin lisääminen codepipelineen|
 
 
 
