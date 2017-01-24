@@ -11,7 +11,7 @@
 - AWS IoT, 15€/kk
 - Lambda-funktiot, 5€/kk
 - RDS + MySQL, 13€/kk
-- EC2 virtuaalikoneet (3), 30€/kk
+- EC2 virtuaalikoneet (2), 20€/kk
 - Yhteisarvio 73€/kk
 
 
