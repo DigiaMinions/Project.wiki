@@ -112,7 +112,7 @@ Petri Rosenström, Digia Finland Oyj
 ##  Julkaisusuunnitelma ja priorisointi
 ### Priorisointi 
 #### 1. AWS IoT, AWS RDS, AWS Lambda, Graphite, Grafana
-Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan. Power BI:n yhdistäminen tietokantaan ja datan visualisointi
+Tietokannan luominen, IoT-portaalin konfigurointi ja integrointi tietokantaan. Grafanan yhdistäminen Graphiteen ja datan visualisointi
 #### 2. Kehittäjäkehyksen automointi ja optimointi
 Codepipelinen integrointi jatkuvaan julkaisuun ja scriptattu ympäristön pystytys
 
