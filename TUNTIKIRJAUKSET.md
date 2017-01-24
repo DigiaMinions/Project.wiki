@@ -21,7 +21,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|23.1|xh||
+|23.1|6h||
 |24.1|xh|codebuild ja graphite/lambda välin tietoturva|
 
 
