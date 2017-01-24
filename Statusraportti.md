@@ -7,8 +7,8 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota. 
 
 ## Edistymisiä tällä viikolla
-- Ei ole.
-
+- Testausautomaatiokehys pystytetty (github-codebuild-codedeploy)
+- Viestintämock frontilta raspille
 
 ## Ongelmia
 - Ei ole.
