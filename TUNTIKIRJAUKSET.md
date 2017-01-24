@@ -5,7 +5,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |23.1|7,5h|Koordinointi, build- ja testblockin lisääminen codepipelineen|
-
+|24.1|8h|Koordinointi, palaveri, codepipelinen säätö|
 
 
 ## Miika
