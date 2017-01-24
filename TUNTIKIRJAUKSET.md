@@ -31,4 +31,5 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|23.1|7,5h|AWS IOT thing tutkailua, Codepipeline ihmettelyä|
+|24.1|4,5h|Codepipeline ihmettelyä, tietoturvan kartoitusta, tietokantasuunnittelua|
