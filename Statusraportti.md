@@ -11,13 +11,13 @@ Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota.
 - Viestintämock frontilta raspille
 
 ## Ongelmia
-- Ei ole.
+- Graphiten tietoturva
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Ei ole.
+- Saadaanko graphite kuuntelemaan vain lambdaa?
 
 # Katselmoinnit
 
