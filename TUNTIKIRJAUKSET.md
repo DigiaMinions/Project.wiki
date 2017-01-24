@@ -11,6 +11,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|23.1|7h|Raspberry Pi softa, Codepipeline|
+|24.1|8h|Codepipeline, Reactin hämmennys, Raspberry Pi softa, ajastuksen suunnittelu|
 
 
 ## Aleksi
