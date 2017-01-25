@@ -26,6 +26,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |23.1|6h||
 |24.1|8h|codebuild ja graphite/lambda välin tietoturva|
+|25.1|xh|codebuild ja graphite/lambda välin tietoturva|
 
 
 ## Sami
