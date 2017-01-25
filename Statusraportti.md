@@ -12,6 +12,7 @@ Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota.
 
 ## Ongelmia
 - Graphiten tietoturva
+- Viestintä raspilta fronttiin
 
 ## Esteitä
 - Ei ole.
