@@ -34,3 +34,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |23.1|7,5h|AWS IOT thing tutkailua, Codepipeline ihmettelyä|
 |24.1|4,5h|Codepipeline ihmettelyä, tietoturvan kartoitusta, tietokantasuunnittelua|
+|25.1|10h|AWS Cognito tutkailua, Reactin ja Nodejs:n kattelua, Palaveri Digialla|
