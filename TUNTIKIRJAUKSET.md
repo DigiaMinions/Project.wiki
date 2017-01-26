@@ -14,6 +14,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |23.1|7h|Raspberry Pi softa, Codepipeline|
 |24.1|8h|Codepipeline, Reactin hämmennys, Raspberry Pi softa, ajastuksen suunnittelu|
+|25.1|8h|Palaveri Digialla, painoanturin ensikäyttöönotto, Raspberry Pin koodia|
 
 
 ## Aleksi
