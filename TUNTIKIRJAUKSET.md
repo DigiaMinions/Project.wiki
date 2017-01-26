@@ -6,7 +6,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |23.1|7,5h|Koordinointi, build- ja testblockin lisääminen codepipelineen|
 |24.1|8h|Koordinointi, palaveri, codepipelinen säätö|
-
+|25.1|7,5h|React/Babel/ES6/Webpack opiskelu, palaveri|
+|26.1||React/Babel/ES6/Webpack opiskelu|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
