@@ -22,6 +22,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |23.1|12h|AWS IoT Device SDK debuggausta|
 |24.1|7h|Napin painamisella viesti clientiltä -> AWS IoT:ille, kirjautumistiedot IoT:hen JSON filusta, graafin näyttäminen valitulta aikaväliltä|
 |25.1|6,5h|Reactin ja Nodejs:n kattelua, Backend API:n tekoa, Palaveri Digialla|
+|26.1|5h|Backend API:n tekoa, React router, Koodin refaktorointia|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
