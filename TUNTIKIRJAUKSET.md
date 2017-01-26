@@ -26,7 +26,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|23.1|6h||
+|23.1|6h|CodeDeploy ongelmien ratkaisua|
 |24.1|8h|codebuild ja graphite/lambda välin tietoturva|
 |25.1|8h|graphite/lambda välin tietoturva|
 |26.1|6h|Thing luonnin automatisointi Lambdalla|
