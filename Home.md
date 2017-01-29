@@ -1,3 +1,1 @@
-# Projektin sivut
-
-Tervetuloa Feederin github-wikiin!
+# Tervetuloa Feederin github-wikiin!
