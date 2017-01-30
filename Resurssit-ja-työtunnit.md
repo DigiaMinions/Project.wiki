@@ -43,8 +43,12 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |18.1|9,5h|Koordinointi, graphiten ja grafanan asennus/konffaus|
 |19.1|2,5h|Palaveri, grafanan konffaus|
 |20.1|6h|Koordinointi, osien valkkaus, wikin päivitys|
+|23.1|7,5h|Koordinointi, build- ja testblockin lisääminen codepipelineen|
+|24.1|8h|Koordinointi, palaveri, codepipelinen säätö|
+|25.1|9,5h|React/Babel/ES6/Webpack opiskelu, palaveri digialla arkkitehtien kanssa|
+|26.1|6h|React/Babel/ES6/Webpack opiskelu|
 
-Yhteensä 92,5h
+Yhteensä 123,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -67,8 +71,13 @@ Yhteensä 92,5h
 |18.1|11h|Graphite & Grafana asennus ja testaus, AWS Lambda uudelle tietokannalle|
 |19.1|1h|Grafana parametrisoitu embeddaus|
 |20.1|7h|Raspberry Pi softaa, SNS toiminto Codepipelineen, Stackin kartoitus, Vaihtoehtoisten servojen etsintä|
+|23.1|7h|Raspberry Pi softa, Codepipeline|
+|24.1|8h|Codepipeline, Reactin hämmennys, Raspberry Pi softa, ajastuksen suunnittelu|
+|25.1|8h|Palaveri Digialla, painoanturin ensikäyttöönotto, Raspberry Pin koodia|
+|26.1|5h|Raspberry Pin koodia, Painoanturin säätö|
+|27.1|5h|Raspberry Pin päädyn ruokinnan aikataulutuksen teko, painoanturin ongelmanratkonta ja säätö|
 
-Yheensä 89h
+Yheensä 122h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -90,8 +99,12 @@ Yheensä 89h
 |18.1|7h| Reactin opettelua ja frontin työstämistä |
 |19.1|9h| Reactin opettelua ja frontin työstämistä |
 |20.1|5h| Reactin opettelua ja frontin työstämistä, napin painamisella viesti clientiltä -> AWS IoT:ille |
+|23.1|12h|AWS IoT Device SDK debuggausta|
+|24.1|7h|Napin painamisella viesti clientiltä -> AWS IoT:ille, kirjautumistiedot IoT:hen JSON filusta, graafin näyttäminen valitulta aikaväliltä|
+|25.1|6,5h|Reactin ja Nodejs:n kattelua, Backend API:n tekoa, Palaveri Digialla|
+|26.1|5h|Backend API:n tekoa, React router, Koodin refaktorointia|
 
-Yhteensä 84h
+Yhteensä 114,5h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -111,8 +124,12 @@ Yhteensä 84h
 |17.1|7h| git2rasp lambda funktio|
 |18.1|8h| testframework|
 |19.1|4h| testframework|
+|23.1|6h|CodeDeploy ongelmien ratkaisua|
+|24.1|8h|codebuild ja graphite/lambda välin tietoturva|
+|25.1|8h|graphite/lambda välin tietoturva|
+|26.1|6h|Thing luonnin automatisointi Lambdalla|
 
-Yhteensä 75,5h
+Yhteensä 103,5h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -134,4 +151,8 @@ Yhteensä 75,5h
 |17.1|6h|Analytiikka-/visualisointityökalujen kartoitus ja testaus|
 |18.1|9h|Graphicin ja grafanan asennusta ja testausta|
 |19.1|2h|Stackin kartoitusta, Cloudfronttiin tutustumista|
-Yhteensä 67h
+|23.1|7,5h|AWS IOT thing tutkailua, Codepipeline ihmettelyä|
+|24.1|4,5h|Codepipeline ihmettelyä, tietoturvan kartoitusta, tietokantasuunnittelua|
+|25.1|10h|AWS Cognito tutkailua, Reactin ja Nodejs:n kattelua, Palaveri Digialla|
+
+Yhteensä 89h
