@@ -4,11 +4,10 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 #Tiimin yleistilanne
 
-Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota. 
+Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja asennellaan kameraa kokeilua varten. 
 
 ## Edistymisiä tällä viikolla
-- Testausautomaatiokehys pystytetty (github-codebuild-codedeploy)
-- Viestintämock frontilta raspille
+- Ei vielä.
 
 ## Ongelmia
 - Graphiten tietoturva
@@ -18,7 +17,7 @@ Rakennetaan sivustoa käyttäjille ja pystytetään testausautomaatiota.
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Saadaanko graphite kuuntelemaan vain lambdaa?
+- Ei ole.
 
 # Katselmoinnit
 
