@@ -68,3 +68,8 @@
 - Grafanan visualisointi onnistuneesti testi-embedattu
 - Vaihdettu tilattavat servot
 - Lambda muutettu MySQL-muodosta NoSQL-muotoon ja yhdistetty Graphiteen
+
+## Viikko 4
+
+- Testausautomaatiokehys pystytetty (github-codebuild-codedeploy)
+- Viestintämock frontilta raspille
