@@ -13,6 +13,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|30.1|4h|Aikataulun tekoa Reactilla|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
