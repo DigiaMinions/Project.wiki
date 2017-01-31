@@ -19,6 +19,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|30.1|8h|Thing policy automatisointi, CloudFormation|
+|31.1|8h|CloudFormation|
 
 ## Sami
 |Milloin|Paljonko|Mitä|
