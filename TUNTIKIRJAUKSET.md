@@ -9,6 +9,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|30.1|5h|Tutustumista Cloudformationiin|
+|31.1|11,5h|3D-mallinnusta|
 
 
 ## Aleksi
