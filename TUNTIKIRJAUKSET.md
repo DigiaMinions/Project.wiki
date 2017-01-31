@@ -4,6 +4,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|30.1|8h|Loginin tekoa|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
