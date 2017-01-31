@@ -26,3 +26,5 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|30.1|8h|Tutustumista Cloudformationiin|
+|31.1|7h|Cloudformation|
