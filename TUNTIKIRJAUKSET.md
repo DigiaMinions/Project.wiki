@@ -31,3 +31,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |30.1|8h|Tutustumista Cloudformationiin|
 |31.1|7h|Cloudformation|
+|1.2|4h|Cloudformation|
