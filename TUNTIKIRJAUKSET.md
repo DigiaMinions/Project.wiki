@@ -28,6 +28,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |30.1|8h|Thing policy automatisointi, CloudFormation|
 |31.1|8h|CloudFormation EC2, VPC, RSD template|
 |1.2|8h|CloudFormation lambda ja IAM role template|
+|2.2|xh|CloudFormation ApiGateway ja lambda|
 
 ## Sami
 |Milloin|Paljonko|Mitä|
