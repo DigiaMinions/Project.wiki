@@ -13,6 +13,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |30.1|5h|Tutustumista Cloudformationiin|
 |31.1|11,5h|3D-mallinnusta|
+|1.2|8h|3D-mallinnusta ja tulostusta, Cloudformationin ihmettelyä, Raspberry Pin koodia|
 
 
 ## Aleksi
