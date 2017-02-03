@@ -30,6 +30,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |31.1|8h|CloudFormation EC2, VPC, RSD template|
 |1.2|8h|CloudFormation lambda ja IAM role template|
 |2.2|6h|CloudFormation ApiGateway ja lambda|
+|2.3|6h|CloudFormation ApiGateway ja lambda|
 
 ## Sami
 |Milloin|Paljonko|Mitä|
