@@ -6,11 +6,15 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja asennellaan kameraa kokeilua varten. 
 
+## Viikon tavoite
+
+Saada kirjautuminen toimimaan ja eristää frontti kirjautumisen taakse
+
 ## Edistymisiä tällä viikolla
-- Ei vielä.
+- UI ajastukselle
+- EC2 koneet ja rds vpc-verkkoineen saadaan käyntiin cloudformationssa
 
 ## Ongelmia
-- Graphiten tietoturva
 - Viestintä raspilta fronttiin
 
 ## Esteitä
