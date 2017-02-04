@@ -4,9 +4,12 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|30.1|8h|Loginin tekoa|
-|31.1|10h|Loginin tekoa|
+|30.1|8h|Routerin/expressin opiskelua, loginin tekoa|
+|31.1|10h|Routerin/expressin opiskelua, loginin tekoa|
 |1.2|8h|Loginin tekoa|
+|2.2|4h|Loginin tekoa|
+|3.2|5h|Loginin tekoa|
+|4.2||Loginin tekoa|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
