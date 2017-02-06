@@ -17,7 +17,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|6.2|6,5h|Palaveri, Cloud Formation Api Gateway|
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
