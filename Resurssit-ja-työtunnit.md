@@ -47,8 +47,15 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |24.1|8h|Koordinointi, palaveri, codepipelinen säätö|
 |25.1|9,5h|React/Babel/ES6/Webpack opiskelu, palaveri digialla arkkitehtien kanssa|
 |26.1|6h|React/Babel/ES6/Webpack opiskelu|
+|30.1|8h|Routerin/expressin opiskelua, loginin tekoa|
+|31.1|10h|Routerin/expressin opiskelua, loginin tekoa|
+|1.2|8h|Loginin tekoa|
+|2.2|4h|Loginin tekoa|
+|3.2|5h|Loginin tekoa|
+|4.2|8h|Loginin tekoa|
+|5.2|6h|Loginin/logoutin tekoa|
 
-Yhteensä 123,5h
+Yhteensä 172,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -76,8 +83,13 @@ Yhteensä 123,5h
 |25.1|8h|Palaveri Digialla, painoanturin ensikäyttöönotto, Raspberry Pin koodia|
 |26.1|5h|Raspberry Pin koodia, Painoanturin säätö|
 |27.1|5h|Raspberry Pin päädyn ruokinnan aikataulutuksen teko, painoanturin ongelmanratkonta ja säätö|
+|30.1|5h|Tutustumista Cloudformationiin|
+|31.1|11,5h|3D-mallinnusta|
+|1.2|8h|3D-mallinnusta ja tulostusta, Cloudformationin ihmettelyä, Raspberry Pin koodia|
+|2.2|7h|3D-mallinnusta ja tulostusta, osien sovitusta, Raspberry Pin koodia|
+|3.2|5h|3D tulostusta, fyysisten osien yhteensovitus ja testaus, Raspberry Pin koodia|
 
-Yheensä 122h
+Yheensä 158,5h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -103,8 +115,12 @@ Yheensä 122h
 |24.1|7h|Napin painamisella viesti clientiltä -> AWS IoT:ille, kirjautumistiedot IoT:hen JSON filusta, graafin näyttäminen valitulta aikaväliltä|
 |25.1|6,5h|Reactin ja Nodejs:n kattelua, Backend API:n tekoa, Palaveri Digialla|
 |26.1|5h|Backend API:n tekoa, React router, Koodin refaktorointia|
+|30.1|4h|Aikataulun tekoa Reactilla|
+|31.1|7h|Aikataulun tekoa Reactilla|
+|1.2|6,5h|Aikataulun tekoa Reactilla|
+|2.2|4h|Loginin tutkimista|
 
-Yhteensä 114,5h
+Yhteensä 136h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -128,8 +144,13 @@ Yhteensä 114,5h
 |24.1|8h|codebuild ja graphite/lambda välin tietoturva|
 |25.1|8h|graphite/lambda välin tietoturva|
 |26.1|6h|Thing luonnin automatisointi Lambdalla|
+|30.1|8h|Thing policy automatisointi, CloudFormation|
+|31.1|8h|CloudFormation EC2, VPC, RSD template|
+|1.2|8h|CloudFormation lambda ja IAM role template|
+|2.2|6h|CloudFormation ApiGateway ja lambda|
+|2.3|6h|CloudFormation ApiGateway ja lambda|
 
-Yhteensä 103,5h
+Yhteensä 139,5h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -154,5 +175,8 @@ Yhteensä 103,5h
 |23.1|7,5h|AWS IOT thing tutkailua, Codepipeline ihmettelyä|
 |24.1|4,5h|Codepipeline ihmettelyä, tietoturvan kartoitusta, tietokantasuunnittelua|
 |25.1|10h|AWS Cognito tutkailua, Reactin ja Nodejs:n kattelua, Palaveri Digialla|
+|30.1|8h|Tutustumista Cloudformationiin|
+|31.1|7h|Cloudformation|
+|1.2|4h|Cloudformation|
 
-Yhteensä 89h
+Yhteensä 108h
