@@ -4,24 +4,26 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 #Tiimin yleistilanne
 
-Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja asennellaan kameraa kokeilua varten. 
+Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja tunkataan cloudformationia.
 
 ## Viikon tavoite
 
-Saada kirjautuminen toimimaan ja eristää frontti kirjautumisen taakse
+- Eristää frontti kirjautumisen taakse
+- Konffailla cloudformation kuntoon
+- Tehdä basic yksikkötestit codebuildiin
 
 ## Edistymisiä tällä viikolla
-- UI ajastukselle
-- EC2 koneet ja rds vpc-verkkoineen saadaan käyntiin cloudformationssa
+- Ei vielä.
 
 ## Ongelmia
-- Viestintä raspilta fronttiin
+- Raspin aktiivisen aikataulun näyttäminen frontissa
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Ei ole.
+- Käytetäänkö cloudformationissa imageja vai skriptataanko täydelliset pystytykset?
+
 
 # Katselmoinnit
 
