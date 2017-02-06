@@ -73,3 +73,11 @@
 
 - Testausautomaatiokehys pystytetty (github-codebuild-codedeploy)
 - Viestintämock frontilta raspille
+
+## Viikko 5
+
+- UI ajastukselle
+- Login/signin UI ja toiminnallisuus
+- EC2 koneet ja rds vpc-verkkoineen saadaan käyntiin cloudformationssa
+- Fyysinen alusta tulostettu laitteelle
+
