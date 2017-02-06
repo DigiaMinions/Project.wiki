@@ -10,6 +10,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |2.2|4h|Loginin tekoa|
 |3.2|5h|Loginin tekoa|
 |4.2|8h|Loginin tekoa|
+|5.2|6h|Loginin/logoutin tekoa|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
