@@ -27,6 +27,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |30.1|4h|Aikataulun tekoa Reactilla|
 |31.1|7h|Aikataulun tekoa Reactilla|
 |1.2|6,5h|Aikataulun tekoa Reactilla|
+|2.2|4h|Loginin tutkimista|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
