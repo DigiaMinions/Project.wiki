@@ -2,8 +2,8 @@
 
 - Tiimin nimi: Digiaminions
 - Toimeksiantaja: Digia
-- Palkka 50€/h
-- Kolmannen osapuolen palvelut 73€/kk (karkea arvio)
+- Palkka 50€/h (kuvitteellinen, laskentaa varten)
+- Kolmannen osapuolen palvelut 73€/kk (karkea arvio, perustuu oletukseen kaiken pysyvästä käynnissä olosta)
 - Fyysiset osat 90€
 
 ## Pre-sprints
