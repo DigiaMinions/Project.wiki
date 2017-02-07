@@ -10,6 +10,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|9,5h|Palaveri, Reactin opiskelua, testausta|
+|7.2|8h|Testausta, Servojen ensikäyttöönotto, Raspberry Pin ohjelmiston parantelu|
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
