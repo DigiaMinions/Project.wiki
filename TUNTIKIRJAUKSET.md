@@ -13,6 +13,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|6.2|9h|Integrointi, refaktorointi, aikataulun tekoa|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
