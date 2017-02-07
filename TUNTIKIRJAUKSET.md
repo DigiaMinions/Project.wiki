@@ -9,6 +9,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|6.2|9,5h|Palaveri, Reactin opiskelua, testausta|
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
