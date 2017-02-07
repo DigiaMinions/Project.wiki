@@ -13,7 +13,7 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 - Tehdä basic yksikkötestit codebuildiin
 
 ## Edistymisiä tällä viikolla
-- Ei vielä.
+- Autentikointi/autorisointi tehty
 
 ## Ongelmia
 - Raspin aktiivisen aikataulun näyttäminen frontissa
