@@ -20,6 +20,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|6,5h|Palaveri, Cloud Formation Api Gateway|
+|6.2|8h|Certit raspille|
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
