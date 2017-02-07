@@ -16,6 +16,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|9h|Integrointi, refaktorointi, aikataulun tekoa|
+|7.2|6h|Aikataulun tekoa, laitteelta aikataulun haku|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
