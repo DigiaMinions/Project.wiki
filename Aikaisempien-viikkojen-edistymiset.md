@@ -73,6 +73,7 @@
 
 - Testausautomaatiokehys pystytetty (github-codebuild-codedeploy)
 - Viestintämock frontilta raspille
+- Painoanturi laitettu toimintaan
 
 ## Viikko 5
 
@@ -80,4 +81,3 @@
 - Login/signin UI ja toiminnallisuus
 - EC2 koneet ja rds vpc-verkkoineen saadaan käyntiin cloudformationssa
 - Fyysinen alusta tulostettu laitteelle
-
