@@ -19,7 +19,7 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 - Servot laitettu toimintaan
 
 ## Ongelmia
-- Raspin aktiivisen aikataulun näyttäminen frontissa
+- Ei ole.
 
 ## Esteitä
 - Ei ole.
