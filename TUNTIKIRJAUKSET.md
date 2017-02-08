@@ -5,6 +5,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|8,5h|Palaveri, koordinointi, loginin debuggaus|
+|7.2|4,5h|Setrifikaattien automoinnin suunnittelu, koordinointi|
+|8.2|x|Environment variablejen käyttöönotto|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
