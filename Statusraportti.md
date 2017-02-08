@@ -11,9 +11,12 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 - Eristää frontti kirjautumisen taakse
 - Konffailla cloudformation kuntoon
 - Tehdä basic yksikkötestit codebuildiin
+- Saada frontti kommunikoimaan yksilöidyn raspin kanssa
 
 ## Edistymisiä tällä viikolla
 - Autentikointi/autorisointi tehty
+- Järjestelmään otettu käyttöön environment file
+- Servot laitettu toimintaan
 
 ## Ongelmia
 - Raspin aktiivisen aikataulun näyttäminen frontissa
