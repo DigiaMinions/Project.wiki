@@ -26,3 +26,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|6.2|7h|Palaveri, Cloud Formation, Cloud initin tutkiskelua|
