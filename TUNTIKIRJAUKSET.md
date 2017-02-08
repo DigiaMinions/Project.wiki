@@ -24,8 +24,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|6,5h|Palaveri, Cloud Formation Api Gateway|
-|6.2|8h|Certit raspille lambda|
-|6.2|7h|Certit raspille lambda & policy documentin oikeudet lambda|
+|7.2|8h|Certit raspille lambda|
+|8.2|7h|Certit raspille lambda & policy documentin oikeudet lambda|
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
