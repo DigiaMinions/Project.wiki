@@ -30,3 +30,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |6.2|7h|Palaveri, Cloud Formation, Cloud initin tutkiskelua|
+|8.2|9h|Cloud Formation päivittely, kirjautumisen kovennusta, env variable juttuja, Reactin tutkiskelua|
