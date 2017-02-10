@@ -8,7 +8,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |7.2|4,5h|Setrifikaattien automoinnin suunnittelu, koordinointi|
 |8.2|7h|Palaveri, environment variablejen käyttöönotto|
 |9.2|6h|Laitteiden datan visualisointi frontissa|
-
+|10.2|6h|Fetchin debuggaus, laitteiden lisäys järjestelmään frontista|
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
