@@ -23,6 +23,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |6.2|9h|Integrointi, refaktorointi, aikataulun tekoa|
 |7.2|6h|Aikataulun tekoa, laitteelta aikataulun haku|
 |8.2|7,5h|Laitteelta aikataulun haku|
+|9.2|4h|Kertaluontoisen ruokinnan aikataulu|
+|10.2|6h|Laitteelta aikataulun haku, laitteen + frontin integrointi|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
