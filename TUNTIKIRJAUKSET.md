@@ -9,6 +9,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |8.2|7h|Palaveri, environment variablejen käyttöönotto|
 |9.2|6h|Laitteiden datan visualisointi frontissa|
 |10.2|10h|Fetchin debuggaus, laitteiden lisäys järjestelmään frontista|
+|11.2|6h|Fetchin debuggaus, sessionin optimointi|
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
