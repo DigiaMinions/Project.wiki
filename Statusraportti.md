@@ -21,7 +21,7 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Ei ole.
+- Mikä on vaihtoehtoinen lähestymistapa this.bindille reactissa
 
 # Katselmoinnit
 
