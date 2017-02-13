@@ -8,25 +8,20 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 
 ## Viikon tavoite
 
-- Eristää frontti kirjautumisen taakse
-- Konffailla cloudformation kuntoon
-- Tehdä basic yksikkötestit codebuildiin
-- Saada frontti kommunikoimaan yksilöidyn raspin kanssa
+- Saada uuden laitteen automatisoitu sertifiointi kuntoon
+- Tuottaa osa loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
 
 ## Edistymisiä tällä viikolla
-- Autentikointi/autorisointi tehty
-- Järjestelmään otettu käyttöön environment file
-- Servot laitettu toimintaan
+- Ei vielä.
 
 ## Ongelmia
-- Ei ole.
+- Yksikkötestit eivät toimi. Reactin bindaus ongelmana.
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Käytetäänkö cloudformationissa imageja vai skriptataanko täydelliset pystytykset?
-
+- Ei ole.
 
 # Katselmoinnit
 
