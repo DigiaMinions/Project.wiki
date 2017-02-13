@@ -80,4 +80,13 @@
 - UI ajastukselle
 - Login/signin UI ja toiminnallisuus
 - EC2 koneet ja rds vpc-verkkoineen saadaan käyntiin cloudformationssa
-- Fyysinen alusta tulostettu laitteelle
+- Fyysinen alusta tulostettu laitteelle (säiliö puuttuu)
+
+## Viikko 6
+
+- Autentikointi/autorisointi tehty
+- Järjestelmään otettu käyttöön environment file
+- Servot laitettu toimintaan
+- Tehty sivu jolla voidaan lisätä laitteita käyttäjälle
+- Ruoan syöttö websivun pötyä pöytään -nappia painamalla
+- Raspin sisäinen aikataulu näytetään frontissa
