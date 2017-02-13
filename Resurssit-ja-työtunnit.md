@@ -54,8 +54,14 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |3.2|5h|Loginin tekoa|
 |4.2|8h|Loginin tekoa|
 |5.2|6h|Loginin/logoutin tekoa|
+|6.2|8,5h|Palaveri, koordinointi, loginin debuggaus|
+|7.2|4,5h|Setrifikaattien automoinnin suunnittelu, koordinointi|
+|8.2|7h|Palaveri, environment variablejen käyttöönotto|
+|9.2|6h|Laitteiden datan visualisointi frontissa|
+|10.2|10h|Fetchin debuggaus, laitteiden lisäys järjestelmään frontista|
+|11.2|6h|Fetchin debuggaus, sessionin optimointi|
 
-Yhteensä 172,5h
+Yhteensä 214,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -88,8 +94,13 @@ Yhteensä 172,5h
 |1.2|8h|3D-mallinnusta ja tulostusta, Cloudformationin ihmettelyä, Raspberry Pin koodia|
 |2.2|7h|3D-mallinnusta ja tulostusta, osien sovitusta, Raspberry Pin koodia|
 |3.2|5h|3D tulostusta, fyysisten osien yhteensovitus ja testaus, Raspberry Pin koodia|
+|6.2|9,5h|Palaveri, Reactin opiskelua, testausta|
+|7.2|8h|Testausta, Servojen ensikäyttöönotto, Raspberry Pin ohjelmiston parantelu|
+|8.2|8h|Testausta, servojen toiminnot, telineiden mallinnus ja tulostus servoille|
+|9.2|3,5h|Laitteen aikataulutuksen uusiminen|
+|10.2|8h|Laitteen aikataulutuksen uusiminen, laitteen + frontin integrointi|
 
-Yheensä 158,5h
+Yheensä 195,5h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -119,8 +130,13 @@ Yheensä 158,5h
 |31.1|7h|Aikataulun tekoa Reactilla|
 |1.2|6,5h|Aikataulun tekoa Reactilla|
 |2.2|4h|Loginin tutkimista|
+|6.2|9h|Integrointi, refaktorointi, aikataulun tekoa|
+|7.2|6h|Aikataulun tekoa, laitteelta aikataulun haku|
+|8.2|7,5h|Laitteelta aikataulun haku|
+|9.2|4h|Kertaluontoisen ruokinnan aikataulu|
+|10.2|6h|Laitteelta aikataulun haku, laitteen + frontin integrointi|
 
-Yhteensä 136h
+Yhteensä 168,5h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -149,8 +165,13 @@ Yhteensä 136h
 |1.2|8h|CloudFormation lambda ja IAM role template|
 |2.2|6h|CloudFormation ApiGateway ja lambda|
 |2.3|6h|CloudFormation ApiGateway ja lambda|
+|6.2|6,5h|Palaveri, Cloud Formation Api Gateway|
+|7.2|8h|Certit raspille lambda|
+|8.2|7h|Certit raspille lambda & policy documentin oikeudet lambda|
+|9.2|10h|Raspi hakee uudet certit, poistaa väliaikaiset ja lisää itselleen Id:n|
+|10.2|10h|eilisen korjausta + policyn muoto oikeaksi lambdalta|
 
-Yhteensä 139,5h
+Yhteensä 181h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -178,5 +199,7 @@ Yhteensä 139,5h
 |30.1|8h|Tutustumista Cloudformationiin|
 |31.1|7h|Cloudformation|
 |1.2|4h|Cloudformation|
+|6.2|7h|Palaveri, Cloud Formation, Cloud initin tutkiskelua|
+|8.2|9h|Cloud Formation päivittely, kirjautumisen kovennusta, env variable juttuja, Reactin tutkiskelua|
 
-Yhteensä 108h
+Yhteensä 124h
