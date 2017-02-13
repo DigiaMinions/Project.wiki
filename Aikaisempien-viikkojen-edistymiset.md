@@ -90,3 +90,4 @@
 - Tehty sivu jolla voidaan lisätä laitteita käyttäjälle
 - Ruoan syöttö websivun pötyä pöytään -nappia painamalla
 - Raspin sisäinen aikataulu näytetään frontissa
+- Raspille voidaan asettaa uusi aikataulu frontista
