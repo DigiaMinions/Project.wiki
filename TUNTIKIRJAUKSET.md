@@ -26,3 +26,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|13.2|7h|Versionhallinnan fiksailua, cloudformationin päivittelyä|
