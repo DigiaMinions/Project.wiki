@@ -4,7 +4,7 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 #Tiimin yleistilanne
 
-Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja tunkataan cloudformationia.
+Viimeistellään versiota 1.0
 
 ## Viikon tavoite
 
@@ -12,7 +12,7 @@ Rakennetaan sivustoa käyttäjille, paikkaillaan pahimpia tietoturvareikiä ja t
 - Tuottaa osa loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
 
 ## Edistymisiä tällä viikolla
-- Ei vielä.
+- Ei ole.
 
 ## Ongelmia
 - Yksikkötestit eivät toimi. Reactin bindaus ongelmana.
