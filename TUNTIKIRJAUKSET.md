@@ -4,6 +4,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|13.2|6h|Versionhallintakorjailua|
+|14.2|11-x|Automatisoitu certien haku|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
