@@ -51,9 +51,13 @@ Backend of the application which communicates with database is coded with php. A
 
 ### 3.2	Tietokanta-arkkitehtuuri
 
+Järjestelmässä on kaksi tietokantaa. MySQL joka on tarkoitettu käyttäjien hallintaan sekä Graphite, johon laitteiden tuottama mittausdata tallennetaan.
+
 ### 3.3	Virheidenkäsittely
 
 ## 4. Hylätyt ratkaisut
+
+Alkuperäisessä suunnitelmassa stackin visualisointityökaluna oli ajatuksena käyttää Microsoftin Power Bi:tä, mutta se osottautui kelpaamattomaksi käyttötarkoituksiimme. 
 
 ## 5. Jatkokehitysideat
 
