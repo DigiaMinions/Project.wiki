@@ -1,19 +1,23 @@
 # 1.	JOHDANTO	
 Tässä projektissa oli päämääränä tuottaa vaihtoehtoinen stack-rakenne toimeksiantajalle IoT-ympäristöön. Toimeksiantajana toimi Digia Finland Oy, toimeksiannon vastaanottajana toimi Jyväskylän Ammattikorkeakoulun IT-instituutti ja projektin tekijöinä toimivat Jyväskylän Ammattikorkeakoulun ohjelmistotekniikan oppilaat ryhmänimellä DigiaMinions.
 
-Tämä dokumentti käsittelee projektin retrospektiiviä, sisältäen onnistumiset, kipukohdat ja ongelmatilanteet.
+Tämä dokumentti käsittelee projektin retrospektiiviä, sisältäen onnistumiset ja ongelmat.
 
 # 2.	TEHTÄVÄ, TAVOITE, TULOKSET
 
-Toimeksiantona oli rakentaa pilvipalveluita hyödyntävä, mahdollisimman hyvin skaalautuva stack IoT-ympäristöön, jossa ei saanut käyttää tietyn toimeksiantajan jo käyttämän stackin teknologioita. Rakenteessa piti olla mahdollisuus kaksisuuntaiseen kommunikaatioon pilvipalvelun ja IoT-laitteiden välillä. Lisätoiveena esitettiin että stackissa minimoitaisiin palvelinten käyttö, stackin saisi pystyyn automoidusti ja että projektissa käytettäisiin jatkuvaa integraatiota, testausta ja julkaisua. Näissä puitteissa projektiryhmä sai itse valita mitä tehtäisiin.
+Toimeksiantona oli rakentaa pilvipalveluita hyödyntävä stack IoT-ympäristöön, jossa ei saanut käyttää tietyn toimeksiantajan jo käyttämän stackin teknologioita. Rakenteessa piti olla mahdollisuus kaksisuuntaiseen kommunikaatioon pilvipalvelun ja IoT-laitteiden välillä. Näissä puitteissa projektiryhmä sai itse valita mitä tehtäisiin. Lisätoiveena esitettiin että stackissa minimoitaisiin palvelinten käyttö, se olisi skaalautuva, sen saisi pystytettyä automoidusti ja että projektissa käytettäisiin jatkuvaa integraatiota, testausta ja julkaisua. 
+
+Aiheeksi valikoitui lopulta pilvestä käsin käytettävä lemmikin ruokkimislaite, jolla voitaisiin websivulla nappia painamalla antaa annos ruokaa välittömästi, tai vaihtoehtoisesti annostelua voitaisiin ajastaa. Ruoan määrää oli tarkoitus tarkkailla painoanturilla ja kameralla, joiden syötteet näkyisivät verkkosivulla.
 
 ## 2.1.	Yhteenveto projektin toteumasta
 
-
-Projektissa onnistuttiin monessa asiassa, mutta osa toiveista jouduttiin valitettavasti
-* Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
+Projektissa onnistuttiin vaatimuksien puitteissa, mutta osa toiveista ja kaavailluista toiminnallisuuksista jouduttiin valitettavasti jättämään toteuttamatta. Projektiryhmä tuotti rakennelman, joka syöttää ruokaa käyttöliittymästä valittuina ajankohtina ja näyttää painoanturin datan käyttäjä- ja laitekohtaisesti käyttöliittymässä.
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
+
+Projekti tehtiin scrumilla. Ryhmä kokoontui tekemään projektia tarkoitusta varten annettuun projektitilaan arkipäivisin.
+Projektia varten tehtiin aikataulu sprintillä 0, mutta stackrakenteessa ilmenneiden ongelmien vuoksi siitä jouduttiin joustamaan voimakkaasti. Projektin suuntaa määriteltiin uudelleen sitä mukaa kun ongelmia tuli ja niitä saatiin ratkottua.
+
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 •	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 •	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
