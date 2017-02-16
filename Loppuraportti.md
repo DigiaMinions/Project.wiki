@@ -20,9 +20,9 @@ Projekti tehtiin scrumilla sprinteissä ja ryhmä kokoontui tekemään projektia
 Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei onnistuttu sillä osa käytetyistä teknologioista vaati palvelimen toimiakseen (Grafana, Graphite, verkkosivu). 
 
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
-•	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
-•	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
-•	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
+*	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
+*	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
+*	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 
@@ -48,32 +48,35 @@ Koulun verkossa tapahtui jokin virhe projektin aikana, jonka tuloksena usean kon
 ### Valittu stackin osa ei toteuta haluttua toiminnallisuutta (RIS12)
 Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat, mutta riski ehti toteutua monta kertaa. Lähestymistapa näkyi aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
 
-
 # 4.	YHTEENVETO
 Ryhmä näki projektin onnistuneena vaikeuksista huolimatta. Lopullinen tuotos tekee sen mitä luvattiin ja sen toteutuksessa on käytetty uudempia teknologioita.
 ## 4.1.	Keskeiset opit
-* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
-* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 Jokainen ryhmässä oppi uusia asioita projektin aikana ja kehittyi ammatillisessa osaamisessaan.
+
 ### Ryhmän jäsenten omia ajatuksia projektista ja kokemuksista
 
 #### Janne Möttölä
-Ketterä kehitysmalli sopii erinomaisesti 
-Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, jossa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
+Scrum oli hyvä toimintamalli projektille, sillä tarve ketterälle kehitykselle ilmeni melko nopeasti. 
+Käytetyistä työkaluista trello jäi melko pienelle huomiolle tiimin muiden jäsenten keskuudessa, sillä tehtävänjakoa suoritettiin suullisesti. Projektin vetäjänä olisi pitänyt hyödyntää trello paremmin ja ohjata tiimin jäsenet sinne katsomaan omat tehtävänsä, jolloin tehtävänantojen hallinnointi olisi keskitetty sinne, eikä olisi tarvinnut erikseen suullisesti ohjeistaa tiimin jäseniä trellon hallinnoinnin lisäksi.
+
+Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
 #### Miika Avela
-asd
+* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
+* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 #### Aleksi Vuorela
-asd
+* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
+* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 #### Marko Leppälahti
-asd
+* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
+* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 #### Sami Autio
-asd
+* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
+* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 
 ## 4.2.	Itsearviointi
 Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
-* Arvioikaa seuraavia:
 
 ### 4.2.1.	Ryhmätyö
 •	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
