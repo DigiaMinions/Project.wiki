@@ -10,6 +10,9 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|13.2|6h|Versionhallintakorjailua|
+|14.2|6h|Certifikaatien automointi Raspberryn päähän|
+|15.2|6h|Certifikaatien automointi Raspberryn päähän, testaus, projektin demoaminen|
 
 
 ## Aleksi
