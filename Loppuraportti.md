@@ -26,19 +26,26 @@ Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei 
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 
-### Suunnittelu
-Suunnitteluvaiheessa oli vaikea aikatauluttaa projektin vaiheet tarkasti, sillä kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei ollut muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
-
-### Käytettävien teknologioiden arkkitehtuuri
-Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat. Lähestymistapa näkyi kuitenkin aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
-
-
-### asd
-* ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
+Projekti ei valmistunut ongelmitta. Tässä luvussa käsitellään ongelmia ja niiden ratkaisuja projektin aikana.
 
 ##3.1.	Ongelmat suunnittelussa
+Suunnitteluvaiheessa oli vaikea aikatauluttaa projektin vaiheet tarkasti, sillä kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei nähty muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
+
 ##3.2.	Ongelmat toteutuksessa
+
+### Teknologiat ja arkkitehtuuri
+Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat. Lähestymistapa näkyi kuitenkin aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
+
+### Tilaukset
+Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käytettäväksi. Servojen tilaus jouduttiin tekemään uudelleen toiselta toimittajalta, sillä haluttuja servoja ei voitu toimittaa robomaasta.
+
+### Kamera
+
+Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle.
+
 ##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+
+???
 
 # 4.	YHTEENVETO
 Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
