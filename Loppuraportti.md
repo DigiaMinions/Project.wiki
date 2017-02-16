@@ -15,8 +15,15 @@ Projektissa onnistuttiin vaatimuksien puitteissa, mutta osa toiveista ja kaavail
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
 
-Projekti tehtiin scrumilla. Ryhmä kokoontui tekemään projektia tarkoitusta varten annettuun projektitilaan arkipäivisin.
-Projektia varten tehtiin aikataulu sprintillä 0, mutta stackrakenteessa ilmenneiden ongelmien vuoksi siitä jouduttiin joustamaan voimakkaasti. Projektin suuntaa määriteltiin uudelleen sitä mukaa kun ongelmia tuli ja niitä saatiin ratkottua.
+Projekti tehtiin scrumilla sprinteissä ja ryhmä kokoontui tekemään projektia tarkoitusta varten annettuun projektitilaan arkipäivisin. Projektia varten tehtiin aikataulu sprintillä 0, mutta stackrakenteessa ilmenneiden ongelmien vuoksi siitä jouduttiin joustamaan voimakkaasti. Siitä eteenpäin projektissa edettiin ketterästi ja sprinttien tavoitteita ja aikataulua määriteltiin uudelleen sitä mukaa kun ongelmia tuli ja niitä saatiin ratkottua.
+
+Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei onnistuttu sillä osa käytetyistä teknologioista vaati palvelimen toimiakseen (Grafana, Graphite, verkkosivu). 
+
+## 2.3. 
+
+
+
+
 
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 •	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
@@ -31,6 +38,7 @@ Projektia varten tehtiin aikataulu sprintillä 0, mutta stackrakenteessa ilmenne
 ##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 
 # 4.	YHTEENVETO
+Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
 ## 4.1.	Keskeiset opit
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
