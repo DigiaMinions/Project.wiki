@@ -33,9 +33,6 @@ Suunnitteluvaiheessa oli vaikea aikatauluttaa projektin vaiheet tarkasti, sillä
 
 ##3.2.	Ongelmat toteutuksessa
 
-### Teknologiat ja arkkitehtuuri
-Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat. Lähestymistapa näkyi kuitenkin aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
-
 ### Tilaukset
 Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käytettäväksi. Servojen tilaus jouduttiin tekemään uudelleen toiselta toimittajalta, sillä haluttuja servoja ei voitu toimittaa robomaasta.
 
@@ -43,9 +40,14 @@ Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käyt
 
 Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle.
 
-##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+##3.3.	Toteutuneet riskit ja niiden käsittely
 
-???
+### Projektitilan koneissa ongelmia (RIS10)
+Koulun verkossa tapahtui jokin virhe projektin aikana, jonka tuloksena usean koneen käyttöjärjestelmät asennettiin uudelleen ja levykkeet formatoitiin. Tietoa projektista ei onneksi kadonnut juurikaan, sillä tuotokset olivat versionhallinnassa. Ainoa kadonnut asia oli yhden virtuaalikoneen avain, josta ei koitunut ongelmia.
+
+### Valittu stackin osa ei toteuta haluttua toiminnallisuutta (RIS12)
+Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat, mutta riski ehti toteutua monta kertaa. Lähestymistapa näkyi aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
+
 
 # 4.	YHTEENVETO
 Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
