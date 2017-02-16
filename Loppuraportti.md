@@ -19,18 +19,21 @@ Projekti tehtiin scrumilla sprinteissä ja ryhmä kokoontui tekemään projektia
 
 Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei onnistuttu sillä osa käytetyistä teknologioista vaati palvelimen toimiakseen (Grafana, Graphite, verkkosivu). 
 
-## 2.3. 
-
-
-
-
-
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 •	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 •	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
 •	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
+
+### Suunnittelu
+Suunnitteluvaiheessa oli vaikea aikatauluttaa projektin vaiheet tarkasti, sillä kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei ollut muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
+
+### Käytettävien teknologioiden arkkitehtuuri
+Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat. Lähestymistapa näkyi kuitenkin aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
+
+
+### asd
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
 ##3.1.	Ongelmat suunnittelussa
