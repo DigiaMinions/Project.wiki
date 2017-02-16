@@ -50,12 +50,29 @@ Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvi
 
 
 # 4.	YHTEENVETO
-Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
+Ryhmä näki projektin onnistuneena vaikeuksista huolimatta. Lopullinen tuotos tekee sen mitä luvattiin ja sen toteutuksessa on käytetty uudempia teknologioita.
 ## 4.1.	Keskeiset opit
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
+Jokainen ryhmässä oppi uusia asioita projektin aikana ja kehittyi ammatillisessa osaamisessaan.
+### Ryhmän jäsenten omia ajatuksia projektista ja kokemuksista
+
+#### Janne Möttölä
+Ketterä kehitysmalli sopii erinomaisesti 
+Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, jossa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
+#### Miika Avela
+asd
+#### Aleksi Vuorela
+asd
+#### Marko Leppälahti
+asd
+#### Sami Autio
+asd
+
+
 ## 4.2.	Itsearviointi
+Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
 * Arvioikaa seuraavia:
 
 ### 4.2.1.	Ryhmätyö
