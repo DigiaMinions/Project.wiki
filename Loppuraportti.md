@@ -29,7 +29,9 @@ Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei 
 Projekti ei valmistunut ongelmitta. Tässä luvussa käsitellään ongelmia ja niiden ratkaisuja projektin aikana.
 
 ##3.1.	Ongelmat suunnittelussa
-Suunnitteluvaiheessa oli vaikea aikatauluttaa projektin vaiheet tarkasti, sillä kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei nähty muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
+Suunnitteluvaiheessa oli vapaat kädet maailmassa missä oli paljon tuntemattomia tekijöitä, kuten amazon palvelut ja muut teknologiat, joten oli vaikea hahmottaa mitä sitä haluttaisiin ylipäänsä tehdä. Projektin aiheen valinta vei oman aikanasa alussa.
+
+Myöhemmin, kun projektin aihe oli saanut tarkemman määrittelyn, oli vaikea aikatauluttaa projektin vaiheet tarkasti. Kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei nähty muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
 
 ##3.2.	Ongelmat toteutuksessa
 
@@ -54,7 +56,7 @@ Ryhmä näki projektin onnistuneena vaikeuksista huolimatta. Lopullinen tuotos t
 
 Jokainen ryhmässä oppi uusia asioita projektin aikana ja kehittyi ammatillisessa osaamisessaan.
 
-### Ryhmän jäsenten omia ajatuksia projektista ja kokemuksista
+### Ryhmän jäsenten ajatuksia projektista ja opituista asioista
 
 #### Janne Möttölä
 Scrum oli hyvä toimintamalli projektille, sillä tarve ketterälle kehitykselle ilmeni melko nopeasti. 
@@ -64,12 +66,15 @@ Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli 
 #### Miika Avela
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
+
 #### Aleksi Vuorela
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
+
 #### Marko Leppälahti
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
+
 #### Sami Autio
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
@@ -79,6 +84,11 @@ Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli 
 Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hyppäisi mihinkäkin rooliin. Jokainen löysi itselleen mieluista tekemistä projektista ja kaikkien panos näkyy lopputuloksessa.
 
 ### 4.2.1.	Ryhmätyö
+
+Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta.
+
+
+
 •	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
 •	erilaisuuden hyödyntäminen
 •	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
