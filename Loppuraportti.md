@@ -35,6 +35,9 @@ Myöhemmin, kun projektin aihe oli saanut tarkemman määrittelyn, oli vaikea ai
 
 ##3.2.	Ongelmat toteutuksessa
 
+### Testit
+Jatkuvan julkaisun ketju saatiin pystytettyä ja koodi buildattiin ennen julkaisua, mutta reactin yksikkötestien tekemisessä ilmeni ongelmia, joka olisi vaatinut suuria muutoksia reactin koodiin. Testien tekeminen meni jäihin hetkeksi aikaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!
+
 ### Tilaukset
 Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käytettäväksi. Servojen tilaus jouduttiin tekemään uudelleen toiselta toimittajalta, sillä haluttuja servoja ei voitu toimittaa robomaasta.
 
@@ -85,7 +88,9 @@ Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hypp
 
 ### 4.2.1.	Ryhmätyö
 
-Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta.
+Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta. 
+
+Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
 
 
 
