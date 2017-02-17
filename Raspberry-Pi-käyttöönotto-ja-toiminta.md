@@ -1,7 +1,7 @@
 # Asennus ja käyttöönotto
 ## Esivaatimukset
 ### Kytkennät
-Ennen laitteen käynnistämistä tulisi antureiden ja servojen liitosten Raspberry Pin kanssa olla kytkettynä. Alla kuva Raspberry Pin GPIO-pinneistä.
+Ennen laitteen käynnistämistä tulisi antureiden ja servojen liitosten Raspberry Pin kanssa olla kytkettynä. Alla kuva Raspberry Pin GPIO-pinneistä ja ohjeet liitäntöjen kytkemiseen.
 ![Raspberry Pi 3 GPIO pins](https://raw.githubusercontent.com/DigiaMinions/Project/dev/images/raspberrygpiopins.png)
 #### Load Cell & HX711 -AD-muunnin
 #### Ylempi servo - Power HD HD9001MG
