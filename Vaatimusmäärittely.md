@@ -121,7 +121,7 @@ Codepipelinen integrointi jatkuvaan julkaisuun ja scriptattu ympäristön pystyt
 Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
 Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
-#### Fyysinen prototyyppi
+##### Fyysinen prototyyppi
 Fyysisen tuotteen 3D-mallinnus ja toteutus
 
 
