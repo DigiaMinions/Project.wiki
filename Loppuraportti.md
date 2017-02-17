@@ -67,6 +67,9 @@ Käytetyistä työkaluista trello jäi melko pienelle huomiolle tiimin muiden j�
 
 Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
 #### Miika Avela
+Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suurimpana positiivisena yllätyksenä tuli vastaan AWS IoTin ja Lambdan helppokäyttöys sekä edullisuus mietittäessä omia tulevaisuuden projekteja. Myös AWSn palveluiden tietoturva kävi tutuksi, mitä haluaisin silti jatkossa opiskella enemmän ymmärtääkseni rooleista ja policyista paremmin.
+...
+
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
