@@ -82,6 +82,6 @@ Kun ohjelmisto on ajettu ensimmäisen kerran ja kaikki tarvittava on noudettu ja
 		`-- PIGPIO
 			|-- ...
 
-## Ohjelmiston toiminta
-### createcert.py
-### FeederProgram.py
+# Ohjelmiston toiminta
+## createcert.py
+## FeederProgram.py
