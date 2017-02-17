@@ -66,22 +66,22 @@ Fyysisen tuotteen osa-alueita
   * Ruoan määrän tunnistus - 1KG Scale Load Cell Weight Weighing Sensor + HX711 AD Module
 [Ebay link](http://www.ebay.com/itm/1KG-Scale-Load-Cell-Weight-Weighing-Sensor-HX711-Weighing-Sensor-24bit-AD-Module-/282067197427?hash=item41ac83ddf3:g:IHgAAOSwmfhX5f1g)
 
-  * Ruoan lisäys ruokakulhoon - SM-S4315M Servo
+  * Ruoan lisäys ruokakulhoon - Power HD HD-6001MG & HD-9001MG Analog servot
   * Videokuva (Optionaalinen) - Raspin oma kamera
 
 Tuotteen ohjelmiston osa-alueita
 
-  * Datan keräys ja lähetys verkkoon, laitteen hallinnointi, ruoan lisäys - AWS IoT
+  * Datan keräys ja lähetys verkkoon, laitteen hallinnointi ja laitteiden sekä käyttäjien välinen kommunikaatio - AWS IoT & Lambda
   * Kerätyn mittausdatan säilytys ja hallinnointi tietokannassa - Graphite (Amazon EC2)
   * Asiakastietojen säilytys ja hallinnointi tietokannassa - MySql (Amazon RDS)
   * Kerätyn datan visualisointi - Grafana (Amazon EC2)
-  * Loppukäyttäjän käyttöliittymä - Verkkosivu (Amazon EC2)
+  * Loppukäyttäjän käyttöliittymä laitteelle ja mittausdatalle - Verkkosivu (Amazon EC2)
 
 
 ## Tärkeimmät piirteet/ominaisuudet
 
 * Ruoan määrän seuranta
-* Ruoan lisääminen ruokakulhoon
+* Ruoan lisääminen ruokakulhoon ajastetusti sekä välittömästi
 * Lemmikkieläimen läsnäolon havainnointi(?)
 * Videokuva ruokakulholta(?)
 * Ruoankulutuksen tilastointi ja seuranta
@@ -121,6 +121,8 @@ Codepipelinen integrointi jatkuvaan julkaisuun ja scriptattu ympäristön pystyt
 Antureiden liittäminen päätelaitteeseen
 ##### Vaadittavien ohjelmien asennus
 Päätelaitteen käyttöjärjestelmän asennus (Raspbian Jessie lite), Antureiden toiminnan testaus, Yhteyden määritys AWS IoT-tiliin
+#### Fyysinen prototyyppi
+Fyysisen tuotteen 3D-mallinnus ja toteutus
 
 
 
