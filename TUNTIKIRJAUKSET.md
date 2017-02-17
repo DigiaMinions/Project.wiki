@@ -13,6 +13,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |13.2|6h|Versionhallintakorjailua|
 |14.2|6h|Certifikaatien automointi Raspberryn päähän|
 |15.2|6h|Certifikaatien automointi Raspberryn päähän, testaus, projektin demoaminen|
+|16.2|5h|Raspberryn käynnistysautomatisaatio ja koodaus|
+|17.2|xh|Virhesietoisuuden parantelua, vastaukset käskyistä takaisin käyttäjälle, dokumentointi|
 
 
 ## Aleksi
