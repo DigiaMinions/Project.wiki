@@ -1,8 +1,11 @@
 # Asennus ja käyttöönotto
 ## Esivaatimukset
 ### Kytkennät
-#### Load Cell & HX711 -AD-muunnin 
-#### Power HD HD6001MG & HD9001MG servot
+Ennen laitteen käynnistämistä tulisi antureiden ja servojen liitosten Raspberry Pin kanssa olla kytkettynä. Alla kuva Raspberry Pin GPIO-pinneistä.
+![Raspberry Pi 3 GPIO pins](https://raw.githubusercontent.com/DigiaMinions/Project/dev/images/raspberrygpiopins.png)
+#### Load Cell & HX711 -AD-muunnin
+#### Ylempi servo - Power HD HD9001MG
+#### Alempi servo - Power HD HD6001MG
 
 ### Tiedostot
 Ohjelmiston automaattisen käynnistyksen vuoksi laitteessa tulee käyttää absoluuttisia polkuja ja siten ohjelmisto tulee asentaa laitteen juureen kansioon "feeder". Kansioon sijoitettavat pakolliset tiedostot ovat:
