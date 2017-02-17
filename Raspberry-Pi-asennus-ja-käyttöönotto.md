@@ -1,0 +1,53 @@
+# Ohjelmiston käyttöönotto
+# Esivaatimukset
+## Tiedostot
+Ohjelmiston automaattisen käynnistyksen vuoksi laitteessa tulee käyttää absoluuttisia polkuja ja siten ohjelmisto tulee asentaa laitteen juureen kansioon "feeder". Kansioon sijoitettavat pakolliset tiedostot ovat:
+- createcert.py
+- FeederProgram.py
+- JSONMaker.py
+- start.sh
+- init.sh
+
+## Sertifikaatit
+"feeder"-kansion sisällä tulee olla "cert"-kansio ja tämän sisällä "default". "default"-kansioon kuuluvat käyttöönoton yhteydessä AWS:n sertifikaatit nimiltään:
+- 4847123d22-certificate.pem.crt
+- 4847123d22-private.pem.key
+- 4847123d22-public.pem.key
+
+Sertifikaateja ei ole tallennettu GitHubiin vaan ovat noudettavissa AWS IoT:sta, Security/Certificates-välilehdestä nimellä `4847123d22`
+
+## Rakenne
+Laitteen tiedostorakenne ensikäyttöönotossa tulisi näyttää seuraavanlaiselta
+
+	/
+	`-- feeder
+		| -- createcert.py
+		| -- FeederProgram.py
+		| -- idconf.py
+		| -- JSONMaker.py
+		| -- start.sh
+		| -- init.sh
+		`-- cert
+			`-- default
+				| -- 4847123d22-certificate.pem.crt
+				| -- 4847123d22-private.pem.key
+				| -- 4847123d22-public.pem.key
+
+## Ohjelmiston automaattinen suorittaminen käynnistyksen yhteydessä
+Tarvittavien tiedostojen siirtämisen jälkeen tulee ajaa init.sh pääkäyttäjän oikeuksin komennolla
+		bash /feeder/init.sh
+Skripti merkitsee start.sh:n käynnistymään automaattisesti jokaisen laitteen käynnistyksen yhteydessä. `init.sh`:n ajon jälkeen laite on käyttövalmis.
+
+## start.sh -käynnistysskripti
+Jokaisen käynnistyksen yhteydessä `start.sh` huolehtii seuraavista toiminnoista:
+- Varmistaa että internet-yhteys on käytettävissä, jää odottamaan mikäli yhteys ei ole saatavilla
+- Tarkistaa onko laitepäivityksiä saatavilla laitteen muistissa ja asentaa tarvittaessa
+- Tarkistaa löytyykö laitteesta seuraavat asiat sekä noutaa ja asentaa tarvittaessa:
+    - AWS IoT Root CA -sertifikaatti
+    - AWS IoT SDK
+    - abyz.co.uk:n PiGPIO -kirjasto
+    - abyz.co.uk:n HX711 -AD kirjasto
+    - Apache Subversion
+- Tarkistaa, onko PiGPIO -daemon päällä, käynnistää tarvittaessa
+- Tarkistaa, puuttuvatko laitekohtaiset sertifikaatit ja ovatko oletussertifikaatit tallella. Mikäli uusia sertifikaateja ei ole vielä luotu, ajaa ohjelman `createcert.py`
+- Kun tarvittavat ohjelmat on asennettu, uudet sertifikaatit luotu ja vanhat tuhottu, ajaa pääohjelman `FeederProgram.py`
