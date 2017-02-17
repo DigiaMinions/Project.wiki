@@ -36,3 +36,5 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |13.2|7h|Versionhallinnan fiksailua, cloudformationin päivittelyä|
+|15.2|6h|Teknistä dokumentointia, projektin demoaminen|
+|16.2|4h|Teknistä dokumentointia, cloudformationin päivittelyä|
