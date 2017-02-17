@@ -24,6 +24,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |14.2|6h|Debuggailua, testailua, fiksailua|
 |15.2|4h|Demoilua, testailua, fiksailua|
 |16.2|6h|Aikataulun tallennuksen kuittaus, quick ranget|
+|17.2|5h|Kuittaukset käyttäjälle eri toiminnoista|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
