@@ -5,7 +5,9 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |13.2|6h|Versionhallintakorjailua|
-|14.2|11-x|Automatisoitu certien haku|
+|14.2|7h|Automatisoitu certien haku|
+|15.2|6,5h|Esittely, testaus|
+|16.2|5,5h|Loppudokumentaatio|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
