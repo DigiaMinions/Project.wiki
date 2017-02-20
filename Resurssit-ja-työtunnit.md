@@ -60,8 +60,12 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |9.2|6h|Laitteiden datan visualisointi frontissa|
 |10.2|10h|Fetchin debuggaus, laitteiden lisäys järjestelmään frontista|
 |11.2|6h|Fetchin debuggaus, sessionin optimointi|
+|13.2|6h|Versionhallintakorjailua|
+|14.2|7h|Automatisoitu certien haku|
+|15.2|6,5h|Esittely, testaus|
+|16.2|5,5h|Loppudokumentaatio|
 
-Yhteensä 214,5h
+Yhteensä 239,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -99,8 +103,13 @@ Yhteensä 214,5h
 |8.2|8h|Testausta, servojen toiminnot, telineiden mallinnus ja tulostus servoille|
 |9.2|3,5h|Laitteen aikataulutuksen uusiminen|
 |10.2|8h|Laitteen aikataulutuksen uusiminen, laitteen + frontin integrointi|
+|13.2|6h|Versionhallintakorjailua|
+|14.2|6h|Certifikaatien automointi Raspberryn päähän|
+|15.2|6h|Certifikaatien automointi Raspberryn päähän, testaus, projektin demoaminen|
+|16.2|5h|Raspberryn käynnistysautomatisaatio ja koodaus|
+|17.2|4,5h|Virhesietoisuuden parantelua, kuittaukset toiminnoista takaisin käyttäjälle, dokumentointi, scripti automaattisen käynnistyksen luomiselle uuteen Raspberry Pi:hin|
 
-Yheensä 195,5h
+Yheensä 223h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -135,8 +144,13 @@ Yheensä 195,5h
 |8.2|7,5h|Laitteelta aikataulun haku|
 |9.2|4h|Kertaluontoisen ruokinnan aikataulu|
 |10.2|6h|Laitteelta aikataulun haku, laitteen + frontin integrointi|
+|13.2|1h|Debuggailua|
+|14.2|6h|Debuggailua, testailua, fiksailua|
+|15.2|4h|Demoilua, testailua, fiksailua|
+|16.2|6h|Aikataulun tallennuksen kuittaus, quick ranget|
+|17.2|5h|Kuittaukset käyttäjälle eri toiminnoista|
 
-Yhteensä 168,5h
+Yhteensä 190,5h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -170,8 +184,11 @@ Yhteensä 168,5h
 |8.2|7h|Certit raspille lambda & policy documentin oikeudet lambda|
 |9.2|10h|Raspi hakee uudet certit, poistaa väliaikaiset ja lisää itselleen Id:n|
 |10.2|10h|eilisen korjausta + policyn muoto oikeaksi lambdalta|
+|13.2|6h|Versionhallintakorjailua|
+|14.2|6h|certien automatisointi ja id mysliin|
+|15.2|7h|Esittely, testaus|
 
-Yhteensä 181h
+Yhteensä 200h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
@@ -201,5 +218,8 @@ Yhteensä 181h
 |1.2|4h|Cloudformation|
 |6.2|7h|Palaveri, Cloud Formation, Cloud initin tutkiskelua|
 |8.2|9h|Cloud Formation päivittely, kirjautumisen kovennusta, env variable juttuja, Reactin tutkiskelua|
+|13.2|7h|Versionhallinnan fiksailua, cloudformationin päivittelyä|
+|15.2|6h|Teknistä dokumentointia, projektin demoaminen|
+|16.2|4h|Teknistä dokumentointia, cloudformationin päivittelyä|
 
-Yhteensä 124h
+Yhteensä 141h
