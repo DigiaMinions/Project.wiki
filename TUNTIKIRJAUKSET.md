@@ -33,6 +33,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |13.2|6h|Versionhallintakorjailua|
 |14.2|6h|certien automatisointi ja id mysliin|
+|15.2|7h|Esittely, testaus|
 
 ## Sami
 |Milloin|Paljonko|Mitä|
