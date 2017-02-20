@@ -38,12 +38,12 @@ Ohjelmiston automaattisen käynnistyksen vuoksi laitteessa tulee käyttää abso
 - init.sh
 
 ### Sertifikaatit
-"feeder"-kansion sisällä tulee olla "cert"-kansio ja tämän sisällä "default". "default"-kansioon kuuluvat käyttöönoton yhteydessä AWS:n sertifikaatit nimiltään:
+"feeder"-kansion sisällä tulee olla "cert"-kansio ja tämän sisällä "default". "default"-kansioon kuuluvat käyttöönoton yhteydessä AWS:n seuraavat sertifikaatit:
 - 4847123d22-certificate.pem.crt
 - 4847123d22-private.pem.key
 - 4847123d22-public.pem.key
 
-Sertifikaateja ei ole tallennettu GitHubiin vaan ovat noudettavissa AWS IoT:sta, Security/Certificates-välilehdestä nimellä `4847123d22`
+Sertifikaateja ei ole tallennettu GitHubiin, vaan ovat noudettavissa AWS IoT:sta Security/Certificates-välilehdestä nimellä `4847123d22`
 
 ### Rakenne
 Laitteen tiedostorakenne ensikäyttöönotossa tulisi näyttää seuraavanlaiselta
