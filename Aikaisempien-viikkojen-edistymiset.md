@@ -91,3 +91,8 @@
 - Ruoan syöttö websivun pötyä pöytään -nappia painamalla
 - Raspin sisäinen aikataulu näytetään frontissa
 - Raspille voidaan asettaa uusi aikataulu frontista
+
+## Viikko 7
+
+- Raspi kuittaa käyttäjälle onko lähetetty aikataulu vastaanotettu onnistuneesti
+- Tavattu toimeksiantajan edustajan kanssa ja esitelty projektia
