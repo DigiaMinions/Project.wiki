@@ -91,18 +91,16 @@ Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hypp
 
 ### 4.2.1.	Ryhmätyö
 
-Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta. 
+Tiimi ryhmäytyi ja pääsi tekemisen makuun nopeasti. Näkemyseroja löytyi projektin aikana, mutta niistä päästiin eteenpäin hyvillä mielin, eikä vakavia kriisejä ryhmän sisällä syntynyt. Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
 
-Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
+Työ jakautui hieman epätasaisesti sillä osa ryhmästä oli toisilla kursseilla kehitystyön aikana, tai poissa muista syistä, mutta se ei tuottanut ongelmia kokonaisuuden kannalta. Jokaisella oli tehtävää projektin alusta sen loppuun ja jokainen erikoistui osaamisessaan hieman projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi.
+
+Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa, statussivua ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta.
+
+Tukiryhmää hyödynnettiin niukasti, sillä suurimmaksi osaksi projektiryhmällä oli selkeä näkemys siitä kuinka edetä. Ryhmän jäsenet osasivat tutkia ja hakea tietoa itsenäisesti silloin kun sille ilmeni tarve. Silloin kun tykiryhmää hyödynnettiin, siltä saatu apu oli asiantuntevaa ja asiallista.
 
 
 
-•	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
-•	erilaisuuden hyödyntäminen
-•	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
-•	työnjako ja tehtävien hallinta
-•	ryhmän oma työ 
-•	toisten työ (esim. tukiryhmätoiminta)
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
 •	ryhmäprosessi (ryhmällä eri kehitysvaiheita (joukko, klikki, ME, tiimi), miten kehittynyt?)
