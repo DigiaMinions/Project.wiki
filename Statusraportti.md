@@ -8,8 +8,8 @@ Viimeistellään versiota 1.0
 
 ## Viikon tavoite
 
-- Saada uuden laitteen automatisoitu sertifiointi kuntoon
-- Tuottaa osa loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
+- Tuottaa loput loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
+- Hioa pahimpia purkkaratkaisuja pois
 
 ## Edistymisiä tällä viikolla
 - Ei ole.
