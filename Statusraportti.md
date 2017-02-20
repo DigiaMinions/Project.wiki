@@ -9,6 +9,8 @@ Viimeistellään versiota 1.0
 ## Viikon tavoite
 
 - Tuottaa loput loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
+- Automatisoida stackin pystytys
+- Tehdä yksinkertaisia testejä deployment-chainiin
 - Hioa pahimpia purkkaratkaisuja pois
 
 ## Edistymisiä tällä viikolla
