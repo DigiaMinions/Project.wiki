@@ -94,5 +94,6 @@
 
 ## Viikko 7
 
+- Uuden laitteen automatisoitu sertifiointi
 - Raspi kuittaa käyttäjälle onko lähetetty aikataulu vastaanotettu onnistuneesti
 - Tavattu toimeksiantajan edustajan kanssa ja esitelty projektia
