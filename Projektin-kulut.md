@@ -62,3 +62,10 @@
 - Sprinttien työtunnit tähän saakka: 849,5h
 - Sprintillä kulutetut resurssit: 169h * 50€ = 8450€
 - Hankinnat, kulut ja työt tähän saakka 90€ + 849,5 * 50€ = **42565€**
+
+## Sprint 6
+
+- Tämän sprintin työtunnit: 110,5h
+- Sprinttien työtunnit tähän saakka: 960h
+- Sprintillä kulutetut resurssit: 110,5h * 50€ = 5525€
+- Hankinnat, kulut ja työt tähän saakka 90€ + 960h * 50€ = **48090€**
