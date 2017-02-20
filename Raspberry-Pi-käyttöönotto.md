@@ -20,7 +20,7 @@ Ylempi servo, mikä vastaa ruoan täytöstä täyttöputkeen, kiinnittyy Raspber
 
 [Servon tuotetiedot.](http://www.chd.hk/Product_Detail.aspx?id=41) Viitattu 20.02.2017
 
-#### Alempi servo - Power HD HD6001MG
+#### Alempi servo - Power HD HD6001MG Analog
 Alempi servo, mikä vastaa ruoan syötöstä täyttöputkesta ruokakuppiin, kiinnittyy Raspberry Pi:hin kolmella johdolla seuraavasti:
 
     Signal (oranssi) - Pin#GPIO26
