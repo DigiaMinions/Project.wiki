@@ -4,8 +4,30 @@
 Ennen laitteen käynnistämistä tulisi antureiden ja servojen liitosten Raspberry Pin kanssa olla kytkettynä. Alla kuva Raspberry Pin GPIO-pinneistä ja ohjeet liitäntöjen kytkemiseen.
 ![Raspberry Pi 3 GPIO pins](https://raw.githubusercontent.com/DigiaMinions/Project/dev/images/raspberrygpiopins.png)
 #### Load Cell & HX711 -AD-muunnin
-#### Ylempi servo - Power HD HD9001MG
+HX711 AD-muunnin on yhdistetty Raspberry Pihin 4 johdolla, mitkä tulee kytkeä seuraavasti:
+
+    VCC - Pin#01 3.3v DC Power
+    SCK - Pin#21 GPIO09 (SPI_MISO)
+    DT - Pin#23 GPIO11 (SPI_CLK)
+    GND - Pin#06 Ground
+
+#### Ylempi servo - Power HD HD9001MG Analog
+Ylempi servo, mikä vastaa ruoan täytöstä täyttöputkeen, kiinnittyy Raspberry Pi:hin kolmella johdolla seuraavasti:
+
+    Signal (oranssi) - Pin#35 GPIO19
+    +5V (punainen) - Pin#02 5v DC Power
+    Ground (ruskea) - Pin#39 Ground
+
+[Servon tuotetiedot.](http://www.chd.hk/Product_Detail.aspx?id=41) Viitattu 20.02.2017
+
 #### Alempi servo - Power HD HD6001MG
+Alempi servo, mikä vastaa ruoan syötöstä täyttöputkesta ruokakuppiin, kiinnittyy Raspberry Pi:hin kolmella johdolla seuraavasti:
+
+    Signal (oranssi) - Pin#GPIO26
+    +5V (punainen) - Pin#04 5v DC Power
+    Ground (ruskea) - Pin#25 Ground
+
+[Servon tuotetiedot.](http://www.chd.hk/Product_Detail.aspx?id=42) Viitattu 20.02.2017
 
 ### Tiedostot
 Ohjelmiston automaattisen käynnistyksen vuoksi laitteessa tulee käyttää absoluuttisia polkuja ja siten ohjelmisto tulee asentaa laitteen juureen kansioon "feeder". Kansioon sijoitettavat pakolliset tiedostot ovat:
@@ -84,7 +106,3 @@ Kun ohjelmisto on ajettu ensimmäisen kerran ja kaikki tarvittava on noudettu ja
 			`-- default
 		`-- PIGPIO
 			|-- ...
-
-# Ohjelmiston toiminta
-## createcert.py
-## FeederProgram.py
