@@ -15,7 +15,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Aleksi
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|20.2|4h|Yksikkötestit|
+|21.2|8h|Testaus, CodeDeploy/CodeBuild tunkkaus|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
