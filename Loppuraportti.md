@@ -78,7 +78,7 @@ Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suuri
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 #### Marko Leppälahti
-* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
+* Amazonin pilvipalvelusta oli hiukan kokemusta AWS IoT rajapinnan ja lambdan osalta ennen projektin alkua. Projektin edetessä näistäkin kuitenkin pääsi oppimaan uutta etenkin tietoturvan kannalta. AWS:n IAM rooleihin olisi ollut mukava ehtiä tutustua vähän syvällisemmin, koska niihin ehtisi tutustua projektin aikana vain vähäisimmän tarvittavan määrän, jolla kaikki tarvittava saatiin toimimaan. Uudet tuttavuudet projektissa olivat Cloudformation ja Codebuild. Molemmat näistä ovat erittäin käytännöllisiä työkaluja ja Cloudformationia tulen varmasti käyttämään myös tulevaisuudessa.
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 #### Sami Autio
