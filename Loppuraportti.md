@@ -36,14 +36,14 @@ Myöhemmin, kun projektin aihe oli saanut tarkemman määrittelyn, oli vaikea ai
 ##3.2.	Ongelmat toteutuksessa
 
 ### Testit
-Jatkuvan julkaisun ketju saatiin pystytettyä ja koodi buildattiin ennen julkaisua, mutta reactin yksikkötestien tekemisessä ilmeni ongelmia, joka olisi vaatinut suuria muutoksia reactin koodiin. Testien tekeminen meni jäihin hetkeksi aikaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!
+Jatkuvan julkaisun ketju saatiin pystytettyä ja koodi buildattiin ennen julkaisua, mutta reactin yksikkötestien tekemisessä ilmeni ongelmia, joka olisi vaatinut suuria muutoksia reactin koodiin. Testien tekeminen meni jäihin hetkeksi aikaa ja lopulta päätettiin toteuttaa vain pintapuolinen testaus julkaisuketjussa, jonka tarkoitus oli lähinnä todentaa testauksen toimivuus.
 
 ### Tilaukset
 Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käytettäväksi. Servojen tilaus jouduttiin tekemään uudelleen toiselta toimittajalta, sillä haluttuja servoja ei voitu toimittaa robomaasta.
 
 ### Kamera
 
-Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle.
+Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle. Kamera jäi siis hyödyntämättä.
 
 ##3.3.	Toteutuneet riskit ja niiden käsittely
 
@@ -55,8 +55,8 @@ Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvi
 
 # 4.	YHTEENVETO
 Ryhmä näki projektin onnistuneena vaikeuksista huolimatta. Lopullinen tuotos tekee sen mitä luvattiin ja sen toteutuksessa on käytetty uudempia teknologioita.
-## 4.1.	Keskeiset opit
 
+## 4.1.	Keskeiset opit
 Jokainen ryhmässä oppi uusia asioita projektin aikana ja kehittyi ammatillisessa osaamisessaan.
 
 ### Ryhmän jäsenten ajatuksia projektista ja opituista asioista
@@ -93,13 +93,13 @@ Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hypp
 
 Tiimi ryhmäytyi ja pääsi tekemisen makuun nopeasti. Näkemyseroja löytyi projektin aikana, mutta niistä päästiin eteenpäin hyvillä mielin, eikä vakavia kriisejä ryhmän sisällä syntynyt. Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
 
-Työ jakautui hieman epätasaisesti sillä osalla ryhmästä oli muitakin kursseja kehitystyön aikana, tai poissa muista syistä, mutta se ei tuottanut ongelmia kokonaisuuden kannalta. Jokaisella oli tehtävää projektin alusta sen loppuun ja jokainen erikoistui osaamisessaan hieman projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi.
+Työ jakautui hieman epätasaisesti sillä osalla ryhmästä oli muitakin kursseja kehitystyön aikana ja olivat poissa siksi, tai poissa muista syistä, mutta se ei tuottanut ongelmia kokonaisuuden kannalta. Jokaisella oli tehtävää projektin alusta sen loppuun ja jokainen erikoistui osaamisessaan projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi.
 
 Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa, statussivua ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta.
 
 Tukiryhmää hyödynnettiin niukasti, sillä suurimmaksi osaksi projektiryhmällä oli selkeä näkemys siitä kuinka edetä. Projektiryhmän jäsenet osasivat tutkia ja hakea tietoa itsenäisesti silloin kun sille ilmeni tarve. Silloin kun tykiryhmää hyödynnettiin, siltä saatu apu oli asiantuntevaa ja asiallista.
 
-
+Ohjaajien rooli projektissa oli varmistella että .......
 
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
