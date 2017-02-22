@@ -52,7 +52,7 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   version: 0.1
   ```
 
-  * JavaScript koodien testit ajetaan komennolla `npm test`. Testeihin käytetään **Jest**:iä ja ne löytyvät _tests_ hakemiston alta. Python koodeille ei ole tehty testejä (vielä).
+  * JavaScript koodien testit ajetaan komennolla `npm test`. Testeihin käytetään **Jest**:iä ja ne löytyvät reposta _tests_ hakemiston alta. Python koodeille ei ole tehty testejä (vielä).
 
 ##4. AWS CodeDeploy
   * Koodien deployment web-serverille (EC2) tapahtuu AWS CodeDeployllä. Tähän putken viimeiseen vaiheeseen siirrytään, jos testit menevät läpi.
@@ -107,7 +107,7 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   rm -rf /home/ec2-user/release/
   ```
 
-  * Poistaa entisen deploymentin filut uusien tieltä. CodeDeploy antoi _"File already exists..."_ erroria, josta päästiin eroon tekemällä näin.
+  * Poistaa vanhan deploymentin filut uusien tieltä. CodeDeploy antoi _"File already exists..."_ erroria, josta päästiin eroon tekemällä näin.
 
   **startnode.sh**
 
@@ -129,5 +129,5 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
 
   **Muita CodeDepoloy huomioita**
 
-  * Käyttämästämme EC2 koneesta (_t2.micro_) loppui kovalevytila kesken, koska CodeDeploy säilyttää oletuksena 5 viimeistä deploymenttiä kaikkine filuineen, myös koko _node_modules_ kansion.
-  * Nämä vanhat depoloymentin löytyvät _/opt/codedeploy-agent/_ hakemistosta.
+  * Käyttämästämme EC2 koneesta (_t2.micro_) loppui kovalevytila kesken, koska CodeDeploy säilyttää oletuksena 5 viimeisintä deploymenttiä kaikkine filuineen, myös koko _node_modules_ kansion.
+  * Nämä vanhat deploymentit löytyvät _/opt/codedeploy-agent/_ hakemistosta. Säilytettävien deploymenttien määrää voidaan muuttaa editoimalla filua _/etc/codedeploy-agent/conf/codedeployagent.yml_ (:max_revisions).
