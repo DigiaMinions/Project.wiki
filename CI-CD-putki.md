@@ -1,10 +1,10 @@
 CI/CD putki on toteutettu seuraavilla palikoilla:
 
-**1. AWS CodePipeline**
-  * Putken palikoiden orkestrointi tapahtuu Codepipelinellä. [(OHJE)](http://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-codecommit.html)
+##1. AWS CodePipeline
+  * Putken palikoiden orkestrointi tapahtuu AWS Codepipelinellä. [(OHJE)](http://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-codecommit.html)
   * CodePipeline toimi kuin junan vessa, ei kummempia huomioita.
 
-**2. Github**
+##2. Github
   * Versionhallintaan käytetään Githubia.
   * Automaattista deploymenttiä varten Githubin repoon on määritelty kaksi serviceä: AWS CodeDeploy ja Github Auto-Deployment. [(OHJE)](https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/)
   * Githubia varten luotiin IAM user, jolla on oikeudet CodeDeployhin:
@@ -27,7 +27,7 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   }
   ```
 
-**3. AWS CodeBuild**
+##3. AWS CodeBuild
   * Koontipalvelimena käytetään AWS CodeBuildia. Koontipalvelimen perinteinen tehtävä on koodin kääntäminen yhteisellä alustalla (eliminoi ongelman _"Kyllä tämä minun koneellani kääntyi"_).
   * Projektimme koodikielinä käytetään JavaScriptiä ja Pythonia. Nämä kielet ovat tulkattavia (JS tulkataan suoraan selaimessa, Python omalla tulkillaan), joten niistä ei tarvitse kääntää erillistä suoritettavaa tiedostoa.
   * Täten koontipalvelimemme ainoaksi tehtäväksi jäi testien ajaminen ennen kuin koodit deployataan web-serverille.
@@ -52,12 +52,11 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   version: 0.1
   ```
 
-  * JavaScript koodien testit ajetaan komennolla `npm test`. Testeihin käytetään **Jest** :iä ja ne löytyvät _tests_ hakemiston alta.
-  * Python koodeille ei ole tehty testejä (vielä).
+  * JavaScript koodien testit ajetaan komennolla `npm test`. Testeihin käytetään **Jest**:iä ja ne löytyvät _tests_ hakemiston alta. Python koodeille ei ole tehty testejä (vielä).
 
-**4. AWS CodeDeploy**
+##4. AWS CodeDeploy
   * Koodien deployment web-serverille (EC2) tapahtuu AWS CodeDeployllä. Tähän putken viimeiseen vaiheeseen siirrytään, jos testit menevät läpi.
-  * EC2 koneelta tulee löytyä _CodeDeploy agent_, joka voidaan asentaa scriptillä:
+  * EC2 koneelta tulee löytyä **CodeDeploy agent**, joka voidaan asentaa scriptillä:
 
   ```
   #!/bin/bash
@@ -99,7 +98,7 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   yum -y install nodejs # install node via yum
   ```
 
-  * Käytimme EC2 koneemme käyttiksenä Amazon Linux AMIa, jonka paketinhallintaohjelma on _Yum_. Yumista ei löydy suoraan NodeJS pakettia, jonka takia se haetaan scriptillä ensin.
+  * Käytimme EC2 koneemme käyttiksenä Amazon Linux AMIa, jonka paketinhallintaohjelma on **Yum**. Yumista ei löydy suoraan NodeJS pakettia, jonka takia se haetaan scriptillä ensin.
 
   **clean_old_deployment.sh**
 
@@ -108,6 +107,27 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   rm -rf /home/ec2-user/release/
   ```
 
-  * Poistaa entisen deploymentin filut. CodeDeploy antoi _"File already exists..."_ erroria, josta päästiin eroon tekemällä näin.
+  * Poistaa entisen deploymentin filut uusien tieltä. CodeDeploy antoi _"File already exists..."_ erroria, josta päästiin eroon tekemällä näin.
 
+  **startnode.sh**
 
+  ```
+  #!/bin/sh
+  iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 9000 # redirect port 80 (http) to 9000 (node)
+  cd /home/ec2-user
+  cp -R .env release/ # copy .env to release folder
+  cd /home/ec2-user/release
+  npm install --production # install node dependencies locally
+  npm install forever -g # install forever globally
+  killall node # kill existing node processes
+  npm run build # run scripts (webpack bundle etc)
+  forever start server.js # start node via forever
+  ```
+
+  * Asentaa Noden dependencyt ja tekee muita tarvittavia alustuksia, jonka jälkeen käynnistää serverin **forever**:illä.
+  * Tämä scripti ajetaan myös koneen käynnistyksen yhteydessä (scriptin ajo lisätään filuun _/etc/rc.local_).
+
+  **Muita CodeDepoloy huomioita**
+
+  * Käyttämästämme EC2 koneesta (_t2.micro_) loppui kovalevytila kesken, koska CodeDeploy säilyttää oletuksena 5 viimeistä deploymenttiä kaikkine filuineen, myös koko _node_modules_ kansion.
+  * Nämä vanhat depoloymentin löytyvät _/opt/codedeploy-agent/_ hakemistosta.
