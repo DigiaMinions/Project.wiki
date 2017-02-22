@@ -34,6 +34,8 @@ Stackin komponentteja ovat:
 * Grafana
 * Nodejs / React
 
+<img width="600" src="https://rawgithub.com/DigiaMinions/Project/master/FullStack-2.22-1251.svg">
+
 ### 2.3	Tärkeimmät reunaehdot
 
 Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentteja, joita TICK stackissa on.
@@ -52,6 +54,14 @@ Backend of the application which communicates with database is coded with php. A
 ### 3.2	Tietokanta-arkkitehtuuri
 
 Järjestelmässä on kaksi tietokantaa. MySQL joka on tarkoitettu käyttäjien hallintaan sekä Graphite, johon laitteiden tuottama mittausdata tallennetaan.
+
+Graphiten storage schema konfiguraatiot:
+
+[[https://github.com/DigiaMinions/Project/blob/master/graphite-database.PNG|alt=Graphite Storage Schema]]
+
+MySQL ER-kaavio:
+
+[[https://github.com/DigiaMinions/Project/blob/master/mysql-database.png|alt=MySQL ER Graph]]
 
 ### 3.3	Virheidenkäsittely
 
