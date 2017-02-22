@@ -64,3 +64,5 @@ Alkuperäisessä suunnitelmassa stackin visualisointityökaluna oli ajatuksena k
 Suunitelmissa oli myös kameran käyttöönotto, jossa käyttäjä voisi reaaliajassa nähdä laitteelta tulevan streamin. Tämä ominaisuus jäi kumminkin toteuttamatta, joten se siirtyy jatkokehitysideoihin.
 
 ## 6. Jäljelle jääneet ongelmakohdat
+
+Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle.
