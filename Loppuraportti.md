@@ -117,6 +117,12 @@ Projektipäällikkö valvoi projektin etenemistä ja varmisti että korkean prio
 Kun palavereja pidettiin, niiden keskeiset pointit kirjattiin tiimin sisäiselle slack-kanavalle muistiin, jossa ne olivat kaikkien ryhmän jäsenten saatavilla.
 
 ### 4.2.3.	Vuorovaikutus
+
+Projektin alussa tavattiin toimeksiantajan edustaja, josta tuli myöhemmin myös projektin omistaja.
+Ryhmä piti yhteyttä projektin omistajaan slackissa ja myöhemmin myös puhelimitse. Projektin puolessa välissä otettiin käyttöön viikottainen puhelinsoitto, jolla raportoitiin yleinen tilanne, fiilikset, etenemiset ja ongelmat. Ohjaajille ilmoitettiin tilanteesta satunnaisilla tapaamisilla ja statussivua päivittämällä.
+
+
+
 •	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
 •	tiedonhankinta (toimeksiantajalta tiedon saaminen)
 •	haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
