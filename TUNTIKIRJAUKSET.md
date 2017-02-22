@@ -17,6 +17,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |:----:|:----:|:----:|
 |20.2|4h|Yksikkötestit|
 |21.2|8h|Testaus, CodeDeploy/CodeBuild tunkkaus|
+|22.2|8.5h|Testaus, debuggaus, dokumentointi|
 
 ## Marko
 |Milloin|Paljonko|Mitä|
