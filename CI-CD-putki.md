@@ -130,4 +130,4 @@ CI/CD putki on toteutettu seuraavilla palikoilla:
   **Muita CodeDepoloy huomioita**
 
   * Käyttämästämme EC2 koneesta (_t2.micro_) loppui kovalevytila kesken, koska CodeDeploy säilyttää oletuksena 5 viimeisintä deploymenttiä kaikkine filuineen, myös koko _node_modules_ kansion.
-  * Nämä vanhat deploymentit löytyvät _/opt/codedeploy-agent/_ hakemistosta. Säilytettävien deploymenttien määrää voidaan muuttaa editoimalla filua _/etc/codedeploy-agent/conf/codedeployagent.yml_ (:max_revisions).
+  * Nämä vanhat deploymentit löytyvät _/opt/codedeploy-agent/deployment-root/_ hakemistosta. Säilytettävien deploymenttien määrää voidaan muuttaa editoimalla filua _/etc/codedeploy-agent/conf/codedeployagent.yml_ (:max_revisions).
