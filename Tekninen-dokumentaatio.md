@@ -34,8 +34,6 @@ Stackin komponentteja ovat:
 * Grafana
 * Nodejs / React
 
-<img width="600" src="https://rawgithub.com/DigiaMinions/Project/master/FullStack-2.22-1251.svg">
-
 ### 2.3	Tärkeimmät reunaehdot
 
 Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentteja, joita TICK stackissa on.
@@ -43,6 +41,8 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 ## 3. Arkkitehtuurin kuvaus
 
 ### 3.1	Ohjelmisto arkkitehtuuri
+
+<img width="600" src="https://rawgithub.com/DigiaMinions/Project/master/FullStack-2.22-1251.svg">
 
 <!--
 Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
