@@ -110,10 +110,12 @@ Katastrofit vältettiin projektin aikana, vaikka haasteita oli runsaasti.
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
 
+Alusta asti oli selvää että kehitystyö menee enemmän tai vähemmän ketteräksi ennemmin tai myöhemmin, joten projektin suunnitelmia ei pidetty absoluuttisina määrittävinä tekijönä. Suunnitelmiin kuului stack-rakenne, hahmotelma laitteen ulkomuodosta ja aikataulu projektin toteuttamisesta. Aikataulua ei päivitetty projektin aikana kirjallisesti, vaan pidettiin keskustelemalla yleiskäsitys siitä mitä pitäisi olla milloinkin valmiina.
 
-•	suunnitelmat
-•	mitä tehty?
-•	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
+Projektipäällikkö valvoi projektin etenemistä ja varmisti että korkean prioriteetin asiat tulivat tehdyiksi riittävän nopeasti. Mikäli näytti siltä että pitäisi kiirehtiä, niin tehtävään allokoitiin lisää tiimin jäseniä. Tehtävien allokointi tapahtui trellossa sekä suullisesti.
+
+Kun palavereja pidettiin, niiden keskeiset pointit kirjattiin tiimin sisäiselle slack-kanavalle muistiin, jossa ne olivat kaikkien ryhmän jäsenten saatavilla.
+
 •	mitä päivitetty ja miksi?
 •	miten hyvin tehty?
 •	resurssien hallinta
@@ -143,13 +145,13 @@ Katastrofit vältettiin projektin aikana, vaikka haasteita oli runsaasti.
 •	vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
 
 ### 4.2.4.	Asenne
-•	tehtävään 
-•	oppimiseen 
-•	ongelmiin
-•	ote projektista sen eri vaiheissa
-•	palautehakuisuus
+
+Alusta saakka ryhmä asennoitui tarmokkaasti projektiin, jossa haasteisiin tartuttiin rohkeasti ja niistä selvittiin ansiokkaasti. Uusia asioita ei pelätty eikä ongelmien edessä murruttu. Jokainen asennoitui oppimiseen innokkaasti.
+Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin.
 
 ### 4.2.5.	Tulos
+
+
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
 •	mitkä ovat projektin tulokset? 
 •	kuinka hyviä tuotokset ovat?
