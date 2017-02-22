@@ -110,20 +110,11 @@ Katastrofit vältettiin projektin aikana, vaikka haasteita oli runsaasti.
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
 
-Alusta asti oli selvää että kehitystyö menee enemmän tai vähemmän ketteräksi ennemmin tai myöhemmin, joten projektin suunnitelmia ei pidetty absoluuttisina määrittävinä tekijönä. Suunnitelmiin kuului stack-rakenne, hahmotelma laitteen ulkomuodosta ja aikataulu projektin toteuttamisesta. Aikataulua ei päivitetty projektin aikana kirjallisesti, vaan pidettiin keskustelemalla yleiskäsitys siitä mitä pitäisi olla milloinkin valmiina.
+Aihepiirin tuntemattomuuden vuoksi alusta asti oli selvää että kehitystyö menee ketteräksi ennemmin tai myöhemmin, joten projektin suunnitelmia ei pidetty absoluuttisina määrittävinä tekijönä. Suunnitelmiin kuului stack-rakenne, hahmotelma laitteen ulkomuodosta ja aikataulu projektin toteuttamisesta. Aikataulua ei päivitetty projektin aikana kirjallisesti, vaan pidettiin keskustelemalla yleiskäsitys siitä mitä pitäisi olla milloinkin valmiina. Syy tähän oli kehitystyön aikataulun arviointikyvyn puute.
 
-Projektipäällikkö valvoi projektin etenemistä ja varmisti että korkean prioriteetin asiat tulivat tehdyiksi riittävän nopeasti. Mikäli näytti siltä että pitäisi kiirehtiä, niin tehtävään allokoitiin lisää tiimin jäseniä. Tehtävien allokointi tapahtui trellossa sekä suullisesti.
+Projektipäällikkö valvoi projektin etenemistä ja varmisti että korkean prioriteetin asiat tulivat tehdyiksi riittävän nopeasti. Mikäli näytti siltä että pitäisi kiirehtiä, niin tehtävään allokoitiin lisää tiimin jäseniä. Tehtävien allokointi tapahtui trellossa sekä suullisesti. Annetut tehtävät eivät ilmestyneet aina välittömästi trelloon, mutta trelloon jäänyt lista asioista on melko hyvä kuvaus aikaansaannoksista.
 
 Kun palavereja pidettiin, niiden keskeiset pointit kirjattiin tiimin sisäiselle slack-kanavalle muistiin, jossa ne olivat kaikkien ryhmän jäsenten saatavilla.
-
-•	mitä päivitetty ja miksi?
-•	miten hyvin tehty?
-•	resurssien hallinta
-•	suunniteltu
-•	valvonta
-•	toteutuminen
-•	projektiprosessin dokumentointi (mm. muistiot eri palavereista)
-•	projektiprosessin hallinta
 
 ### 4.2.3.	Vuorovaikutus
 •	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
