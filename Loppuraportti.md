@@ -93,19 +93,21 @@ Ryhmä oli vahvasti itse ohjautuva, eikä ollut epäselvyyksiä siitä kuka hypp
 
 Tiimi ryhmäytyi ja pääsi tekemisen makuun nopeasti. Näkemyseroja löytyi projektin aikana, mutta niistä päästiin eteenpäin hyvillä mielin, eikä vakavia kriisejä ryhmän sisällä syntynyt. Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
 
-Työ jakautui hieman epätasaisesti sillä osalla ryhmästä oli muitakin kursseja kehitystyön aikana ja olivat poissa siksi, tai poissa muista syistä, mutta se ei tuottanut ongelmia kokonaisuuden kannalta. Jokaisella oli tehtävää projektin alusta sen loppuun ja jokainen erikoistui osaamisessaan projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi.
+Työ jakautui hieman epätasaisesti sillä osalla ryhmästä oli muitakin kursseja kehitystyön aikana ja olivat poissa siksi, tai poissa muista syistä, mutta se ei tuottanut ongelmia kokonaisuuden kannalta. Projektitila oli aktiivisessa käytössä ja projektia vietiin jatkuvasti eteenpäin. 
 
 Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun niitä kyettiin ottamaan vastaan ja toimi rajapintana ryhmän ja projektin omistajan välillä. Hän hallinnoi trelloa, statussivua ja raportoi projektin omistajalle projektin etenemisestä ja yleisestä tilanteesta.
 
+Jokaisella oli tehtävää projektin alusta sen loppuun saakka ja jokainen erikoistui osaamisessaan projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi. 
+
 Tukiryhmää hyödynnettiin niukasti, sillä suurimmaksi osaksi projektiryhmällä oli selkeä näkemys siitä kuinka edetä. Projektiryhmän jäsenet osasivat tutkia ja hakea tietoa itsenäisesti silloin kun sille ilmeni tarve. Silloin kun tykiryhmää hyödynnettiin, siltä saatu apu oli asiantuntevaa ja asiallista.
 
-Ohjaajien rooli projektissa oli varmistella että .......
+Ryhmä raportoi kurssin ohjaajille projektin etenemisestä ja sen toimintamalleista. Ohjaajat antoivat ehdotuksia ja huomauttelivat kipukohdista joihin ryhmän tulisi paneutua.
 
-•	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
-•	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
-•	oman työn kriittinen kehittäminen	
+Katastrofit vältettiin projektin aikana, vaikka haasteita oli runsaasti.	
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
+
+
 •	suunnitelmat
 •	mitä tehty?
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
