@@ -40,9 +40,9 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 
 ## 3. Arkkitehtuurin kuvaus
 
-### 3.1	Ohjelmiston kokonaisarkkitehtuuri
+### 3.1	Kokonaisarkkitehtuuri
 
-<img width="600" src="https://raw.githubusercontent.com/DigiaMinions/Project/master/images/FullStack-2.22-1251.svg">
+<img width="600" src="https://github.com/DigiaMinions/Project/blob/master/images/FullStack-2.22-1251.svg">
 
 <!--
 Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
@@ -53,7 +53,7 @@ Backend of the application which communicates with database is coded with php. A
 
 ### 3.2 Web-sovelluksen arkkitehtuuri
 
-**Tiedostorakenne**
+#### Tiedostorakenne
 
 	/
 	|-- .babelrc
@@ -90,7 +90,7 @@ Backend of the application which communicates with database is coded with php. A
 			`-- css
 				| -- style.css
 
-**Yleistä**
+#### Yleistä
 
 Web-sovelluksella voidaan tehdä seuraavia toimintoja:
 
@@ -108,7 +108,7 @@ Web-sovelluksella voidaan tehdä seuraavia toimintoja:
 		* Kertaluontoinen ruokinta (tiettynä yhtenä päivämääränä, tiettyyn kellonaikaan)
 		* Merkintä päälle/pois
 
-**Sovelluksen näkymät**
+#### Sovelluksen näkymät
 
 _Koti_
 [[https://github.com/DigiaMinions/Project/blob/master/images/home.png|alt=Koti]]
