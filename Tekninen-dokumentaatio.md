@@ -42,7 +42,7 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 
 ### 3.1	Kokonaisarkkitehtuuri
 
-<img width="600" src="https://github.com/DigiaMinions/Project/blob/master/images/FullStack-2.22-1251.svg">
+<img width="600" src="https://rawgit.com/DigiaMinions/Project/master/images/FullStack-2.22-1251.svg">
 
 <!--
 Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
