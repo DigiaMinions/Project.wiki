@@ -125,6 +125,8 @@ _Aikataulu_
 
 _Kalibrointi_
 [[https://github.com/DigiaMinions/Project/blob/master/images/calibrate.png|alt=Kalibrointi]]
+[[https://github.com/DigiaMinions/Project/blob/master/images/calibrate_success.png|alt=Kalibrointi_success]]
+[[https://github.com/DigiaMinions/Project/blob/master/images/calibrate_fail.png|alt=Kalibrointi_fail]]
 
 _Kirjautuminen_
 [[https://github.com/DigiaMinions/Project/blob/master/images/login.png|alt=Kirjautuminen]]
