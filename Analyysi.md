@@ -31,11 +31,3 @@ Suomen markkinoilta ei vastaavanlaista tuotetta löytynyt. Vanhanaikaisia, ajast
 ## 3. Projektin skaalautuvuus, laajennus ja kehittäminen
 
 Projekti skaalautuu hyvin käytettävien resurssien mukaan. "Proof of concept" tuotteesta saadaan aikaan jo pienelläkin panostuksella, ja laittamalla lisää paukkuja peliin tuotetta voidaan kehittää kotikäytöstä jopa teollisuuden käyttöön asti. Maatiloilla voitaisiin automatisoida eläinten ruokinta prosessia esimerkiksi tilaamalla sapuskaa automaattisesti menekin mukaan.
-
-## 4. Tuotteen elinkaari
-
-TODO?
-
-## 5. Teknologioiden ja rajapintojen kartoitus
-
-TODO?
