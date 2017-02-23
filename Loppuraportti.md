@@ -118,19 +118,27 @@ Kun palavereja pidettiin, niiden keskeiset pointit kirjattiin tiimin sisäiselle
 
 ### 4.2.3.	Vuorovaikutus
 
-Projektin alussa tavattiin toimeksiantajan edustaja, josta tuli myöhemmin myös projektin omistaja.
-Ryhmä piti yhteyttä projektin omistajaan slackissa ja myöhemmin myös puhelimitse. Projektin puolessa välissä otettiin käyttöön viikottainen puhelinsoitto, jolla raportoitiin yleinen tilanne, fiilikset, etenemiset ja ongelmat. Ohjaajille ilmoitettiin tilanteesta satunnaisilla tapaamisilla ja statussivua päivittämällä.
+Projektin sidosryhmiä olivat
+
+- Projektiryhmä
+- Ohjaajat
+- Projektin omistaja
+- Toimeksiantaja
+- Tukiryhmä
+
+Projektin alussa projektiryhmä tapasi toimeksiantajan edustajan, josta tuli myöhemmin myös projektin omistaja. Tapaamisessa keskusteltiin toimeksiannosta ja teknologioista.
+
+Projektin aikana pääasiallinen ryhmän vuorovaikutus muiden sidosryhmien kanssa tapahtui slack-kanavilla. Projektin puolessa välissä otettiin käyttöön viikottainen puhelinsoitto, jolla raportoitiin projektin omistajalle yleinen tilanne, tuntemukset, etenemiset ja ongelmat. 
+
+Kaikkia projektiryhmän ulkopuolisia sidosryhmiä pidettiin ajan tasalla etenemisestä ylläpitämällä statussivua, joka kattoi kuluvan viikon tilanteen. Sitä mukaa kun siirryttiin viikoissa eteenpäin, statussivun tiedot siirrettiin erilliseen dokumenttiin jossa lueteltiin aikaisempien viikkojen etenemiset.
+
+Statussivuilla tiedottamisen lisäksi sidosryhmien kesken oli erillisiä tapaamisia, joihin valmistauduttiin kertaamalla avoimet kysymykset, yleistilanne, mitä on tehty ja mitä ollaan tekemässä. Tapaamisia pidettiin epäformaalisti, joten erillisiä kirjallisia agendoja tai pöytäkirjoja ei laadittu.
+
+Ohjaajat järjestivät satunnaisia tapaamisia, joihin projektipäällikkö osallistui ja raportoi tilanteesta. Myös tukiryhmän henkilöiden kanssa tavattiin joitain kertoja - tapaamisissa kyseltiin asiantuntevaa neuvoa ja esiteltiin senhetkisiä tuotoksia.
 
 
 
-•	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
-•	tiedonhankinta (toimeksiantajalta tiedon saaminen)
-•	haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
-•	tiedottaminen
-•	asiakasorganisaatiossa
-•	erityiskohderyhmät
-•	ammattikorkeakoululle
-•	muut kohteet ja mediat (jos näkynyt esim. lehdissä, messuilla tms.)
+
 •	johtoryhmätyöskentely (valmistautuminen, tavoitteiden saavuttaminen, läpivienti)
 •	tehtävän kehittäminen ja rajaukset 
 •	miten tehty?
@@ -144,7 +152,7 @@ Ryhmä piti yhteyttä projektin omistajaan slackissa ja myöhemmin myös puhelim
 ### 4.2.4.	Asenne
 
 Alusta saakka ryhmä asennoitui tarmokkaasti projektiin, jossa haasteisiin tartuttiin rohkeasti ja niistä selvittiin ansiokkaasti. Uusia asioita ei pelätty eikä ongelmien edessä murruttu. Jokainen asennoitui oppimiseen innokkaasti.
-Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin.
+Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin asiaankuuluvalla tavalla.
 
 ### 4.2.5.	Tulos
 
