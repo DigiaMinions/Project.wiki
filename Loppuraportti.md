@@ -75,8 +75,13 @@ Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suuri
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 #### Aleksi Vuorela
-* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
-* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
+<!-- * Opitut asiat esim. henkilöittäin ja/tai vaiheittain -->
+Projektin suurin oppi minulle oli React. Kuulin sen olevan kova sana tällä hetkellä frontin työstämiseen ja halusin oppia sen käytön projektin aikana. Ehdotin Petrille sen käyttöä projektissa, ja hän sai järkättyä katselmoinnin Digian fronttiarkkarin kanssa, josta oli valtavasti apua. Tykästyin Reactiin ja sain jopa työpaikan React hommien parista. Reactin opiskelun yhteydessä opin myös paljon JavaScript ohjelmointiin liittyviä asioita (ES6, Babel, Webpack). JavaScript on webdevauksessa valtavassa asemassa tällä hetkellä, ja onkin kummallista, ettei sitä ole opetettu koulun aikana juuri yhtään.
+
+Muita tärkeitä oppeja projektin aikana olivat RESTI API tyylisen backend toteutuksen tekeminen (NodeJS/ExpressJS) ja sen kanssa keskustelu frontista Fetchillä. AWS:n palveluista minulla ei ollut myöskään mitään käsitystä entuudestaan. Niistä työskentelin eniten EC2 virtuaalikoneen ja CI/CD-putken (AWS CodePipeline, Github, AWS CodeBuild, AWS CodeDeploy) kanssa. Yhteenvetona voin sanoa, että opin projektin aikana paljon enemmän kuin millään tavallisella kurssilla (ja mielekkäitä, kuuminta huutoa olevia asioita!).
+
+<!-- * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises) -->
+Työskentelytapoina/työkaluina olivat kovassa käytössä vanhat tutut ja hyväksi todetut Scrum & Slack.
 
 #### Marko Leppälahti
 * Amazonin pilvipalvelusta oli hiukan kokemusta AWS IoT rajapinnan ja lambdan osalta ennen projektin alkua. Projektin edetessä näistäkin kuitenkin pääsi oppimaan uutta etenkin tietoturvan kannalta. AWS:n IAM rooleihin olisi ollut mukava ehtiä tutustua vähän syvällisemmin, koska niihin ehtisi tutustua projektin aikana vain vähäisimmän tarvittavan määrän, jolla kaikki tarvittava saatiin toimimaan. Uudet tuttavuudet projektissa olivat Cloudformation ja Codebuild. Molemmat näistä ovat erittäin käytännöllisiä työkaluja ja Cloudformationia tulen varmasti käyttämään myös tulevaisuudessa.
