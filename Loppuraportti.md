@@ -156,14 +156,14 @@ Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin asiaankuuluvall
 
 ### 4.2.5.	Tulos
 
+Projektin tulos vastaa toimeksiannon vaatimuksia, vaikka kaikkia toiveita tai optioita siinä ei kyettykkään toteuttamaan. 
 
 
-Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
-•	mitkä ovat projektin tulokset? 
-•	kuinka hyviä tuotokset ovat?
-•	onko projektilla ”aineettomia” tuloksia? (esim. asennemuutos)
-•	tulosten arvo organisaatiolle ja muille tahoille
-•	jatkotoimenpiteet
+*	mitkä ovat projektin tulokset? 
+*	kuinka hyviä tuotokset ovat?
+*	onko projektilla ”aineettomia” tuloksia? (esim. asennemuutos)
+*	tulosten arvo organisaatiolle ja muille tahoille
+*	jatkotoimenpiteet
 
 ## 4.3.	Arvosanaehdotukset
 **5**.
