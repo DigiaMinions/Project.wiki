@@ -9,6 +9,10 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|20.2|7h||
+|21.2|4h||
+|22.2|5h||
+|23.2|7h||
 
 
 
