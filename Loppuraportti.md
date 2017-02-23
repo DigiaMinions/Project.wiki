@@ -19,6 +19,7 @@ Projekti tehtiin scrumilla sprinteissä ja ryhmä kokoontui tekemään projektia
 
 Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei onnistuttu sillä osa käytetyistä teknologioista vaati palvelimen toimiakseen (Grafana, Graphite, verkkosivu). 
 
+
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 *	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 *	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
@@ -112,7 +113,7 @@ Katastrofit vältettiin projektin aikana, vaikka haasteita oli runsaasti.
 
 Aihepiirin tuntemattomuuden vuoksi alusta asti oli selvää että kehitystyö menee ketteräksi ennemmin tai myöhemmin, joten projektin suunnitelmia ei pidetty absoluuttisina määrittävinä tekijönä. Suunnitelmiin kuului stack-rakenne, hahmotelma laitteen ulkomuodosta ja aikataulu projektin toteuttamisesta. Aikataulua ei päivitetty projektin aikana kirjallisesti, vaan pidettiin keskustelemalla yleiskäsitys siitä mitä pitäisi olla milloinkin valmiina.
 
-Kirjallista aikataulua olisi voitu päivittää jatkuvasti sitä mukaa kuin muutoksia aikatauluun tuli, mutta projektipäällikkö koki sen aiheettomaksi erinäisistä syistä. Aikataulun laatimiseen vaaditaan ammatillista osaamista projektityöskentelyn sekä käytettyjen teknologioiden parissa, jota ryhmäläisillä ei ollut vielä hallussaan. Muutoksia tuli myös tiuhaan tahtiin ja siten eksaktin aikataulun ylläpitoon olisi uponnut paljon aikaa jota voitiin hyötykäyttää muualla, kuten teknologioiden opettelussa. Toimintamalli ei tuottanut ongelmia, mutta jälkeenpäin tarkasteltuna syy tähän lienee projektin lyhyydessä. Lyhyttä projektia on helpompi hallita. Mikäli kyseessä olisi ollut suuri projekti, niin aikataulu olisi ollut silloin keskeisempi ja silloin projektille olisi tullut asettaa myös kokeneempi päällikkö.
+Kirjallista aikataulua olisi voitu päivittää jatkuvasti sitä mukaa kuin muutoksia aikatauluun tuli, mutta projektipäällikkö koki sen aiheettomaksi erinäisistä syistä. Aikataulun laatimiseen vaaditaan ammatillista osaamista projektityöskentelyn sekä käytettyjen teknologioiden parissa, jota ryhmäläisillä ei ollut vielä hallussaan. Muutoksia tuli myös tiuhaan tahtiin ja siten eksaktin aikataulun ylläpitoon olisi uponnut paljon aikaa jota voitiin hyötykäyttää muualla, kuten teknologioiden opettelussa. Toimintamalli ei tuottanut ongelmia, mutta jälkeenpäin tarkasteltuna syy tähän lienee projektin lyhyydessä. Lyhyttä projektia on helpompi hallita. Mikäli kyseessä olisi ollut suuri projekti, niin aikataulu olisi ollut silloin keskeisempi ja sitä varten projektissa olisi täytynyt olla joku joka osaa arvioida paremmin tekemiseen kuluvan ajan.
 
 Projektipäällikkö valvoi projektin etenemistä ja varmisti että korkean prioriteetin asiat tulivat tehdyiksi riittävän nopeasti. Mikäli näytti siltä että pitäisi kiirehtiä, niin tehtävään allokoitiin lisää tiimin jäseniä. Tehtävien allokointi tapahtui trellossa sekä suullisesti. Annetut tehtävät eivät ilmestyneet aina välittömästi trelloon, mutta trelloon jäänyt lista asioista on melko hyvä kuvaus aikaansaannoksista.
 
@@ -127,6 +128,7 @@ Projektin sidosryhmiä olivat
 - Projektin omistaja
 - Toimeksiantaja
 - Tukiryhmä
+- Loppukäyttäjä
 
 Projektin alussa projektiryhmä tapasi toimeksiantajan edustajan, josta tuli myöhemmin myös projektin omistaja. Tapaamisessa keskusteltiin toimeksiannosta ja teknologioista.
 
