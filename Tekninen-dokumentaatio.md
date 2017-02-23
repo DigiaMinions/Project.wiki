@@ -90,7 +90,7 @@ Backend of the application which communicates with database is coded with php. A
 			`-- css
 				| -- style.css
 
-Sovelluksen frontti on tehty Reactilla, joka käyttää komponenttipohjaista järjestelmää. Frontin entry pointtina toimii _index.jsx_, jossa tapahtuu myös reititys **React Router**:illa. Kaikki komponentit löytyvät _components_ hakemiston alta. Jokunen fronttiin liittyvä testi löytyy _tests_ hakemiston alta. Testit toteutettiin työkaluilla **Jest** & **React Test Utilities**. Testejä ei keretty montaa tekemään, lähinnä vain todentamaan automaattisen testauksen toimivuus CI/CD-putkessa.
+Sovelluksen frontti on tehty **React**:illa, joka käyttää komponenttipohjaista järjestelmää. Frontin entry pointtina toimii _index.jsx_, jossa tapahtuu myös reititys **React Router**:illa. Kaikki komponentit löytyvät _components_ hakemiston alta. Jokunen fronttiin liittyvä testi löytyy _tests_ hakemiston alta. Testit toteutettiin työkaluilla **Jest** & **React Test Utilities**. Testejä ei keretty montaa tekemään, lähinnä vain todentamaan automaattisen testauksen toimivuus CI/CD-putkessa.
 
 Sovelluksen backend toteutettiin NodeJS:llä ja ExpressJS:llä, joten myös backend on JavaScriptillä koodattu. Backendistä pyrittiin tekemään API tyylinen toteutus, josta meillä ei ollut aikaisempaa kokemusta. Keskustelu frontista -> bäkkiin tapahtuu **Fetch**:illä. Backendiin liittyvät koodit löytyvät filuista: _server.js_ (entry point), _routes.js_ (API endpointit) ja _passport.js_ (login). _Routes.js_ filussa piti sijaita vain API endpointit, mutta sinne päätyi myös kaikki niihin liittyvä logiikka. Tästä opittiin, että ensi kerralla nämä tulee jakaa erillisiin kontrollereihin.
 
@@ -111,8 +111,11 @@ Web-sovelluksella voidaan tehdä seuraavia toimintoja:
 		* Toistuva ruokinta (joka viikko tiettyinä päivinä, tiettyyn kellonaikaan)
 		* Kertaluontoinen ruokinta (tiettynä yhtenä päivämääränä, tiettyyn kellonaikaan)
 		* Merkintä päälle/pois
+		* Syötteen tarkistukset
 
 #### Sovelluksen näkymät
+
+Sovelluksen ulkoasu on pitkälti tehty käyttäen **Bootstrap**:ia ja siihen tehtyjä plugareita. Sovellus skaalautuu nätisti myös mobiilille.
 
 _Koti_
 [[https://github.com/DigiaMinions/Project/blob/master/images/home.png|alt=Koti]]
