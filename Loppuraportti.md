@@ -19,11 +19,7 @@ Projekti tehtiin scrumilla sprinteissä ja ryhmä kokoontui tekemään projektia
 
 Suunnitelmassa pyrittiin välttämään palvelinten käyttöä, mutta siinä ei onnistuttu sillä osa käytetyistä teknologioista vaati palvelimen toimiakseen (Grafana, Graphite, verkkosivu). 
 
-
-* Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
-*	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
-*	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
-*	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
+Projektin alkuperäinen aikataulu on nähtävissä [Aikataulu](https://github.com/DigiaMinions/Project/wiki/Aikataulu) -sivulla. Projektin tarkempi viikottainen toteuma henkilöittäin on nähtävissä [Trellossa](https://trello.com/b/u8Lv4qAp/project) ja yleisempi kuvaus [aikaisempien viikkojen edistymiset](https://github.com/DigiaMinions/Project/wiki/Aikaisempien-viikkojen-edistymiset) -sivulla. Alkuperäinen aikataulu ja aikaisempien viikkojen edistymiset lisätään liitteeksi tähän dokumenttiin.
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 
@@ -161,6 +157,7 @@ Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin asiaankuuluvall
 ### 4.2.5.	Tulos
 
 
+
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
 •	mitkä ovat projektin tulokset? 
 •	kuinka hyviä tuotokset ovat?
@@ -169,8 +166,7 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 •	jatkotoimenpiteet
 
 ## 4.3.	Arvosanaehdotukset
-* Mikä on mielestänne arvosana, jonka ansaitsemme em. kriteerien perusteella?
-* Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan (tai työhön vähäisesti osallistunut huonomman)
+**5**.
 
 # LÄHTEET
 
