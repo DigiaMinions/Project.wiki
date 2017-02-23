@@ -144,8 +144,6 @@ MySQL ER-kaavio:
 
 [[https://github.com/DigiaMinions/Project/blob/master/images/mysql-database.png|alt=MySQL ER Graph]]
 
-### 3.3	Virheidenkäsittely
-
 ## 4. Hylätyt ratkaisut
 
 Alkuperäisessä suunnitelmassa stackin visualisointityökaluna oli ajatuksena käyttää Microsoftin Power Bi:tä, mutta se osottautui kelpaamattomaksi käyttötarkoituksiimme. 
