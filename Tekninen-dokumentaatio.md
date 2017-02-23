@@ -144,6 +144,10 @@ MySQL ER-kaavio:
 
 [[https://github.com/DigiaMinions/Project/blob/master/images/mysql-database.png|alt=MySQL ER Graph]]
 
+### 3.4 Laitteen arkkitehtuuri
+
+[Kuvattu omalla sivullaan](https://github.com/DigiaMinions/Project/wiki/Raspberry-Pi-k%C3%A4ytt%C3%B6%C3%B6notto)
+
 ## 4. Hylätyt ratkaisut
 
 Alkuperäisessä suunnitelmassa stackin visualisointityökaluna oli ajatuksena käyttää Microsoftin Power Bi:tä, mutta se osottautui kelpaamattomaksi käyttötarkoituksiimme. 
