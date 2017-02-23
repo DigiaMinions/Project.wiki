@@ -1,3 +1,5 @@
+[[https://github.com/DigiaMinions/Project/blob/master/images/pipeline.png|alt=Pipeline]]
+
 CI/CD putki on toteutettu seuraavilla palikoilla:
 
 ##1. AWS CodePipeline

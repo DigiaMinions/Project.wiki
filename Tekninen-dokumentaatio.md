@@ -40,9 +40,9 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 
 ## 3. Arkkitehtuurin kuvaus
 
-### 3.1	Ohjelmisto arkkitehtuuri
+### 3.1	Ohjelmiston kokonaisarkkitehtuuri
 
-<img width="600" src="https://rawgithub.com/DigiaMinions/Project/master/FullStack-2.22-1251.svg">
+<img width="600" src="https://raw.githubusercontent.com/DigiaMinions/Project/master/images/FullStack-2.22-1251.svg">
 
 <!--
 Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
@@ -51,17 +51,89 @@ Tässä voidaan myös esittää nimeämiskäytäntöjä, viittauksia tyylioppai-
 
 Backend of the application which communicates with database is coded with php. Actual game is made with html and javascript which gets data from php interface by using ajax. -->
 
-### 3.2	Tietokanta-arkkitehtuuri
+### 3.2 Web-sovelluksen arkkitehtuuri
+
+**Tiedostorakenne**
+
+	/
+	|-- .babelrc
+	|-- package.json
+	|-- server.js
+	|-- webpack.config.js
+	`-- tests
+		| -- Home.test.js
+		| -- Schedule.test.js
+	`-- src
+		| -- index.jsx
+		| -- passport.js
+		| -- routes.js
+		`-- components
+			| -- App.jsx
+			| -- AuthPage.jsx
+			| -- CalendarComponent.jsx
+			| -- Container.jsx
+			| -- CreateScheduleComponent.jsx
+			| -- GraphComponent.jsx
+			| -- HeaderComponent.jsx
+			| -- Home.jsx
+			| -- LoginForm.jsx
+			| -- Logout.jsx
+			| -- ModalComponent.jsx
+			| -- NotFound.jsx
+			| -- OrderForm.jsx
+			| -- Schedule.jsx
+			| -- ScheduleListComponent.jsx
+			| -- ScheduleListItem.jsx
+			| -- SignUpForm.jsx
+		`-- static
+			| -- index.html
+			`-- css
+				| -- style.css
+
+**Yleistä**
+
+Web-sovelluksella voidaan tehdä seuraavia toimintoja:
+
+* Kirjautuminen / rekisteröityminen
+* Useiden laitteiden lisääminen käyttäjälle
+* Laitteen mittausdatan esittäminen graafina
+	* Esitettävän mittausdatan aikavälin määrittäminen
+* Ruokinta (heti tapahtuva) napin painalluksella
+* Anturin kalibrointi napin painalluksella
+* Automaattinen ruokinta aikataulu
+	* Aikataulun luominen ja tallentaminen laitteelle
+	* Laitteelle tallennetun aikataulun esittäminen ja muokkaaminen
+	* Aikataulu merkinnät
+		* Toistuva ruokinta (joka viikko tiettyinä päivinä, tiettyyn kellonaikaan)
+		* Kertaluontoinen ruokinta (tiettynä yhtenä päivämääränä, tiettyyn kellonaikaan)
+		* Merkintä päälle/pois
+
+**Sovelluksen näkymät**
+
+_Koti_
+[[https://github.com/DigiaMinions/Project/blob/master/images/home.png|alt=Koti]]
+
+_Aikataulu_
+[[https://github.com/DigiaMinions/Project/blob/master/images/schedule.png|alt=Aikataulu]]
+
+_Kalibrointi_
+[[https://github.com/DigiaMinions/Project/blob/master/images/calibrate.png|alt=Kalibrointi]]
+
+_Kirjautuminen_
+[[https://github.com/DigiaMinions/Project/blob/master/images/login.png|alt=Kirjautuminen]]
+
+
+### 3.3 Tietokanta-arkkitehtuuri
 
 Järjestelmässä on kaksi tietokantaa. MySQL joka on tarkoitettu käyttäjien hallintaan sekä Graphite, johon laitteiden tuottama mittausdata tallennetaan.
 
 Graphiten storage schema konfiguraatiot:
 
-[[https://github.com/DigiaMinions/Project/blob/master/graphite-database.PNG|alt=Graphite Storage Schema]]
+[[https://github.com/DigiaMinions/Project/blob/master/images/graphite-database.PNG|alt=Graphite Storage Schema]]
 
 MySQL ER-kaavio:
 
-[[https://github.com/DigiaMinions/Project/blob/master/mysql-database.png|alt=MySQL ER Graph]]
+[[https://github.com/DigiaMinions/Project/blob/master/images/mysql-database.png|alt=MySQL ER Graph]]
 
 ### 3.3	Virheidenkäsittely
 
