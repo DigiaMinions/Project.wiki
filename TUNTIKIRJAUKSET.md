@@ -32,3 +32,4 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Sami
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|22.2|6h|Dokumentointi, Testaus|
