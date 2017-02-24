@@ -104,7 +104,7 @@ Projektipäällikkö jakoi tehtäviä muille tiimin jäsenille sitä mukaa kun n
 
 Jokaisella oli tehtävää projektin alusta sen loppuun saakka ja jokainen erikoistui osaamisessaan projektin osalta. Tietoa pyrittiin jakamaan useammalle kuin yhdelle henkilölle jokaisesta osa-alueesta, jotta poissaolojen sattuessa kehitystyö ei jumiutuisi. 
 
-Tukiryhmää hyödynnettiin niukasti, sillä suurimmaksi osaksi projektiryhmällä oli selkeä näkemys siitä kuinka edetä. Projektiryhmän jäsenet osasivat tutkia ja hakea tietoa itsenäisesti silloin kun sille ilmeni tarve. Silloin kun tykiryhmää hyödynnettiin, siltä saatu apu oli asiantuntevaa ja asiallista.
+Tukiryhmää hyödynnettiin niukasti, sillä suurimmaksi osaksi projektiryhmällä oli selkeä näkemys siitä kuinka edetä. Projektiryhmän jäsenet osasivat tutkia ja hakea tietoa itsenäisesti silloin kun sille ilmeni tarve.
 
 Ryhmä raportoi kurssin ohjaajille projektin etenemisestä ja sen toimintamalleista. Ohjaajat antoivat ehdotuksia ja huomauttelivat kipukohdista joihin ryhmän tulisi paneutua.
 
@@ -141,18 +141,9 @@ Statussivuilla tiedottamisen lisäksi sidosryhmien kesken oli erillisiä tapaami
 
 Ohjaajat järjestivät satunnaisia tapaamisia, joihin projektipäällikkö osallistui ja raportoi tilanteesta. Myös tukiryhmän henkilöiden kanssa tavattiin joitain kertoja - tapaamisissa kyseltiin asiantuntevaa neuvoa ja esiteltiin senhetkisiä tuotoksia.
 
+Johtoryhmässä hoidettiin päätökset projektin suunnasta ja rajauksista. Erillisiä täysiä johtoryhmän tapaamisia ei erikseen pidetty, vaan päädyttiin hoitamaan koordinointi ketterästi keskustelemalla etänä viikottain tai tarpeen tullen. Näin vältettiin tarpeeton jähmeys toiminnassa.
 
-
-
-•	johtoryhmätyöskentely (valmistautuminen, tavoitteiden saavuttaminen, läpivienti)
-•	tehtävän kehittäminen ja rajaukset 
-•	miten tehty?
-•	kenen esityksestä ja millä tiedoilla?
-•	tukiryhmätoiminta (tiedon saaminen, asiantuntijoiden hyödyntäminen)
-•	”fiilis” ja sen syyt (jos ”alavireinen”, niin kuinka parannettu?)
-•	toisten työkiireiden huomioiminen yhteydenpidossa (ennakointi, matkat ym.)
-•	yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
-•	vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
+Eri sidosryhmien vuorovaikutus projektiryhmän kanssa näkyy projektin lopputuloksessa positiivisesti. Käytännöt eivät olleet liian jähmeitä jotta ne olisivat haitanneet projektityöskentelyä, eivätkä myöskään liian löysiä jolloin projektin suunta olisi saattanut olla epäselvä. Tapaamisten aikatauluissa kyettiin joustamaan puolin ja toisin tarpeen tullen. Aina kun tykiryhmää hyödynnettiin, siltä saatu apu oli asiantuntevaa, asiallista ja arvokasta.
 
 ### 4.2.4.	Asenne
 
@@ -161,14 +152,13 @@ Kun palautetta saatiin, se otettiin vastaan ja siihen reagoitiin asiaankuuluvall
 
 ### 4.2.5.	Tulos
 
-Projektin tulos vastaa toimeksiannon vaatimuksia, vaikka kaikkia toiveita tai optioita siinä ei kyettykkään toteuttamaan. 
+Projektin tulos vastaa toimeksiannon vaatimuksia, vaikka kaikkia projektin aikana esitettyjä toiveita tai optioita siinä ei kyettykkään toteuttamaan. Projektissa tuotettiin laite, jossa ei ole käytetty toimeksiannossa poissuljettuja teknologioita. 
 
+Kirjautunut käyttäjä voi hallinnoida omia laitteitaan pilvipalveluiden kautta ja tieto kulkee laitteiden ja pilven välillä kahteen suuntaan. Järjestelmä toteuttaa sille kaavaillun toiminnallisuuden pääpiirteittäin. Ryhmän jokainen jäsen laajensi ammatillista osaamistaan huomattavasti projektin aikana ja ryhmän koulutustasoon suhteutettuna tulos on hyvä.
 
-*	mitkä ovat projektin tulokset? 
-*	kuinka hyviä tuotokset ovat?
-*	onko projektilla ”aineettomia” tuloksia? (esim. asennemuutos)
-*	tulosten arvo organisaatiolle ja muille tahoille
-*	jatkotoimenpiteet
+Tuotosta voi laajentaa esimerkiksi karjan ruokkimiseen tai järjestelmään voi lisätä vaihtoehtoisia laitteita joissa on erityyppiset anturit.
+
+Projektissa ei keksitty pyörää uudelleen, mutta toimeksiantajalle toimitettiin tuote joka vastaa annettuja määritelmiä. Kokemuksena projekti oli äärimmäisen arvokas ryhmän jäsenille ja tulokseen ollaan tyytyväisiä.
 
 ## 4.3.	Arvosanaehdotukset
 **5**.
