@@ -30,6 +30,8 @@ Suunnitteluvaiheessa oli vapaat kädet maailmassa missä oli paljon tuntemattomi
 
 Myöhemmin, kun projektin aihe oli saanut tarkemman määrittelyn, oli vaikea aikatauluttaa projektin vaiheet tarkasti. Kellään ryhmässä ei ollut ammattimaista kokemusta projektien tekemisestä tai niiden aikatauluttamisesta. Lisähaasteita aikatauluttamiseen toivat uudet teknologiat ja niiden yhteensovittaminen, joiden aikaavievyys oli vaikea hahmottaa. Ulkopuolista konsultaatiota ei voinut myöskään järkevästi hakea, sillä käytettävät teknologiat olivat vielä siinä vaiheessa määrittelemättä - joka oli myös ryhmän tehtävä. Ongelmaan ei nähty muuta ratkaisua kuin tuottaa karkea aikataulu, josta odotetusti joustettiin ketterästi.
 
+Projektiryhmälle mainittiin myös useaan kertaan dokumentista, jossa oli listattuna teknologioita jotka olivat ennestään tuttuja toimeksiantajalle ja siten vähemmän arvokkaita heille projektissa käytettäväksi. Projektiryhmä ei koskaan saanut tai nähnyt tätä dokumenttia.
+
 ##3.2.	Ongelmat toteutuksessa
 
 ### Testit
@@ -48,7 +50,7 @@ Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkos
 Koulun verkossa tapahtui jokin virhe projektin aikana, jonka tuloksena usean koneen käyttöjärjestelmät asennettiin uudelleen ja levykkeet formatoitiin. Tietoa projektista ei onneksi kadonnut juurikaan, sillä tuotokset olivat versionhallinnassa. Ainoa kadonnut asia oli yhden virtuaalikoneen avain, josta ei koitunut ongelmia.
 
 ### Valittu stackin osa ei toteuta haluttua toiminnallisuutta (RIS12)
-Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat, mutta riski ehti toteutua monta kertaa. Lähestymistapa näkyi aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa.
+Tutkittujen teknologoiden dokumentaatioissa ei ollut helposti tai nopeasti selvitettävissä vastaisivatko ne ryhmän tarpeita tarkalleen. Erityisesti ongelmia oli stackin visualisointi- ja analysointipalikoiden sopivuus tuotteeseen, sillä haluttiin että dataa saataisiin embedattua omalle sivulle pilveen ja dokumentaatiot olivat melko karkeita kyseistä aihetta koskien. Ongelmaa lähestyttiin yrityksen ja erehdyksen kautta ja lopulta löydettiin tarkoitukseen sopivat teknologiat, mutta riski ehti toteutua monta kertaa. Lähestymistapa näkyi aikataulussa pysymisessä, sillä ryhmä testasi useita vaihtoehtoja. Lopulta päädyttiin käyttämään Graphitea ja Grafanaa, sillä ne olivat ainoat löydetyt teknologiat joilla haluttu toiminnallisuus onnistuttiin toteuttamaan.
 
 # 4.	YHTEENVETO
 Ryhmä näki projektin onnistuneena vaikeuksista huolimatta. Lopullinen tuotos tekee sen mitä luvattiin ja sen toteutuksessa on käytetty uudempia teknologioita.
