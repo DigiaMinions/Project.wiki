@@ -92,13 +92,18 @@ Kun ohjelmisto on ajettu ensimmäisen kerran ja kaikki tarvittava on noudettu ja
 		| -- createcert.py
 		| -- FeederProgram.py
 		| -- HX711.py
+                | -- HX711.pyc
 		| -- idconf.py
+                | -- idconf.pyc
+                | -- init.sh
 		| -- JSONMaker.py
+		| -- JSONMaker.pyc
+		| -- offset.dat
 		| -- schedule.dat
 		| -- schedule_fedtoday.dat
 		| -- start.sh
-		| -- init.sh
 		| -- todaysnumber.dat
+                `-- update
 		`-- cert
 			| -- laitekohtainen.crt
 			| -- laitekohtainen.pem.key
