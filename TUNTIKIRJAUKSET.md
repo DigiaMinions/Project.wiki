@@ -4,7 +4,9 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-
+|22.2|4h|Loppuraportti|
+|23.2|4h|Loppuraportti|
+|24.2|4h|Loppuraportti|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
