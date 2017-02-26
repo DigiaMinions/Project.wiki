@@ -11,10 +11,10 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|20.2|7h||
-|21.2|4h||
-|22.2|5h||
-|23.2|7h||
+|20.2|7h|Integrointi, Raspberryn softa|
+|21.2|4h|Dokumentointi|
+|22.2|5h|Integrointi, Regressiokorjaukset|
+|23.2|7h|Viimeistely|
 
 
 
