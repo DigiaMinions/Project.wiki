@@ -146,7 +146,64 @@ MySQL ER-kaavio:
 
 ### 3.4 Laitteen arkkitehtuuri
 
-[Kuvattu omalla sivullaan](https://github.com/DigiaMinions/Project/wiki/Raspberry-Pi-k%C3%A4ytt%C3%B6%C3%B6notto)
+Laitteen käyttöönotto kuvattu omalla sivullaan:
+[Wiki / Raspberry Pi käyttöönotto](https://github.com/DigiaMinions/Project/wiki/Raspberry-Pi-k%C3%A4ytt%C3%B6%C3%B6notto)
+
+#### Tiedostorakenne
+
+	/
+	|-- root-CA.crt
+	`-- aws-iot-sdk
+	`-- feeder
+		| -- createcert.py
+		| -- FeederProgram.py
+		| -- HX711.py
+                | -- HX711.pyc
+		| -- idconf.py
+                | -- idconf.pyc
+                | -- init.sh
+		| -- JSONMaker.py
+		| -- JSONMaker.pyc
+		| -- offset.dat
+		| -- schedule.dat
+		| -- schedule_fedtoday.dat
+		| -- start.sh
+		| -- todaysnumber.dat
+                `-- update
+		`-- cert
+			| -- laitekohtainen.crt
+			| -- laitekohtainen.pem.key
+			| -- laitekohtainen.pem.key
+			`-- default
+		`-- PIGPIO
+			|-- ...
+
+Laitteen ohjelmisto on kirjoitettu Pythonilla (versio 2.7) ja ohjelmiston käynnistykseen vaadittavat toiminnallisuudet Bash-scriptilla.
+
+#### Yleistä
+
+Laite sisältää seuraavat toiminnallisuudet:
+ - start.sh
+     - Internet-yhteyden tarkistus ja odotus
+     - Päivitysten saatavuus ja asennus
+     - AWS IoT Root CA -sertifikaatin löytyminen ja nouto
+     - AWS IoT SDK:n nouto ja asennus
+     - PiGPIO -kirjaston löytyminen ja asennus, daemonin käynnistys
+     - HX711 AD-muuntimen kirjaston löytyminen ja asennus
+     - Apache Subversion löytymisen tarkistus ja asennus
+     - Tarkistus, onko laitekohtaiset sertifikaatit luotu AWS IoT:ia varten. Jos ei, ajaa createcert.py:n, muuten tai tämän jälkeen ajaa FeederProgram.py:n
+ - createcert.py
+     - Identifioi laitteen MAC:n perusteella käyttäjän rekisteröintiä varten
+     - Pyytää oletussertifikaateilla laitekohtaisia sertifikaateja AWS IoT:sta
+     - Vastauksen saavuttua tallentaa uudet sertifikaatit ja tuhoaa oletussertifikaatit
+     - Luo laitteelle yksilöivän ID:n uusien sertifikaatien perusteella
+ - FeederProgram.py
+     - Rekisteröityy yksilöidysti AWS IoTiin
+     - Mittausdatan keruu painoanturilta ja lähetys tietokantaan
+     - Painoanturin kalibrointi ja kalibroinnin kuittaus käyttäjän pyynnöstä
+     - Aikataulujen vastaanotto, tallennus ja vastaanoton kuittaus käyttäjältä
+     - Laitteeseen tallennetun aikataulun palautus käyttäjälle
+     - Välitön ruokinta ja ruokinnan kuittaus käyttäjän pyynnöstä
 
 ## 4. Hylätyt ratkaisut
 
