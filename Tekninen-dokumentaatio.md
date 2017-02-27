@@ -215,4 +215,4 @@ Suunitelmissa oli myös kameran käyttöönotto, jossa käyttäjä voisi reaalia
 
 ## 6. Jäljelle jääneet ongelmakohdat
 
-Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle.
+Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle siten, että video kulkisi AWS IoT:n kautta tai loppukäyttäjän ei tarvitsisi muuttaa palomuurin asetuksia
