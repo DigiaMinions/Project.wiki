@@ -64,8 +64,11 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |14.2|7h|Automatisoitu certien haku|
 |15.2|6,5h|Esittely, testaus|
 |16.2|5,5h|Loppudokumentaatio|
+|22.2|4h|Loppuraportti|
+|23.2|4h|Loppuraportti|
+|24.2|4h|Loppuraportti|
 
-Yhteensä 239,5h
+Yhteensä 252,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -108,8 +111,12 @@ Yhteensä 239,5h
 |15.2|6h|Certifikaatien automointi Raspberryn päähän, testaus, projektin demoaminen|
 |16.2|5h|Raspberryn käynnistysautomatisaatio ja koodaus|
 |17.2|4,5h|Virhesietoisuuden parantelua, kuittaukset toiminnoista takaisin käyttäjälle, dokumentointi, scripti automaattisen käynnistyksen luomiselle uuteen Raspberry Pi:hin|
+|20.2|7h|Integrointi, Raspberryn softa|
+|21.2|4h|Dokumentointi|
+|22.2|5h|Integrointi, Regressiokorjaukset|
+|23.2|7h|Viimeistely|
 
-Yheensä 223h
+Yheensä 246h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -149,8 +156,12 @@ Yheensä 223h
 |15.2|4h|Demoilua, testailua, fiksailua|
 |16.2|6h|Aikataulun tallennuksen kuittaus, quick ranget|
 |17.2|5h|Kuittaukset käyttäjälle eri toiminnoista|
+|20.2|4h|Yksikkötestit|
+|21.2|8h|Testaus, CodeDeploy/CodeBuild tunkkaus|
+|22.2|8.5h|Testaus, debuggaus, dokumentointi|
+|23.2|8h|Viimeistely, dokumentointi|
 
-Yhteensä 190,5h
+Yhteensä 219h
 
 ## Marko
 |Milloin|Paljonko|Mitä|
@@ -221,5 +232,6 @@ Yhteensä 200h
 |13.2|7h|Versionhallinnan fiksailua, cloudformationin päivittelyä|
 |15.2|6h|Teknistä dokumentointia, projektin demoaminen|
 |16.2|4h|Teknistä dokumentointia, cloudformationin päivittelyä|
+|22.2|6h|Dokumentointi, Testaus|
 
-Yhteensä 141h
+Yhteensä 147h
