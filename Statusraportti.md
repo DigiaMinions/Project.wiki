@@ -4,26 +4,23 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 #Tiimin yleistilanne
 
-Viimeistellään versiota 1.0
+Odotellaan esittelyä.
 
 ## Viikon tavoite
 
-- Tuottaa loput loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
-- Automatisoida stackin pystytys
-- Tehdä yksinkertaisia testejä deployment-chainiin
-- Hioa pahimpia purkkaratkaisuja pois
+- Varmistaa että kaikki toimii.
 
 ## Edistymisiä tällä viikolla
 - Ei ole.
 
 ## Ongelmia
-- Yksikkötestit eivät toimi. Reactin bindaus ongelmana.
+- Ei ole.
 
 ## Esteitä
 - Ei ole.
 
 ## Avoimia kysymyksiä
-- Mikä on vaihtoehtoinen lähestymistapa this.bindille reactissa
+- Ei ole.
 
 # Katselmoinnit
 
@@ -45,12 +42,12 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Projektisuunnitelma|Tehty|16.12|Petri Rosenström|Janne Möttölä|
 |Projektisopimus|Tehty ja allekirjoitettu|16.12|Petri Rosenström|Janne Möttölä|
 |Aikataulu|Alustava versio tehty|16.12|Petri Rosenström|Janne Möttölä|
-|Vaatimusmäärittely|Alustava versio tehty|16.12|Petri Rosenström|Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
+|Vaatimusmäärittely|Tehty|16.12|Petri Rosenström|Miika Avela, Sami Autio, Marko Leppälahti, Aleksi Vuorela|
 |Riskienhallintasuunnitelma|Tehty|16.12|Petri Rosenström|Marko Leppälahti|
 |Analyysi|Tehty|16.12|Petri Rosenström|Aleksi Vuorela|
 |Testaussuunnitelma|Tehty|16.12|Petri Rosenström|Aleksi Vuorela, Sami Autio|
-|Lähdekoodi|Tulossa|||Kaikki|
-|Tekninen dokumentaatio|Tulossa|||TBA|
-|Käyttöohje|Tulossa|||TBA|
+|Lähdekoodi|Tehty|||Kaikki|
+|Tekninen dokumentaatio|Tehty|||Kaikki|
+|Käyttöohje|Tehty|||Kaikki|
 |Oppimispäiväkirja|Tulossa|||Henkilökohtainen|
 
