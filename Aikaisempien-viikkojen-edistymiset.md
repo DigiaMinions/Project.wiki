@@ -97,3 +97,10 @@
 - Uuden laitteen automatisoitu sertifiointi
 - Raspi kuittaa käyttäjälle onko lähetetty aikataulu vastaanotettu onnistuneesti
 - Tavattu toimeksiantajan edustajan kanssa ja esitelty projektia
+
+## Viikko 8
+
+- Tuottaa loput loppudokumentaatiosta, teknisestä dokumentaatiosta ja ohjeista
+- Automatisoida stackin pystytys
+- Tehdä yksinkertaisia testejä deployment-chainiin
+- Hioa pahimpia purkkaratkaisuja pois
