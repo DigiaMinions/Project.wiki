@@ -4,6 +4,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|1.3|5h|Cloudformationin fiksailua|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
