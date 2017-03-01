@@ -18,6 +18,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Marko
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|1.3|8h|Cloudformationin fiksailua ja testausta|
 
 
 ## Sami
