@@ -10,7 +10,7 @@ Dokumentaatio on tarkoitettu kaikille, jotka ovat kiinnostuneet tuotetun POC:in 
 
 ### 1.2	Tuote ja ympäristö
 
-Päätarkoitus projektissa oli etsiä ja testata jokin TICK -stackille vaihtoehtoinen mahdollinen stack kokonaisuus IOT (Internet of things) järjestelmille.
+Päätarkoitus projektissa oli etsiä ja testata vaihtoehtoinen stack kokonaisuus IOT (Internet of things) järjestelmille.
 
 Järjestelmällä on selainkäyttöliittymä, josta käyttäjät voivat nähdä ja hallita omia laitteitaan.
 
@@ -24,6 +24,8 @@ POC:in aiheeksi valittiin järjestelmä, joka mahdollistaa lemmikkien ruokintaan
 
 ### 2.1	Laiteympäristö
 
+???????
+
 ### 2.2	Ohjelmistoympäristö
 
 Järjestelmä on toteutettu AWS (Amazon Web Services) pilvipalvelun päälle.
@@ -33,6 +35,7 @@ Stackin komponentteja ovat:
 * Graphite
 * Grafana
 * Nodejs / React
+* MySQL
 
 ### 2.3	Tärkeimmät reunaehdot
 
@@ -43,13 +46,6 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 ### 3.1	Kokonaisarkkitehtuuri
 
 <img width="600" src="https://rawgit.com/DigiaMinions/Project/master/images/FullStack-2.22-1251.svg">
-
-<!--
-Tässä kohdassa esitetään yksityiskohtaisesti ohjelmiston jako osajärjes-telmiin, ohjelmiin, prosesseihin, moduuleihin, pakkauksiin ja/tai luok-kiin. Lisäksi kuvataan moduulinen välistä kommunikointia esimerkiksi tapahtumasekvenssikaavioiden avulla.
-Moduuleista erotellaan "valmisosat", eli muualta sellaisenaan tai muo-katen napatut osat. Nämä seikat voi kuvata esim. moduulikaaviossa erilaisilla korostuskeinoilla.  
-Tässä voidaan myös esittää nimeämiskäytäntöjä, viittauksia tyylioppai-siin yms. kaikkien moduulien toteutukseen liittyviä asioita. 
-
-Backend of the application which communicates with database is coded with php. Actual game is made with html and javascript which gets data from php interface by using ajax. -->
 
 ### 3.2 Web-sovelluksen arkkitehtuuri
 
@@ -92,7 +88,7 @@ Backend of the application which communicates with database is coded with php. A
 
 Sovelluksen frontti on tehty **React**:illa, joka käyttää komponenttipohjaista järjestelmää. Frontin entry pointtina toimii _index.jsx_, jossa tapahtuu myös reititys **React Router**:illa. Kaikki komponentit löytyvät _components_ hakemiston alta. Jokunen fronttiin liittyvä testi löytyy _tests_ hakemiston alta. Testit toteutettiin työkaluilla **Jest** & **React Test Utilities**. Testejä ei keretty montaa tekemään, lähinnä vain todentamaan automaattisen testauksen toimivuus CI/CD-putkessa.
 
-Sovelluksen backend toteutettiin NodeJS:llä ja ExpressJS:llä, joten myös backend on JavaScriptillä koodattu. Backendistä pyrittiin tekemään API tyylinen toteutus, josta meillä ei ollut aikaisempaa kokemusta. Keskustelu frontista -> bäkkiin tapahtuu **Fetch**:illä. Backend käyttää passporttia kirjautumiseen, johon löytyy kattavat dokumentaatiot passportin omilta sivuilta. Backendiin liittyvät koodit löytyvät filuista: _server.js_ (entry point), _routes.js_ (API endpointit) ja _passport.js_ (login). _Routes.js_ filussa piti sijaita vain API endpointit, mutta sinne päätyi myös kaikki niihin liittyvä logiikka. Tästä opittiin, että ensi kerralla nämä tulee jakaa erillisiin kontrollereihin.
+Sovelluksen backend toteutettiin NodeJS:llä ja ExpressJS:llä, joten myös backend on JavaScriptillä koodattu. Backendistä pyrittiin tekemään API tyylinen toteutus, josta meillä ei ollut aikaisempaa kokemusta. Keskustelu frontista -> bäkkiin tapahtuu **Fetch**:illä. Backend käyttää **Passport**ia käyttäjän kirjautumiseen, johon löytyy kattavat dokumentaatiot passportin omilta sivuilta. Backendiin liittyvät koodit löytyvät filuista: _server.js_ (entry point), _routes.js_ (API endpointit) ja _passport.js_ (login). _Routes.js_ filussa piti sijaita vain API endpointit, mutta sinne päätyi myös kaikki niihin liittyvä logiikka. Tästä opittiin, että ensi kerralla nämä tulee jakaa erillisiin kontrollereihin.
 
 #### Yleistä
 
