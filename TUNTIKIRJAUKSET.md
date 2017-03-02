@@ -9,6 +9,8 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 ## Miika
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
+|27.2|1h|Dokumentointia|
+|3.2|xh|Dokumentointia|
 
 
 ## Aleksi
