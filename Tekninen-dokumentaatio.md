@@ -24,7 +24,10 @@ POC:in aiheeksi valittiin järjestelmä, joka mahdollistaa lemmikkien ruokintaan
 
 ### 2.1	Laiteympäristö
 
-???????
+Fyysinen laite, mikä hoitaa ruokinnan ja mittauksen, sai keskusyksikökseen Raspberry Pi 3 Model B:n.
+Tähän on rakennettu mittaustaso, minkä sisällä mittauksesta ja datanvälityksestä Raspberry Pi:lle vastaa 1KG Scale Load Cell Weight Sensor ja HX711 24bit AD Module. Ruoansyöttöön on käytetty servoja PowerHD HD 6001MG ja HD 9001MG. 
+
+Laitteiston teline on suunniteltu Autodesk 123D Designilla ja toteutettu Felix 2.0 3d-tulostimella.
 
 ### 2.2	Ohjelmistoympäristö
 
