@@ -66,11 +66,8 @@ Käytetyistä työkaluista trello jäi melko pienelle huomiolle tiimin muiden j�
 
 Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
 #### Miika Avela
-Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suurimpana positiivisena yllätyksenä tuli vastaan AWS IoTin ja Lambdan helppokäyttöys sekä edullisuus mietittäessä omia tulevaisuuden projekteja. Myös AWSn palveluiden tietoturva kävi tutuksi, mitä haluaisin silti jatkossa opiskella enemmän ymmärtääkseni rooleista ja policyista paremmin.
-...
+Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suurimpana positiivisena yllätyksenä tuli vastaan AWS IoTin ja Lambdan helppokäyttöys sekä edullisuus mietittäessä omia tulevaisuuden projekteja. Opin ulkoisten palveluiden, kuten tässä projektissa Github, yhdistämisestä AWS:n palveluihin SNS viestien ja AWS Lambdan avulla. Myös AWSn palveluiden tietoturva kävi tutuksi, mihin haluaisin silti jatkossa keskittyä enemmän ymmärtääkseni rooleista ja policyista paremmin. Suurimman osan projektista keskityin laitepuoleen ja laitteen väliseen kommunikaatioon AWS IoTin, tietokannan ja loppukäyttäjän välillä. Laitepuolella uusina aiheina opin Bash-skriptauksen, rautatason laitteiden välisen kommunikoinnin, sekä laajensin näkemystäni hyvästä ohjelmointitavasta Pythonilla. Tämä aiheutti kuitenkin muunmuassa sen, etten juuri ymmärrä React-toteutuksesta. Huomasin kuitenkin Reactin valtavan merkityksen ja aion paneutua tähän enemmän vapaa-aikanani.
 
-* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
-* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
 #### Aleksi Vuorela
 <!-- * Opitut asiat esim. henkilöittäin ja/tai vaiheittain -->
