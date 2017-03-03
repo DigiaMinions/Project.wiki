@@ -152,6 +152,8 @@ MySQL ER-kaavio:
 Laitteen käyttöönotto kuvattu omalla sivullaan:
 [Wiki / Raspberry Pi käyttöönotto](https://github.com/DigiaMinions/Project/wiki/Raspberry-Pi-k%C3%A4ytt%C3%B6%C3%B6notto)
 
+![Laite](https://github.com/DigiaMinions/Project/blob/master/images/device_01.jpg)
+
 #### Tiedostorakenne
 
 	/
