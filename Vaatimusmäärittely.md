@@ -100,11 +100,11 @@ Tuotteen ohjelmiston osa-alueita
 ## Prototyyppi
 
 ### Fyysisen tuotteen prototyyppi
-![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/vaatimusmaarittely_01.jpg)
+![laitteen suunnitelma](https://github.com/DigiaMinions/Project/blob/master/images/device3D_01.jpg)
 
 ### Softan rakenteen prototyyppi
-Softa-arkkitehtuuri v0.41
-![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/architechture_v4.jpg)
+Softa-arkkitehtuuri v0.51
+![](https://raw.githubusercontent.com/DigiaMinions/Project/master/images/architechture_v5.jpg)
 
 ## Yhteyshenkilö
 Petri Rosenström, Digia Finland Oyj
