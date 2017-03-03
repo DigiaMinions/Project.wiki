@@ -163,5 +163,5 @@ Ryhmä toimitti mitä vaadittiin.
 
 # LIITTEET
 
-Alkuperäinen aikataulu
-Akaisempien viikkojen edistymiset
+- Alkuperäinen aikataulu
+- Aikaisempien viikkojen edistymiset
