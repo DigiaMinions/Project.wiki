@@ -61,31 +61,28 @@ Jokainen ryhmässä oppi uusia asioita projektin aikana ja kehittyi ammatillises
 ### Ryhmän jäsenten ajatuksia projektista ja opituista asioista
 
 #### Janne Möttölä
-Scrum oli hyvä toimintamalli projektille, sillä tarve ketterälle kehitykselle ilmeni melko nopeasti. 
-Käytetyistä työkaluista trello jäi melko pienelle huomiolle tiimin muiden jäsenten keskuudessa, sillä tehtävänjakoa suoritettiin suullisesti. Projektin vetäjänä olisi pitänyt hyödyntää trello paremmin ja ohjata tiimin jäsenet sinne katsomaan omat tehtävänsä, jolloin tehtävänantojen hallinnointi olisi keskitetty sinne, eikä olisi tarvinnut erikseen suullisesti ohjeistaa tiimin jäseniä trellon hallinnoinnin lisäksi.
+Scrum oli hyvä toimintamalli projektille, sillä tarve ketterälle kehitykselle ilmeni melko nopeasti.
+Keskeisimpiä oppeja minulle oli tehtävänjaon yhteen paikkaan keskittämisen tärkeys, ReactJS ja pitkä lista amazonin pilvipalveluita. Ennen projektin alkua käytetyt teknologiat olivat suurimmaksi osaksi tuntemattomia, mutta ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa. Eritoten Lambda oli tervetullut tuttavuus konseptitasolla ja ReactJS huomattava edistysaskel verrattuna ensin koulussa oppimaani html/javascript/ajax/php -pakettiin.
 
-Amazonin pilvipalvelut tulivat uutena tuttavuutena ReactJS:n ohella, joissa oli paljon opiskeltavaa. Ne tulivat tutuiksi projektin aikana melko hyvin ja oppi menee varmasti käyttöön tulevaisuudessa.
+Kurssi oli kaikenkaikkiaan erittäin arvokas kokemus, sillä sen aikana opin uudempia web- ja IoT-teknologioita käytännössä kahden kurssin edestä. Projektin aikana vahvistin myös työrutiinejani ja sain paljon paremman kosketuksen oikeaan työelämään ja asiakasrajapintana toimimiseen.
+
 #### Miika Avela
 Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suurimpana positiivisena yllätyksenä tuli vastaan AWS IoTin ja Lambdan helppokäyttöys sekä edullisuus mietittäessä omia tulevaisuuden projekteja. Opin ulkoisten palveluiden, kuten tässä projektissa Github, yhdistämisestä AWS:n palveluihin SNS viestien ja AWS Lambdan avulla. Myös AWSn palveluiden tietoturva kävi tutuksi, mihin haluaisin silti jatkossa keskittyä enemmän ymmärtääkseni rooleista ja policyista paremmin. Suurimman osan projektista keskityin laitepuoleen ja laitteen väliseen kommunikaatioon AWS IoTin, tietokannan ja loppukäyttäjän välillä. Laitepuolella uusina aiheina opin Bash-skriptauksen, rautatason laitteiden välisen kommunikoinnin, sekä laajensin näkemystäni hyvästä ohjelmointitavasta Pythonilla. Tämä aiheutti kuitenkin muunmuassa sen, etten juuri ymmärrä React-toteutuksesta. Huomasin kuitenkin Reactin valtavan merkityksen ja aion paneutua tähän enemmän vapaa-aikanani.
 
 
 #### Aleksi Vuorela
-<!-- * Opitut asiat esim. henkilöittäin ja/tai vaiheittain -->
 Projektin suurin oppi minulle oli React. Kuulin sen olevan kova sana tällä hetkellä frontin työstämiseen ja halusin oppia sen käytön projektin aikana. Ehdotin Petrille sen käyttöä projektissa, ja hän sai järkättyä katselmoinnin Digian fronttiarkkarin kanssa, josta oli valtavasti apua. Tykästyin Reactiin ja sain jopa työpaikan React hommien parista. Reactin opiskelun yhteydessä opin myös paljon JavaScript ohjelmointiin liittyviä asioita (ES6, Babel, Webpack). JavaScript on webdevauksessa valtavassa asemassa tällä hetkellä, ja onkin kummallista, ettei sitä ole opetettu koulun aikana juuri yhtään.
 
 Muita tärkeitä oppeja projektin aikana olivat API tyylisen backend toteutuksen tekeminen (NodeJS/ExpressJS) ja sen kanssa keskustelu frontista Fetchillä. AWS:n palveluista minulla ei ollut myöskään mitään käsitystä entuudestaan. Niistä työskentelin eniten EC2 virtuaalikoneen ja CI/CD-putken (AWS CodePipeline, Github, AWS CodeBuild, AWS CodeDeploy) kanssa. Yhteenvetona voin sanoa, että opin projektin aikana paljon enemmän kuin millään tavallisella kurssilla (ja mielekkäitä, kuuminta huutoa olevia asioita!).
 
-<!-- * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises) -->
 Työskentelytapoina/työkaluina olivat kovassa käytössä vanhat tutut ja hyväksi todetut Scrum & Slack.
 
 #### Marko Leppälahti
-* Amazonin pilvipalvelusta oli hiukan kokemusta AWS IoT rajapinnan ja lambdan osalta ennen projektin alkua. Projektin edetessä näistäkin kuitenkin pääsi oppimaan uutta etenkin tietoturvan kannalta. AWS:n IAM rooleihin olisi ollut mukava ehtiä tutustua vähän syvällisemmin, koska niihin ehtisi tutustua projektin aikana vain vähäisimmän tarvittavan määrän, jolla kaikki tarvittava saatiin toimimaan. Uudet tuttavuudet projektissa olivat Cloudformation ja Codebuild. Molemmat näistä ovat erittäin käytännöllisiä työkaluja ja Cloudformationia tulen varmasti käyttämään myös tulevaisuudessa.
-* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
+Amazonin pilvipalvelusta oli hiukan kokemusta AWS IoT rajapinnan ja lambdan osalta ennen projektin alkua. Projektin edetessä näistäkin kuitenkin pääsi oppimaan uutta etenkin tietoturvan kannalta. AWS:n IAM rooleihin olisi ollut mukava ehtiä tutustua vähän syvällisemmin, koska niihin ehtisi tutustua projektin aikana vain vähäisimmän tarvittavan määrän, jolla kaikki tarvittava saatiin toimimaan. Uudet tuttavuudet projektissa olivat Cloudformation ja Codebuild. Molemmat näistä ovat erittäin käytännöllisiä työkaluja ja Cloudformationia tulen varmasti käyttämään myös tulevaisuudessa.
 
 #### Sami Autio
-<!-- * Opitut asiat esim. henkilöittäin ja/tai vaiheittain -->
 Oppimista kertyi AWS:n eri palveluista, sekä niiden integroimisesta yhteen. Stackissa oli myös oikeastaan kaikki käytössä olleet palikat semmoisia, joita ei ollut aikaisemmin tullut käytettyä. Graphite/Carbon tietokantanaan on jo hyvin erilainen verratuna ennestään tutumpiin SQL-kantoihin, joten semmoistakin oli ihan mukava päästä pystyttämään ja kokeilemaan. React oli myös kiinnostusta herättävä, vaikken itse loppupelissä siihen tullut juuri koskeneeksikaan. Mahdollisesti tulevaisuudessa tulee sitä harkittua toisen projektin kohdalla.
-<!-- * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises) -->
+
 Työskentely oli aluksi hyvinkin yhteneväistä ryhmässä olleiden kanssa, kunnes alkuperäiset suunnitelmat muuttuivat ja homma muuttui hyvinkin ketteräksi. Siinä pisteessä ehkä jokaiselle alkoi muodostumaan oma alue toteutuksessa, jota sitten alkoi itsenäisemmin viemään eteenpäin. Itse pyrin silti aikalailla pyörimään vähän jokaisen tontilla ihmettelemässä ja kyselemässä, jotta oppisin vähän niistäkin asioista sekä siksi, että kokonaiskuva pysyisi paremmin ainakin itselläni kasassa.
 
 Työvälineistä tussitaulu osoittautui aika tärkeäksi työvälineeksi, kun kokonaiskuvaa, integrointeja sekä visioita pyrittiin selventämään tiimin kesken. Keskusteluväylänä käytössämme oli Slack sekä Whatsapp, joista varsinkin Slack tuntui erittäin kätevältä, kun sieltä saavutti myös asiakkaan päästä väkeä tarvittaessa. Whatsapp oli lähennä kiireellisempien viestien läpi menemisen varmistamiseksi, jos jollakulla Slack ei ollut niin nopeasti saatavilla. Käytössä oli myös Trello tiketteineen, josta oli apua vaihtelevasti.
