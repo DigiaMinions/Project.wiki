@@ -91,7 +91,11 @@ Tärkein reunaehto stackille oli, ettei se saanut sisältää samoja komponentte
 
 Sovelluksen frontti on tehty **React**:illa, joka käyttää komponenttipohjaista järjestelmää. Frontin entry pointtina toimii _index.jsx_, jossa tapahtuu myös reititys **React Router**:illa. Kaikki komponentit löytyvät _components_ hakemiston alta. Jokunen fronttiin liittyvä testi löytyy _tests_ hakemiston alta. Testit toteutettiin työkaluilla **Jest** & **React Test Utilities**. Testejä ei keretty montaa tekemään, lähinnä vain todentamaan automaattisen testauksen toimivuus CI/CD-putkessa.
 
-Sovelluksen backend toteutettiin NodeJS:llä ja ExpressJS:llä, joten myös backend on JavaScriptillä koodattu. Backendistä pyrittiin tekemään API tyylinen toteutus, josta meillä ei ollut aikaisempaa kokemusta. Keskustelu frontista -> bäkkiin tapahtuu **Fetch**:illä. Backend käyttää **Passport**ia käyttäjän kirjautumiseen, johon löytyy kattavat dokumentaatiot passportin omilta sivuilta. Backendiin liittyvät koodit löytyvät filuista: _server.js_ (entry point), _routes.js_ (API endpointit) ja _passport.js_ (login). _Routes.js_ filussa piti sijaita vain API endpointit, mutta sinne päätyi myös kaikki niihin liittyvä logiikka. Tästä opittiin, että ensi kerralla nämä tulee jakaa erillisiin kontrollereihin.
+Sovelluksen backend toteutettiin NodeJS:llä ja ExpressJS:llä, joten myös backend on JavaScriptillä koodattu. Backendistä pyrittiin tekemään API tyylinen toteutus, josta meillä ei ollut aikaisempaa kokemusta. Keskustelu frontista -> bäkkiin tapahtuu **Fetch**:illä. Backend käyttää **Passport**ia käyttäjän kirjautumiseen, johon löytyy kattavat dokumentaatiot passportin omilta sivuilta. Backendiin liittyvät koodit löytyvät filuista: _server.js_ (entry point), _routes.js_ (API endpointit) ja _passport.js_ (login). _Routes.js_ filussa piti sijaita vain API endpointit, mutta sinne päätyi myös kaikki niihin liittyvä logiikka.
+
+#### Pystytys
+
+Stackin saa cloudformationilla pystyyn, mutta kaikkia konfiguraatioita ja sidonnaisuuksia ei kyetty asettamaan automoidusti. RDS:lle generoituu aina uusi endpoint, joka täytyy vaihtaa webserverin environment fileen jotta server.js toimii.
 
 #### Yleistä
 
