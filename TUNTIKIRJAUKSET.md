@@ -5,6 +5,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |1.3|5h|Cloudformationin fiksailua|
+|2.3|3h|Cloudformationin testailua|
 
 ## Miika
 |Milloin|Paljonko|Mitä|
