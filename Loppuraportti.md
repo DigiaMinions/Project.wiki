@@ -159,6 +159,9 @@ Projektissa ei keksitty pyörää uudelleen, mutta toimeksiantajalle toimitettii
 ## 4.3.	Arvosanaehdotukset
 **5**.
 
-# LÄHTEET
+Ryhmä toimitti mitä vaadittiin.
 
 # LIITTEET
+
+Alkuperäinen aikataulu
+Akaisempien viikkojen edistymiset
