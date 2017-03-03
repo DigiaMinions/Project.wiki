@@ -85,6 +85,7 @@ Tuotteen ohjelmiston osa-alueita
 * Lemmikkieläimen läsnäolon havainnointi(?)
 * Videokuva ruokakulholta(?)
 * Ruoankulutuksen tilastointi ja seuranta
+* Käyttäjän komentojen vastaanoton kuittaus
 
 
 ## Käyttötapaukset
