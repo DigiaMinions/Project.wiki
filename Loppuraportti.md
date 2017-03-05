@@ -68,6 +68,7 @@ Kurssi oli kaikenkaikkiaan erittäin arvokas kokemus, sillä sen aikana opin uud
 
 #### Miika Avela
 Kokemus Amazonin palveluista ennen projektin alkua oli täysin olematon ja suurimpana positiivisena yllätyksenä tuli vastaan AWS IoTin ja Lambdan helppokäyttöys sekä edullisuus mietittäessä omia tulevaisuuden projekteja. Opin ulkoisten palveluiden, kuten tässä projektissa Github, yhdistämisestä AWS:n palveluihin SNS viestien ja AWS Lambdan avulla. Myös AWSn palveluiden tietoturva kävi tutuksi, mihin haluaisin silti jatkossa keskittyä enemmän ymmärtääkseni rooleista ja policyista paremmin. Suurimman osan projektista keskityin laitepuoleen ja laitteen väliseen kommunikaatioon AWS IoTin, tietokannan ja loppukäyttäjän välillä. Laitepuolella uusina aiheina opin Bash-skriptauksen, rautatason laitteiden välisen kommunikoinnin, sekä laajensin näkemystäni hyvästä ohjelmointitavasta Pythonilla. Tämä aiheutti kuitenkin muunmuassa sen, etten juuri ymmärrä React-toteutuksesta. Huomasin kuitenkin Reactin valtavan merkityksen ja aion paneutua tähän enemmän vapaa-aikanani.
+Uutena hyvänä tuttavuutena tuli NoSQL-tietokanta, kun kaikki aiempi kokemus on vain MySQL-pohjaista. Kävin myös läpi suuren määrän erilaisia työkaluvaihtoehtoja datan visualisoinnille NoSQL-tietokannasta ja selvitin tapoja visualisoidun datan embeddaukselle toisaalle.
 
 
 #### Aleksi Vuorela
