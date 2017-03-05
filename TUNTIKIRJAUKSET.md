@@ -11,7 +11,7 @@ Nämä siirretään maanantaisin Resurssit ja työtunnit -sivulle.
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
 |27.2|1h|Dokumentointia|
-|3.2|xh|Dokumentointia|
+|3.2|2h|Dokumentointia|
 
 
 ## Aleksi
