@@ -67,8 +67,9 @@ Tehdyn työn tekijä, kohde, päivämäärä ja kesto
 |22.2|4h|Loppuraportti|
 |23.2|4h|Loppuraportti|
 |24.2|4h|Loppuraportti|
-
-Yhteensä 252,5h
+|1.3|5h|Cloudformationin fiksailua|
+|2.3|3h|Cloudformationin testailua|
+Yhteensä 260,5h
 
 ## Miika
 |Milloin|Paljonko|Mitä|
@@ -115,8 +116,9 @@ Yhteensä 252,5h
 |21.2|4h|Dokumentointi|
 |22.2|5h|Integrointi, Regressiokorjaukset|
 |23.2|7h|Viimeistely|
-
-Yheensä 246h
+|27.2|1h|Dokumentointia|
+|3.2|2h|Dokumentointia|
+Yheensä 249h
 
 ## Aleksi
 |Milloin|Paljonko|Mitä|
@@ -198,8 +200,8 @@ Yhteensä 219h
 |13.2|6h|Versionhallintakorjailua|
 |14.2|6h|certien automatisointi ja id mysliin|
 |15.2|7h|Esittely, testaus|
-
-Yhteensä 200h
+|1.3|8h|Cloudformationin fiksailua ja testausta|
+Yhteensä 208h
 
 ## Sami
 |Milloin|Paljonko|Mitä|
