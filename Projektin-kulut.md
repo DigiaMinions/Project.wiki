@@ -85,7 +85,7 @@
 - Hankinnat, kulut ja työt tähän saakka 90€ + 1048,5h * 50€ = **52515€**
 
 
-# AWS kulut
+## AWS kulut
 
 - Tammikuu 12.21€
 - Helmikuu 15.50€
