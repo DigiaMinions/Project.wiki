@@ -104,3 +104,7 @@
 - Automatisoida stackin pystytys
 - Tehdä yksinkertaisia testejä deployment-chainiin
 - Hioa pahimpia purkkaratkaisuja pois
+
+## Viikko 9
+
+- Konffailtu cloudformationia parempaan kuntoon
