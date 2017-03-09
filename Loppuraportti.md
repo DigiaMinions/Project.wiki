@@ -1,7 +1,8 @@
+# LOPPURAPORTTI
 # 1.	JOHDANTO	
-Projektissa oli päämääränä tuottaa vaihtoehtoinen stack-rakenne toimeksiantajalle IoT-ympäristöön. Toimeksiantajana toimi Digia Finland Oy, toimeksiannon vastaanottajana toimi Jyväskylän Ammattikorkeakoulun IT-instituutti ja projektin tekijöinä toimivat Jyväskylän Ammattikorkeakoulun ohjelmistotekniikan oppilaat ryhmänimellä DigiaMinions.
-
 Tämä dokumentti käsittelee projektin retrospektiiviä, sisältäen onnistumiset ja ongelmat.
+
+Projektissa oli päämääränä tuottaa vaihtoehtoinen stack-rakenne toimeksiantajalle IoT-ympäristöön. Toimeksiantajana toimi Digia Finland Oy, toimeksiannon vastaanottajana toimi Jyväskylän Ammattikorkeakoulun IT-instituutti ja projektin tekijöinä toimivat Jyväskylän Ammattikorkeakoulun ohjelmistotekniikan oppilaat ryhmänimellä DigiaMinions.
 
 # 2.	TEHTÄVÄ, TAVOITE, TULOKSET
 
