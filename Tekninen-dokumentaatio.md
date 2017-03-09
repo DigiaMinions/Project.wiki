@@ -136,7 +136,7 @@ _Kirjautuminen_
 
 #### Sovelluksen ja laitteen välinen kommunikaatio
 
-Viestit web-sovellukselta laitteelle ja toisinpäin tapahtuvat AWS IoT Device SDK:n avulla, joka perustuu MQTT-protokollaan. Protokolla perustuu "publish-subscribe" periaatteeseen: AWS IoT palvelussa on kaksi topiccia jokaista laitetta kohti (AppToDevice & DeviceToApp). Laite siis kuuntelee (subscribe) AppToDevice-topiccia ja se lähettää (publish) viestit DeviceToApp-topicciin. 
+Viestintä web-sovellukselta laitteelle ja toisinpäin tapahtuu AWS IoT Device SDK:n avulla, joka perustuu MQTT-protokollaan. Protokolla toimii "publish-subscribe" periaatteella: AWS IoT palvelussa on kaksi topiccia jokaista laitetta kohti (AppToDevice & DeviceToApp). Laite siis kuuntelee (subscribe) AppToDevice-topiccia ja lähettää (publish) viestit DeviceToApp-topicciin. Sovellus taas kuuntelee DeviceToApp-topiccia ja lähettää viestit AppToDevice-topicciin.
 
 ### 3.3 Tietokanta-arkkitehtuuri
 
