@@ -8,7 +8,7 @@ Odotellaan esittelyä.
 
 ## Viikon tavoite
 
-- Varmistaa että kaikki toimii.
+- Esitellä projekti.
 
 ## Edistymisiä tällä viikolla
 - Ei ole.
