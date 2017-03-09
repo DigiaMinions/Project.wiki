@@ -109,5 +109,4 @@ Tässä dokumentissa on listattuna viikottain projektille keskeiset etenemiset.
 
 ## Viikko 9
 
-- Konffailtu cloudformationia parempaan kuntoon
 - Valmistauduttu esittelyyn
