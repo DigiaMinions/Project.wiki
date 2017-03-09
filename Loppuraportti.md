@@ -44,6 +44,10 @@ Joitain osia jouduttiin odottamaan aika pitkään, ennen kuin ne saapuivat käyt
 
 Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle. Kamera jäi siis hyödyntämättä.
 
+### AWS sisäverkon yhteysongelmat
+
+Osa virtuaalikoneista ei kyennyt ottamaan yhteyttä toisiinsa sisäverkon osoitteiden kautta, vaan jouduttiin käyttämään julkisia osoitteita. Sisäverkon osoitteisiin pystyi pingaamaan, mutta yhteyttä ei saanut. Ongelmaa ei ratkaistu vaan se kierrettiin käyttämällä julkisia osoitteita.
+
 ##3.3.	Toteutuneet riskit ja niiden käsittely
 
 ### Projektitilan koneissa ongelmia (RIS10)
