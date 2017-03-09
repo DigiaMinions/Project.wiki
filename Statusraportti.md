@@ -49,5 +49,5 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Lähdekoodi|Tehty|||Kaikki|
 |Tekninen dokumentaatio|Tehty|||Kaikki|
 |Käyttöohje|Tehty|||Kaikki|
-|Oppimispäiväkirja|Tulossa|||Henkilökohtainen|
+|Oppimispäiväkirja|Tehty|||Henkilökohtainen|
 
