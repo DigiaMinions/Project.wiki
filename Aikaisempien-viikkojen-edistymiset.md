@@ -1,4 +1,5 @@
 # Aikaisempien viikkojen edistymiset
+Tässä dokumentissa on listattuna viikottain projektille keskeiset etenemiset.
 ## Viikko 40
 
 * Asiakas tavattu ja aiheesta keskusteltu
