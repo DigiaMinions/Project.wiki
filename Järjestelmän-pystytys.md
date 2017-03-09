@@ -7,4 +7,6 @@
 5. sudo reboot
 6. Mene webserverin osoitteeseen selaimella. Voila.
 
+# Huomioita käytöstä
+
 Aina kun lisätään laite, käyttäjän on kirjauduttava uudelleen sisään jotta palvelin ryhtyy kuuntelemaan laitteen viestejä. Huomatkaa että tietokannassa MAC on unique field ja lisäys epäonnistuu jos duplikaatti löytyy. Palvelin ei anna mitään virheilmoitusta aiheesta.
