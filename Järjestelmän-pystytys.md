@@ -1,7 +1,7 @@
 # Askeleet
 
 1.  Stack päälle
-2. Ota yhteys puttylla webserveriin. user: ec2-user (HUOM! Vaaditaan certi)
+2. Ota yhteys puttylla webserveriin. user: ec2-user (HUOM! Vaaditaan avain)
 3. Vaihda home kansiossa .env fileen DB_HOST kohtaan RDS instanssin endpoint.
 4. Vaihda ~/release/src/components/GraphComponent.jsx tiedostoon Graphite&Grafana palvelimen julkinen ip. (Graphite&Grafana sisäverkon ip on säädetty vakioksi cloudformationiin ja sitä oli tarkoitus käyttää, mutta siihen ei pysty yhdistämään. Sitä voi pingata mutta webserver ei saa siihen yhteyttä. Käytetään ulkoverkon ip:tä.)
 5. sudo reboot
