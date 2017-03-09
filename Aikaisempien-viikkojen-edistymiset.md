@@ -108,3 +108,4 @@
 ## Viikko 9
 
 - Konffailtu cloudformationia parempaan kuntoon
+- Valmistauduttu esittelyyn
