@@ -3,7 +3,8 @@
 Tilille tarvitsee luoda thingit ja niiden security sertifikaatit webserveriä ja lambdan thing creatoria varten. Nämä eivät tule automaattisesti stackin pystyttämisen yhteydessä.
 ne saadaan luotua seuraavilla komennoilla:
 ```
-$ aws iot create-thing --thing-name "WebServer" --attribute-payload "{\"attributes\": {\"Id\"}}"
+$ aws iot create-thing --thing-name "WebServer"
+$ aws iot create-thing --thing-name "Generic"
 ```
 ##thing types
 Thing tyypit eivät tule stackin pystytyksessä mukana joten ne joudutaan luomaan manuaalisesti seuraavalla komennolla:
