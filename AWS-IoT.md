@@ -1,6 +1,13 @@
 # AWS IoT
 ## Things
+Tilille tarvitsee luoda thingit ja niiden security sertifikaatit webserveriä ja lambdan thing creatoria varten. Nämä eivät tule automaattisesti stackin pystyttämisen yhteydessä.
+ne saadaan luotua seuraavilla komennoilla:
+```
+$ aws iot create-thing --thing-name "WebServer" --attribute-payload "{\"attributes\": {\"Id\"}}"
+```
 ##thing types
+Thing tyypit eivät tule stackin pystytyksessä mukana joten ne joudutaan luomaan manuaalisesti seuraavalla komennolla:
+
 ```
 $ aws iot create-thing-type 
                 --thing-type-name "DogFeeder" --thing-type-properties "thingTypeDescription=Overfeed your pet remotely, searchableAttributes=Id"
