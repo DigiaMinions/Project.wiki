@@ -226,3 +226,5 @@ Suunitelmissa oli myös kameran käyttöönotto, jossa käyttäjä voisi reaalia
 - Ryhmä ei keksinyt keinoa miten kameran syöte saataisiin käyttäjälle verkkosivulle siten, että video kulkisi AWS IoT:n kautta tai loppukäyttäjän ei tarvitsisi muuttaa palomuurin asetuksia.
 
 - Palvelimet eivät saa yhteyttä toisiinsa sisäverkon osoitteilla. Graphite&Grafana -palvelin konffattiin pitämään tietty ip cloudformationissa, jota pystyttiin kyllä pingaamaan mutta siihen ei saatu toiselta palvelimelta yhteyttä.
+
+- Stackin pystytys toiselle aws tilille sisältää joitakin ongelmia. Koodia joutuu muuttamaan niin raspin kuin webserverinkin puolelta manuaalisesti viittaamaan oikeaan aws tiliin
