@@ -1,2 +1,2 @@
-# Thing types, Things ja Security policies
-## Esivaatimukset
+# AWS IoT
+## Thing/Thingtype/Policy Document
