@@ -3,7 +3,7 @@
 ##thing types
 ```
 $ aws iot create-thing-type 
-                --thing-type-name "DogFeeder" --thing-type-properties "thingTypeDescription=Overfeed your pet remotely,                         searchableAttributes=Id"
+                --thing-type-name "DogFeeder" --thing-type-properties "thingTypeDescription=Overfeed your pet remotely, searchableAttributes=Id"
 ```
 ##Policy Documents
 Generic
