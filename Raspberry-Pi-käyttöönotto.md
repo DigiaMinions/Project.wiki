@@ -69,7 +69,7 @@ Kun tarvittavat tiedostot löytyvät laitteesta, tulee ajaa init.sh pääkäytt�
 Skripti merkitsee start.sh:n käynnistymään automaattisesti jokaisen laitteen käynnistyksen yhteydessä. `init.sh`:n ajon jälkeen laite on käyttövalmis ja voidaan sammuttaa.
 
 ### start.sh -käynnistysskripti
-**Jos tiliä on muutettu, skriptistä tulee muuttaa ARN riveiltä 134 ja 149 vastaamaan omaa tiliä**
+Varmista, että skriptin rivien 134 ja 149 ARN vastaa oman tilin tietoja, jos AWS-tiliä on muutettu.
 
 Jokaisen käynnistyksen yhteydessä `start.sh` huolehtii seuraavista toiminnoista:
 - Varmistaa että internet-yhteys on käytettävissä, jää odottamaan mikäli yhteys ei ole saatavilla
