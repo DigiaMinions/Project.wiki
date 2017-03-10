@@ -77,4 +77,3 @@ Fyysisen rungon teko ja osien kiinnitys
 
 - Dokumentaatiot
 - Tuote
-- Muuta?
