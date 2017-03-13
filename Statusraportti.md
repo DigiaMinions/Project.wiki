@@ -4,11 +4,11 @@ Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle ja toimeksiantaja
 
 #Tiimin yleistilanne
 
-Odotellaan esittelyä.
+Projekti valmis.
 
 ## Viikon tavoite
 
-- Esitellä projekti.
+- Ei ole.
 
 ## Edistymisiä tällä viikolla
 - Ei ole.
