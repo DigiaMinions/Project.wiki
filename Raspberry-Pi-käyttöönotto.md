@@ -7,8 +7,8 @@ Ennen laitteen käynnistämistä tulisi antureiden ja servojen liitosten Raspber
 HX711 AD-muunnin on yhdistetty Raspberry Pihin 4 johdolla, mitkä tulee kytkeä seuraavasti:
 
     VCC - Pin#01 3.3v DC Power
-    SCK - Pin#21 GPIO09 (SPI_MISO)
-    DT - Pin#23 GPIO11 (SPI_CLK)
+    DT - Pin#21 GPIO09 (SPI_MISO)
+    SCK - Pin#23 GPIO11 (SPI_CLK)
     GND - Pin#06 Ground
 
 #### Ylempi servo - Power HD HD9001MG Analog
